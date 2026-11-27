@@ -477,6 +477,8 @@ Label_MixerSetFull=Beállítás 100%-ra
 Label_MixerMuteOthers=Az összes többi alkalmazás némítása
 Label_MixerSystemSounds=Rendszerhangok
 Label_MixerTitle=Hangerőkeverő
+Label_MixerVerticalLayout=Függőleges elrendezés
+Label_MixerListLayout=Lista elrendezés
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Alkalmazások listája

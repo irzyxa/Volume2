@@ -477,6 +477,8 @@ Label_MixerSetFull=Atur ke 100%
 Label_MixerMuteOthers=Bisukan semua aplikasi lain
 Label_MixerSystemSounds=Suara sistem
 Label_MixerTitle=Mixer volume
+Label_MixerVerticalLayout=Tata letak vertikal
+Label_MixerListLayout=Tata letak daftar
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Daftar aplikasi

@@ -477,6 +477,8 @@ Label_MixerSetFull=Set to 100%
 Label_MixerMuteOthers=Mute all other apps
 Label_MixerSystemSounds=System sounds
 Label_MixerTitle=Volume mixer
+Label_MixerVerticalLayout=Vertical layout
+Label_MixerListLayout=List layout
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=List of applications

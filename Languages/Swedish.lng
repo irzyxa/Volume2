@@ -477,6 +477,8 @@ Label_MixerSetFull=Ställ in på 100 %
 Label_MixerMuteOthers=Stäng av ljudet för alla andra appar
 Label_MixerSystemSounds=Systemljud
 Label_MixerTitle=Volymmixer
+Label_MixerVerticalLayout=Vertikal layout
+Label_MixerListLayout=Listlayout
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista över applikationer

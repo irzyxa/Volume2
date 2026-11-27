@@ -477,6 +477,8 @@ Label_MixerSetFull=Iestatīt 100%
 Label_MixerMuteOthers=Izslēgt skaņu visām citām programmām
 Label_MixerSystemSounds=Sistēmas skaņas
 Label_MixerTitle=Skaļuma mikseris
+Label_MixerVerticalLayout=Vertikāls izkārtojums
+Label_MixerListLayout=Saraksta izkārtojums
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programmu saraksts

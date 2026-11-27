@@ -477,6 +477,8 @@ Label_MixerSetFull=100%-ზე დაყენება
 Label_MixerMuteOthers=ყველა სხვა აპის დადუმება
 Label_MixerSystemSounds=სისტემის ხმები
 Label_MixerTitle=ხმის მიქსერი
+Label_MixerVerticalLayout=ვერტიკალური განლაგება
+Label_MixerListLayout=სიის განლაგება
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=აპლიკაციების სია

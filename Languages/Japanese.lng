@@ -477,6 +477,8 @@ Label_MixerSetFull=100% に設定
 Label_MixerMuteOthers=他のアプリをすべてミュート
 Label_MixerSystemSounds=システム音
 Label_MixerTitle=音量ミキサー
+Label_MixerVerticalLayout=縦レイアウト
+Label_MixerListLayout=リストレイアウト
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=アプリケーションの一覧

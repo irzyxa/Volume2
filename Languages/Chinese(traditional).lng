@@ -477,6 +477,8 @@ Label_MixerSetFull=設為 100%
 Label_MixerMuteOthers=將其他所有應用程式靜音
 Label_MixerSystemSounds=系統音效
 Label_MixerTitle=音量合成器
+Label_MixerVerticalLayout=垂直版面
+Label_MixerListLayout=清單版面
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=新細明體

@@ -477,6 +477,8 @@ Label_MixerSetFull=Усталяваць 100%
 Label_MixerMuteOthers=Выключыць гук астатніх аплікацыяў
 Label_MixerSystemSounds=Сыстэмныя гукі
 Label_MixerTitle=Мікшэр гучнасьці
+Label_MixerVerticalLayout=Вертыкальны выгляд
+Label_MixerListLayout=Спісавы выгляд
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Сьпіс аплікацыяў

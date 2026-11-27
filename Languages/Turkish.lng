@@ -477,6 +477,8 @@ Label_MixerSetFull=%100 yap
 Label_MixerMuteOthers=Diğer tüm uygulamaların sesini kapat
 Label_MixerSystemSounds=Sistem sesleri
 Label_MixerTitle=Ses karıştırıcı
+Label_MixerVerticalLayout=Dikey düzen
+Label_MixerListLayout=Liste düzeni
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Uygulama listesi

@@ -477,6 +477,8 @@ Label_MixerSetFull=Ба 100% гузоштан
 Label_MixerMuteOthers=Хомӯш кардани овози дигар барномаҳо
 Label_MixerSystemSounds=Овозҳои системавӣ
 Label_MixerTitle=Микшери овоз
+Label_MixerVerticalLayout=Намуди амудӣ
+Label_MixerListLayout=Намуди феҳрист
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Рӯйхати барномаҳо

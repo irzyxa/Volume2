@@ -477,6 +477,8 @@ Label_MixerSetFull=הגדר ל-100%
 Label_MixerMuteOthers=השתק את כל שאר היישומים
 Label_MixerSystemSounds=צלילי מערכת
 Label_MixerTitle=מערבל עוצמת הקול
+Label_MixerVerticalLayout=פריסה אנכית
+Label_MixerListLayout=פריסת רשימה
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=רשימת יישומים

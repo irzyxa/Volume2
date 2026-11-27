@@ -477,6 +477,8 @@ Label_MixerSetFull=Սահմանել 100%
 Label_MixerMuteOthers=Անջատել մյուս ծրագրերի ձայնը
 Label_MixerSystemSounds=Համակարգի ձայներ
 Label_MixerTitle=Ձայնի խառնիչ
+Label_MixerVerticalLayout=Ուղղահայաց դասավորություն
+Label_MixerListLayout=Ցուցակային դասավորություն
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Ծրագրերի ցուցակ

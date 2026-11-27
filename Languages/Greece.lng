@@ -477,6 +477,8 @@ Label_MixerSetFull=Ορισμός στο 100%
 Label_MixerMuteOthers=Σίγαση όλων των άλλων εφαρμογών
 Label_MixerSystemSounds=Ήχοι συστήματος
 Label_MixerTitle=Μείκτης έντασης
+Label_MixerVerticalLayout=Κάθετη διάταξη
+Label_MixerListLayout=Διάταξη λίστας
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Κατάλογος των προσαρτημάτων

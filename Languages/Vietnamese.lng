@@ -477,6 +477,8 @@ Label_MixerSetFull=Đặt 100%
 Label_MixerMuteOthers=Tắt tiếng mọi ứng dụng khác
 Label_MixerSystemSounds=Âm thanh hệ thống
 Label_MixerTitle=Bộ trộn âm lượng
+Label_MixerVerticalLayout=Bố cục dọc
+Label_MixerListLayout=Bố cục danh sách
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Danh sách các ứng dụng

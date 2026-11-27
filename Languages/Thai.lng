@@ -477,6 +477,8 @@ Label_MixerSetFull=ตั้งเป็น 100%
 Label_MixerMuteOthers=ปิดเสียงแอปอื่นทั้งหมด
 Label_MixerSystemSounds=เสียงระบบ
 Label_MixerTitle=ตัวผสมเสียง
+Label_MixerVerticalLayout=เลย์เอาต์แนวตั้ง
+Label_MixerListLayout=เลย์เอาต์รายการ
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=รายการแอปพลิเคชัน

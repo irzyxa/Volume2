@@ -477,6 +477,8 @@ Label_MixerSetFull=Ustaw na 100%
 Label_MixerMuteOthers=Wycisz wszystkie inne aplikacje
 Label_MixerSystemSounds=Dźwięki systemowe
 Label_MixerTitle=Mikser głośności
+Label_MixerVerticalLayout=Układ pionowy
+Label_MixerListLayout=Układ listy
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacji

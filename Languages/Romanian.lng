@@ -477,6 +477,8 @@ Label_MixerSetFull=Setează la 100%
 Label_MixerMuteOthers=Dezactivează sunetul celorlalte aplicații
 Label_MixerSystemSounds=Sunete de sistem
 Label_MixerTitle=Mixer volum
+Label_MixerVerticalLayout=Aspect vertical
+Label_MixerListLayout=Aspect listă
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Listă de aplicaţii

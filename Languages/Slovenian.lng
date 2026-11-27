@@ -477,6 +477,8 @@ Label_MixerSetFull=Nastavi na 100 %
 Label_MixerMuteOthers=Utišaj vse druge aplikacije
 Label_MixerSystemSounds=Sistemski zvoki
 Label_MixerTitle=Mešalnik glasnosti
+Label_MixerVerticalLayout=Navpična postavitev
+Label_MixerListLayout=Postavitev seznama
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacij
