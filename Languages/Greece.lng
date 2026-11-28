@@ -771,6 +771,9 @@ aCancel_Caption=Ακύρωση
 aOkay_Caption=ΟΚ
 chbExcludeTaskbar_Caption=Εξαίρεση γραμμής εργασιών
 chbAutoSize_Caption=Αυτόματα
+lblMargin_Caption=Περιθώριο
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Διαχείριση συσκευών ήχου

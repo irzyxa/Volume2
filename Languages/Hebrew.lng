@@ -771,6 +771,9 @@ aCancel_Caption=ביטול
 aOkay_Caption=אישור
 chbExcludeTaskbar_Caption=ללא שורת המשימות
 chbAutoSize_Caption=אוטומטי
+lblMargin_Caption=שוליים
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=מנהל התקני שמע

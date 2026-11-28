@@ -771,6 +771,9 @@ aCancel_Caption=Đóng
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Loại trừ thanh tác vụ
 chbAutoSize_Caption=Tự động
+lblMargin_Caption=Lề
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Trình quản lý thiết bị âm thanh

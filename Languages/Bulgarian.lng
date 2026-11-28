@@ -771,6 +771,9 @@ aCancel_Caption=Отказ
 aOkay_Caption=ОК
 chbExcludeTaskbar_Caption=Изключване на лентата със задачи
 chbAutoSize_Caption=Авто
+lblMargin_Caption=Отстъп
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Управление на аудио устройства

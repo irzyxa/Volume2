@@ -771,6 +771,9 @@ aCancel_Caption=Atcelt
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Bez uzdevumjoslas
 chbAutoSize_Caption=Automātiski
+lblMargin_Caption=Mala
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Audio iekārtu pārvaldnieks

@@ -771,6 +771,9 @@ aCancel_Caption=Prekliči
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Brez opravilne vrstice
 chbAutoSize_Caption=Samodejno
+lblMargin_Caption=Rob
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Upravitelj zvočnih naprav

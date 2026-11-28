@@ -771,6 +771,9 @@ aCancel_Caption=取消
 aOkay_Caption=确认
 chbExcludeTaskbar_Caption=排除任务栏
 chbAutoSize_Caption=自动
+lblMargin_Caption=边距
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=音频设备管理器

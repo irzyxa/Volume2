@@ -771,6 +771,9 @@ aCancel_Caption=Annulla
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Escludi barra delle applicazioni
 chbAutoSize_Caption=Automatico
+lblMargin_Caption=Margine
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Gestione dispositivi audio

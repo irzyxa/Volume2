@@ -771,6 +771,9 @@ aCancel_Caption=Mégsem
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Tálca nélkül
 chbAutoSize_Caption=Automatikus
+lblMargin_Caption=Margó
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Hangeszköz-kezelő

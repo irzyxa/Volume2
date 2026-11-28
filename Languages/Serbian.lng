@@ -771,6 +771,9 @@ aCancel_Caption=Otkaži
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Bez trake zadataka
 chbAutoSize_Caption=Automatski
+lblMargin_Caption=Margina
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Upravljač audio uređajima

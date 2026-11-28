@@ -771,6 +771,9 @@ aCancel_Caption=Anulează
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Exclude bara de activităţi
 chbAutoSize_Caption=Automat
+lblMargin_Caption=Margine
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Manager de dispozitive audio

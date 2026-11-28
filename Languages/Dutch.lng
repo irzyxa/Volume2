@@ -771,6 +771,9 @@ aCancel_Caption=Annuleren
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Taakbalk uitsluiten
 chbAutoSize_Caption=Automatisch
+lblMargin_Caption=Marge
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Beheer van audioapparaten

@@ -771,6 +771,9 @@ aCancel_Caption=キャンセル
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=タスクバーを除外
 chbAutoSize_Caption=自動
+lblMargin_Caption=余白
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=オーディオ デバイス マネージャー

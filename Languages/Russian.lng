@@ -771,6 +771,9 @@ aCancel_Caption=Отмена
 aOkay_Caption=Ок
 chbExcludeTaskbar_Caption=Без Панели задач
 chbAutoSize_Caption=Авто
+lblMargin_Caption=Отступ
+lblPixels1_Caption=пкс
+lblPixels2_Caption=пкс
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Диспетчер аудио устройств

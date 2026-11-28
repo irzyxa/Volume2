@@ -771,6 +771,9 @@ aCancel_Caption=Zrušit
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Bez hlavního panelu
 chbAutoSize_Caption=Automaticky
+lblMargin_Caption=Okraj
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Správce zvukových zařízení

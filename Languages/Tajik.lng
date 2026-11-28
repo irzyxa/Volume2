@@ -771,6 +771,9 @@ aCancel_Caption=Бекор кардан
 aOkay_Caption=Ок
 chbExcludeTaskbar_Caption=Бе панели вазифаҳо
 chbAutoSize_Caption=Худкор
+lblMargin_Caption=Ҳошия
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Мудири дастгоҳҳои аудиоӣ

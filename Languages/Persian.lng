@@ -771,6 +771,9 @@ aCancel_Caption=لغو کردن
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=بدون نوار وظیفه
 chbAutoSize_Caption=خودکار
+lblMargin_Caption=حاشیه
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=مدیریت دستگاه‌های صوتی

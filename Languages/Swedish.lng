@@ -771,6 +771,9 @@ aCancel_Caption=Avbryt
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Uteslut aktivitetsfältet
 chbAutoSize_Caption=Automatisk
+lblMargin_Caption=Marginal
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Hanterare för ljudenheter

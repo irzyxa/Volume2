@@ -771,6 +771,9 @@ aCancel_Caption=İptal
 aOkay_Caption=Tamam
 chbExcludeTaskbar_Caption=Görev çubuğunu hariç tut
 chbAutoSize_Caption=Otomatik
+lblMargin_Caption=Kenar boşluğu
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Ses aygıt yöneticisi

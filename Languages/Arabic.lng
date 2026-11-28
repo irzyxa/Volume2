@@ -771,6 +771,9 @@ aCancel_Caption=إلغاء الأمر
 aOkay_Caption=موافق
 chbExcludeTaskbar_Caption=استثناء شريط المهام
 chbAutoSize_Caption=تلقائي
+lblMargin_Caption=هامش
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=إدارة أجهزة الصوت

@@ -771,6 +771,9 @@ aCancel_Caption=Չեղարկել
 aOkay_Caption=Կիրառել
 chbExcludeTaskbar_Caption=Առանց առաջադրանքների վահանակի
 chbAutoSize_Caption=Ավտո
+lblMargin_Caption=Լուսանցք
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Աուդիո սարքերի կառավարիչ

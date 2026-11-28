@@ -771,6 +771,9 @@ aCancel_Caption=Скасаваць
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Без панэлі прыладаў
 chbAutoSize_Caption=Аўта
+lblMargin_Caption=Водступ
+lblPixels1_Caption=пкс
+lblPixels2_Caption=пкс
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Кіраўнік аўдыяпрыладаў

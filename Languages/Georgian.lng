@@ -771,6 +771,9 @@ aCancel_Caption=გაუქმება
 aOkay_Caption=კარგი
 chbExcludeTaskbar_Caption=ამოცანების ზოლის გარეშე
 chbAutoSize_Caption=ავტომატური
+lblMargin_Caption=ზღვარი
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=აუდიო მოწყობილობების მენეჯერი

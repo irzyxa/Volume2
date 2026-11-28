@@ -771,6 +771,9 @@ aCancel_Caption=Cancel
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Exclude Taskbar
 chbAutoSize_Caption=Auto
+lblMargin_Caption=Margin
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Audio device manager

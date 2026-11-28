@@ -771,6 +771,9 @@ aCancel_Caption=Abbrechen
 aOkay_Caption=OK
 chbExcludeTaskbar_Caption=Taskleiste ausschließen
 chbAutoSize_Caption=Automatisch
+lblMargin_Caption=Abstand
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=Audiogeräte-Manager

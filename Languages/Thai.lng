@@ -771,6 +771,9 @@ aCancel_Caption=ยกเลิก
 aOkay_Caption=ตกลง
 chbExcludeTaskbar_Caption=ไม่รวมแถบงาน
 chbAutoSize_Caption=อัตโนมัติ
+lblMargin_Caption=ขอบ
+lblPixels1_Caption=px
+lblPixels2_Caption=px
 
 [FmDeviceManager]
 FmDeviceManager_Caption=ตัวจัดการอุปกรณ์เสียง
