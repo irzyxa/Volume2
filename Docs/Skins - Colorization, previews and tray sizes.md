@@ -134,3 +134,26 @@ sizes where the drawn ones are not good enough (thin lines, small digits). The p
   frames only repeat the same picture.
 * For a pixel-exact picture, draw on whole pixels (`x`, `y`, `width`, `height` in whole numbers, no strokes on half
   pixels): Volume2 draws a sized SVG part at exactly its size.
+
+### Tray colors per device
+
+In the Audio device manager each device can get its own tray color, so the tray icon shows which device the wheel and the
+hotkeys control. A tray skin shows the color in the parts it marks with `class="accent"`; a skin without such parts keeps
+its own colors, and so do `.lsk` and PNG skins.
+
+* The mark goes on an element and covers all it holds: a `<path>`, a `<g>`, a `<linearGradient>` (its stops) or a
+  `<style>` (its rules, the `.ink` color of every color-scheme block included).
+* Only hex colors change (`#RRGGBB`, or `#RRGGBBAA` with its alpha kept), in the marked element's attributes and in what it
+  holds.
+* A grey (black, white, any grey) becomes the device color. Colored values keep their shades: the colored value used most
+  becomes the device color, the lighter and darker ones stay lighter and darker around it.
+* Leave unmarked what has to keep its color: the red mute sign, a black ring, white digits on a colored back.
+
+The ink of Volume2 Default, in light and dark mode:
+
+```xml
+<style class="accent">
+@media (prefers-color-scheme: light) { .ink { fill: #000000; } }
+@media (prefers-color-scheme: dark) { .ink { fill: #FFFFFF; } }
+</style>
+```
