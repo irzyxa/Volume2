@@ -788,7 +788,8 @@ actnAdd_Caption=Add
 actnDel_Caption=Delete
 actnEdit_Caption=Edit
 LVDevices_Columns[1]=Favorite
-LVDevices_Columns[2]=Control method
+LVDevices_Columns[2]=Tray color
+LVDevices_Columns[3]=Control method
 actnAddVoiceMeeterDevice_Caption=Voice Meeter Device
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Send to port:
 lblPortIn_Caption=Listen on port (0 - off):
 aCancel_Caption=Cancel
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Tray Color
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Tray color:
+aOkay_Caption=OK
+aCancel_Caption=Cancel
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

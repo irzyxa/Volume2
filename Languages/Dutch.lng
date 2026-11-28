@@ -788,7 +788,8 @@ actnAdd_Caption=Toevoegen
 actnDel_Caption=Verwijder
 actnEdit_Caption=Bewerken
 LVDevices_Columns[1]=Favoriet
-LVDevices_Columns[2]=Controle methode
+LVDevices_Columns[2]=Kleur systeemvak
+LVDevices_Columns[3]=Controle methode
 actnAddVoiceMeeterDevice_Caption=Voice Meeter-apparaat
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Verzenden naar poort:
 lblPortIn_Caption=Luisteren op poort (0 - uit):
 aCancel_Caption=Annuleren
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Kleur systeemvak
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Kleur systeemvak:
+aOkay_Caption=OK
+aCancel_Caption=Annuleren
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

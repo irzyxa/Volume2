@@ -788,7 +788,8 @@ actnAdd_Caption=დამატება
 actnDel_Caption=წაშლა
 actnEdit_Caption=რედაქტირება
 LVDevices_Columns[1]=რჩეული
-LVDevices_Columns[2]=მართვის მეთოდი
+LVDevices_Columns[2]=სისტემური უჯრის ფერი
+LVDevices_Columns[3]=მართვის მეთოდი
 actnAddVoiceMeeterDevice_Caption=Voice Meeter მოწყობილობა
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=პორტზე გაგზავნა:
 lblPortIn_Caption=პორტზე მოსმენა (0 - გამორთ.):
 aCancel_Caption=გაუქმება
 aOkay_Caption=კარგი
+
+[FmTrayColor]
+FmTrayColor_Caption=სისტემური უჯრის ფერი
+FmTrayColor_FontName=Segoe UI
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=სისტემური უჯრის ფერი:
+aOkay_Caption=კარგი
+aCancel_Caption=გაუქმება
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Segoe UI

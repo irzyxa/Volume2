@@ -788,7 +788,8 @@ actnAdd_Caption=追加
 actnDel_Caption=削除
 actnEdit_Caption=編集
 LVDevices_Columns[1]=お気に入り
-LVDevices_Columns[2]=制御メソッド
+LVDevices_Columns[2]=トレイの色
+LVDevices_Columns[3]=制御メソッド
 actnAddVoiceMeeterDevice_Caption=Voice Meeter デバイス
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=送信先ポート:
 lblPortIn_Caption=待ち受けポート (0 - オフ):
 aCancel_Caption=キャンセル
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=トレイの色
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=トレイの色:
+aOkay_Caption=OK
+aCancel_Caption=キャンセル
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

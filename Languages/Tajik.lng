@@ -788,7 +788,8 @@ actnAdd_Caption=Илова
 actnDel_Caption=Тоза кардан
 actnEdit_Caption=Тағйир додан
 LVDevices_Columns[1]=Интихобшуда
-LVDevices_Columns[2]=Усули назорат
+LVDevices_Columns[2]=Ранги трей
+LVDevices_Columns[3]=Усули назорат
 actnAddVoiceMeeterDevice_Caption=Дастгоҳи Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Ба порт фиристодан:
 lblPortIn_Caption=Гӯш кардани порт (0 - хомӯш):
 aCancel_Caption=Бекор кардан
 aOkay_Caption=Ок
+
+[FmTrayColor]
+FmTrayColor_Caption=Ранги трей
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Ранги трей:
+aOkay_Caption=Ок
+aCancel_Caption=Бекор кардан
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

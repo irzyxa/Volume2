@@ -788,7 +788,8 @@ actnAdd_Caption=Dodaj
 actnDel_Caption=Izbriši
 actnEdit_Caption=Spremeni
 LVDevices_Columns[1]=Priljubljeno
-LVDevices_Columns[2]=Metoda kontrole
+LVDevices_Columns[2]=Barva sistemske vrstice
+LVDevices_Columns[3]=Metoda kontrole
 actnAddVoiceMeeterDevice_Caption=Naprava Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Pošlji na vrata:
 lblPortIn_Caption=Poslušaj na vratih (0 - izklop):
 aCancel_Caption=Prekliči
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Barva sistemske vrstice
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Barva sistemske vrstice:
+aOkay_Caption=OK
+aCancel_Caption=Prekliči
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

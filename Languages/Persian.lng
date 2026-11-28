@@ -788,7 +788,8 @@ actnAdd_Caption=افزودن
 actnDel_Caption=حذف کردن
 actnEdit_Caption=ویرایش
 LVDevices_Columns[1]=مورد علاقه
-LVDevices_Columns[2]=روش کنترل
+LVDevices_Columns[2]=رنگ سینی سیستم
+LVDevices_Columns[3]=روش کنترل
 actnAddVoiceMeeterDevice_Caption=دستگاه Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=ارسال به درگاه:
 lblPortIn_Caption=گوش دادن به درگاه (0 - خاموش):
 aCancel_Caption=لغو کردن
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=رنگ سینی سیستم
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=رنگ سینی سیستم:
+aOkay_Caption=OK
+aCancel_Caption=لغو کردن
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

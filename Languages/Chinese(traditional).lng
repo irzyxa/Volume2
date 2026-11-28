@@ -788,7 +788,8 @@ actnAdd_Caption=增加
 actnDel_Caption=刪除
 actnEdit_Caption=編輯
 LVDevices_Columns[1]=我的最愛
-LVDevices_Columns[2]=控制方式
+LVDevices_Columns[2]=通知區域顏色
+LVDevices_Columns[3]=控制方式
 actnAddVoiceMeeterDevice_Caption=Voice Meeter 裝置
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=傳送至連接埠：
 lblPortIn_Caption=監聽連接埠（0 - 關閉）：
 aCancel_Caption=取消
 aOkay_Caption=確認
+
+[FmTrayColor]
+FmTrayColor_Caption=通知區域顏色
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=通知區域顏色:
+aOkay_Caption=確認
+aCancel_Caption=取消
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

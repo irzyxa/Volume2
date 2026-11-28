@@ -788,7 +788,8 @@ actnAdd_Caption=추가
 actnDel_Caption=삭제
 actnEdit_Caption=편집
 LVDevices_Columns[1]=즐겨찾기
-LVDevices_Columns[2]=제어 방식
+LVDevices_Columns[2]=트레이 색상
+LVDevices_Columns[3]=제어 방식
 actnAddVoiceMeeterDevice_Caption=음성 측정 장치
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=보낼 포트:
 lblPortIn_Caption=수신 포트 (0 - 끔):
 aCancel_Caption=취소
 aOkay_Caption=확인
+
+[FmTrayColor]
+FmTrayColor_Caption=트레이 색상
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=트레이 색상:
+aOkay_Caption=확인
+aCancel_Caption=취소
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

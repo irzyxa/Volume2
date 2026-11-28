@@ -788,7 +788,8 @@ actnAdd_Caption=Hinzu.
 actnDel_Caption=Löschen
 actnEdit_Caption=Bearbeiten
 LVDevices_Columns[1]=Favorit
-LVDevices_Columns[2]=Kontrollmethode
+LVDevices_Columns[2]=Infobereich-Farbe
+LVDevices_Columns[3]=Kontrollmethode
 actnAddVoiceMeeterDevice_Caption=Voice-Meeter-Gerät
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=An Port senden:
 lblPortIn_Caption=Auf Port lauschen (0 - aus):
 aCancel_Caption=Abbrechen
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Infobereich-Farbe
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Infobereich-Farbe:
+aOkay_Caption=OK
+aCancel_Caption=Abbrechen
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

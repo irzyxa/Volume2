@@ -788,7 +788,8 @@ actnAdd_Caption=הוסף
 actnDel_Caption=מחק
 actnEdit_Caption=ערוך
 LVDevices_Columns[1]=מועדף
-LVDevices_Columns[2]=שיטת בקרה
+LVDevices_Columns[2]=צבע מגש המערכת
+LVDevices_Columns[3]=שיטת בקרה
 actnAddVoiceMeeterDevice_Caption=התקן Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=שלח ליציאה:
 lblPortIn_Caption=האזן ביציאה (0 - כבוי):
 aCancel_Caption=ביטול
 aOkay_Caption=אישור
+
+[FmTrayColor]
+FmTrayColor_Caption=צבע מגש המערכת
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=צבע מגש המערכת:
+aOkay_Caption=אישור
+aCancel_Caption=ביטול
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

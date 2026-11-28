@@ -788,7 +788,8 @@ actnAdd_Caption=Додати
 actnDel_Caption=Видалити
 actnEdit_Caption=Змінити
 LVDevices_Columns[1]=Обрані
-LVDevices_Columns[2]=Метод управління
+LVDevices_Columns[2]=Колір у треї
+LVDevices_Columns[3]=Метод управління
 actnAddVoiceMeeterDevice_Caption=Voice Meeter пристрій
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Надсилати на порт:
 lblPortIn_Caption=Слухати порт (0 - вимк.):
 aCancel_Caption=Скасувати
 aOkay_Caption=Ок
+
+[FmTrayColor]
+FmTrayColor_Caption=Колір у треї
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Колір у треї:
+aOkay_Caption=Ок
+aCancel_Caption=Скасувати
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

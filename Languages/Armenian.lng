@@ -788,7 +788,8 @@ actnAdd_Caption=Ավելացնել
 actnDel_Caption=Ջնջել
 actnEdit_Caption=Փոփոխել
 LVDevices_Columns[1]=Ընտրյալ
-LVDevices_Columns[2]=Ղեկավարման ձևը
+LVDevices_Columns[2]=Թրեյի գույն
+LVDevices_Columns[3]=Ղեկավարման ձևը
 actnAddVoiceMeeterDevice_Caption=Voice Meeter սարք
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Ուղարկել պորտին՝
 lblPortIn_Caption=Լսել պորտը (0 - անջատված)՝
 aCancel_Caption=Չեղարկել
 aOkay_Caption=Կիրառել
+
+[FmTrayColor]
+FmTrayColor_Caption=Թրեյի գույն
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Թրեյի գույն:
+aOkay_Caption=Կիրառել
+aCancel_Caption=Չեղարկել
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

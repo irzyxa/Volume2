@@ -788,7 +788,8 @@ actnAdd_Caption=adicionar
 actnDel_Caption=remover
 actnEdit_Caption=editar
 LVDevices_Columns[1]=Favorito
-LVDevices_Columns[2]=Método de controle
+LVDevices_Columns[2]=Cor da área de notificação
+LVDevices_Columns[3]=Método de controle
 actnAddVoiceMeeterDevice_Caption=Dispositivo Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Enviar para a porta:
 lblPortIn_Caption=Escutar na porta (0 - desligado):
 aCancel_Caption=Cancelar
 aOkay_Caption=Carvalho
+
+[FmTrayColor]
+FmTrayColor_Caption=Cor da área de notificação
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Cor da área de notificação:
+aOkay_Caption=Carvalho
+aCancel_Caption=Cancelar
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

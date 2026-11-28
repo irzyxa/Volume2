@@ -788,7 +788,8 @@ actnAdd_Caption=Pievienot
 actnDel_Caption=Aizvākt
 actnEdit_Caption=Izmainīt
 LVDevices_Columns[1]=Izlase
-LVDevices_Columns[2]=Pārvaldes metode
+LVDevices_Columns[2]=Treja krāsa
+LVDevices_Columns[3]=Pārvaldes metode
 actnAddVoiceMeeterDevice_Caption=Voice Meeter iekārta
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Sūtīt uz portu:
 lblPortIn_Caption=Klausīties portā (0 - izsl.):
 aCancel_Caption=Atcelt
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Treja krāsa
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Treja krāsa:
+aOkay_Caption=OK
+aCancel_Caption=Atcelt
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

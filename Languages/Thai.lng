@@ -788,7 +788,8 @@ actnAdd_Caption=เพิ่ม
 actnDel_Caption=ลบ
 actnEdit_Caption=แก้ไข
 LVDevices_Columns[1]=รายการโปรด
-LVDevices_Columns[2]=วิธีควบคุม
+LVDevices_Columns[2]=สีถาดระบบ
+LVDevices_Columns[3]=วิธีควบคุม
 actnAddVoiceMeeterDevice_Caption=อุปกรณ์ Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=ส่งไปยังพอร์ต:
 lblPortIn_Caption=ฟังที่พอร์ต (0 - ปิด):
 aCancel_Caption=ยกเลิก
 aOkay_Caption=ตกลง
+
+[FmTrayColor]
+FmTrayColor_Caption=สีถาดระบบ
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=10
+chbTrayColor_Caption=สีถาดระบบ:
+aOkay_Caption=ตกลง
+aCancel_Caption=ยกเลิก
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

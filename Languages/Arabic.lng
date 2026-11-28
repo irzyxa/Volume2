@@ -788,7 +788,8 @@ actnAdd_Caption=إضافة
 actnDel_Caption=حذف
 actnEdit_Caption=تحرير
 LVDevices_Columns[1]=مفضل
-LVDevices_Columns[2]=أسلوب التحكم
+LVDevices_Columns[2]=لون علبة النظام
+LVDevices_Columns[3]=أسلوب التحكم
 actnAddVoiceMeeterDevice_Caption=جهاز Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=إرسال إلى المنفذ:
 lblPortIn_Caption=الاستماع على المنفذ (0 - إيقاف):
 aCancel_Caption=إلغاء الأمر
 aOkay_Caption=موافق
+
+[FmTrayColor]
+FmTrayColor_Caption=لون علبة النظام
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=لون علبة النظام:
+aOkay_Caption=موافق
+aCancel_Caption=إلغاء الأمر
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

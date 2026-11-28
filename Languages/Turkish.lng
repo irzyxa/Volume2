@@ -788,7 +788,8 @@ actnAdd_Caption=Ekle
 actnDel_Caption=Sil
 actnEdit_Caption=Düzenle
 LVDevices_Columns[1]=Sık kullanılan
-LVDevices_Columns[2]=Kontrol yöntemi
+LVDevices_Columns[2]=Görev çubuğu rengi
+LVDevices_Columns[3]=Kontrol yöntemi
 actnAddVoiceMeeterDevice_Caption=Voice Meeter aygıtı
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Porta gönder:
 lblPortIn_Caption=Portu dinle (0 - kapalı):
 aCancel_Caption=İptal
 aOkay_Caption=Tamam
+
+[FmTrayColor]
+FmTrayColor_Caption=Görev çubuğu rengi
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Görev çubuğu rengi:
+aOkay_Caption=Tamam
+aCancel_Caption=İptal
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

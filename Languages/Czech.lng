@@ -788,7 +788,8 @@ actnAdd_Caption=Přidat
 actnDel_Caption=Odstranit
 actnEdit_Caption=Upravit
 LVDevices_Columns[1]=Oblíbené
-LVDevices_Columns[2]=Způsob ovládání
+LVDevices_Columns[2]=Barva systémové lišty
+LVDevices_Columns[3]=Způsob ovládání
 actnAddVoiceMeeterDevice_Caption=Zařízení Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Odesílat na port:
 lblPortIn_Caption=Naslouchat na portu (0 - vyp.):
 aCancel_Caption=Zrušit
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Barva systémové lišty
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Barva systémové lišty:
+aOkay_Caption=OK
+aCancel_Caption=Zrušit
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

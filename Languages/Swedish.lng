@@ -788,7 +788,8 @@ actnAdd_Caption=Lägg till
 actnDel_Caption=Ta bort
 actnEdit_Caption=Redigera
 LVDevices_Columns[1]=Favorit
-LVDevices_Columns[2]=Kontrollmetod
+LVDevices_Columns[2]=Färg i systemfältet
+LVDevices_Columns[3]=Kontrollmetod
 actnAddVoiceMeeterDevice_Caption=Voice Meeter-enhet
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Skicka till port:
 lblPortIn_Caption=Lyssna på port (0 - av):
 aCancel_Caption=Avbryt
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Färg i systemfältet
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Färg i systemfältet:
+aOkay_Caption=OK
+aCancel_Caption=Avbryt
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

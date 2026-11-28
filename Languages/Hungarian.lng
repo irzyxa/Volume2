@@ -788,7 +788,8 @@ actnAdd_Caption=Hozzáad
 actnDel_Caption=Töröl
 actnEdit_Caption=Szerkeszt
 LVDevices_Columns[1]=Kedvenc
-LVDevices_Columns[2]=Vezérlési mód
+LVDevices_Columns[2]=Értesítési terület színe
+LVDevices_Columns[3]=Vezérlési mód
 actnAddVoiceMeeterDevice_Caption=Voice Meeter eszköz
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Küldés a portra:
 lblPortIn_Caption=Figyelés a porton (0 - ki):
 aCancel_Caption=Mégsem
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Értesítési terület színe
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Értesítési terület színe:
+aOkay_Caption=OK
+aCancel_Caption=Mégsem
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

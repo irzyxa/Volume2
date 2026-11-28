@@ -788,7 +788,8 @@ actnAdd_Caption=Thêm
 actnDel_Caption=Xóa
 actnEdit_Caption=Chỉnh
 LVDevices_Columns[1]=Yêu thích
-LVDevices_Columns[2]=Phương thức điểu khiển
+LVDevices_Columns[2]=Màu khay
+LVDevices_Columns[3]=Phương thức điểu khiển
 actnAddVoiceMeeterDevice_Caption=Thiết bị Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Gửi đến cổng:
 lblPortIn_Caption=Nghe trên cổng (0 - tắt):
 aCancel_Caption=Bỏ qua
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Màu khay
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Màu khay:
+aOkay_Caption=OK
+aCancel_Caption=Bỏ qua
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -788,7 +788,8 @@ actnAdd_Caption=添加
 actnDel_Caption=删除
 actnEdit_Caption=编辑
 LVDevices_Columns[1]=收藏
-LVDevices_Columns[2]=控制方式
+LVDevices_Columns[2]=托盘颜色
+LVDevices_Columns[3]=控制方式
 actnAddVoiceMeeterDevice_Caption=Voice Meeter 设备
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=发送到端口：
 lblPortIn_Caption=监听端口（0 - 关闭）：
 aCancel_Caption=取消
 aOkay_Caption=确认
+
+[FmTrayColor]
+FmTrayColor_Caption=托盘颜色
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=托盘颜色:
+aOkay_Caption=确认
+aCancel_Caption=取消
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

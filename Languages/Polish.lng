@@ -788,7 +788,8 @@ actnAdd_Caption=Dodaj
 actnDel_Caption=Usuń
 actnEdit_Caption=Edytuj
 LVDevices_Columns[1]=Ulubione
-LVDevices_Columns[2]=Metoda regulacji
+LVDevices_Columns[2]=Kolor zasobnika
+LVDevices_Columns[3]=Metoda regulacji
 actnAddVoiceMeeterDevice_Caption=Urządzenie Voice Meeter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Wysyłaj do portu:
 lblPortIn_Caption=Nasłuchuj na porcie (0 - wył.):
 aCancel_Caption=Anuluj
 aOkay_Caption=OK
+
+[FmTrayColor]
+FmTrayColor_Caption=Kolor zasobnika
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Kolor zasobnika:
+aOkay_Caption=OK
+aCancel_Caption=Anuluj
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

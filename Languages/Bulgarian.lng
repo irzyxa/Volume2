@@ -788,7 +788,8 @@ actnAdd_Caption=Добавяне
 actnDel_Caption=Изтриване
 actnEdit_Caption=Редактиране
 LVDevices_Columns[1]=Предпочитано
-LVDevices_Columns[2]=Метод на управление
+LVDevices_Columns[2]=Цвят в трея
+LVDevices_Columns[3]=Метод на управление
 actnAddVoiceMeeterDevice_Caption=Устройство Voice Meter
 
 [FmNetworkDeviceEdit]
@@ -802,6 +803,14 @@ lblPortOut_Caption=Изпращане към порт:
 lblPortIn_Caption=Слушане на порт (0 - изкл.):
 aCancel_Caption=Отказ
 aOkay_Caption=ОК
+
+[FmTrayColor]
+FmTrayColor_Caption=Цвят в трея
+FmTrayColor_FontName=Tahoma
+FmTrayColor_FontSize=8
+chbTrayColor_Caption=Цвят в трея:
+aOkay_Caption=ОК
+aCancel_Caption=Отказ
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma
