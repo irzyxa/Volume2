@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Profil klasörünü aç
 chbShowTrayHintOnVolumeChange_Caption=Ses değişiminde göster
 chbMuteOnZeroVolume_Caption=Ses sıfıra ayarlandığında sessize al
 btnLockDevicesVolume_Hint=Aygıt seslerini kilitle
+btnLockBalance_Hint=Dengeyi kilitle
 XiRemoteAccess_Caption=Uzaktan Erişim
 chbEnableRemoteAccess_Caption=Uzaktan Erişimi Aktifleştir
 rbRunAsProgram_Caption=Uygulama olarak çalıştır

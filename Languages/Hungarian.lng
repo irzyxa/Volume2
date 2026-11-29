@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Profilmappa megnyitása
 chbShowTrayHintOnVolumeChange_Caption=Megjelenítés hangerő változásakor
 chbMuteOnZeroVolume_Caption=Némítás nulla hangerőnél
 btnLockDevicesVolume_Hint=Eszközök hangerejének zárolása
+btnLockBalance_Hint=Egyensúly zárolása
 XiRemoteAccess_Caption=Távoli hozzáférés
 chbEnableRemoteAccess_Caption=Távoli hozzáférés engedélyezése
 rbRunAsProgram_Caption=Programként

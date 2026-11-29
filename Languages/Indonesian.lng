@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Buka folder profil
 chbShowTrayHintOnVolumeChange_Caption=Tampilkan saat volume berubah
 chbMuteOnZeroVolume_Caption=Bisukan saat volume nol
 btnLockDevicesVolume_Hint=Kunci volume perangkat
+btnLockBalance_Hint=Kunci keseimbangan
 XiRemoteAccess_Caption=Akses jarak jauh
 chbEnableRemoteAccess_Caption=Aktifkan akses jarak jauh
 rbRunAsProgram_Caption=Sebagai program

@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Άνοιγμα φακέλου προφίλ
 chbShowTrayHintOnVolumeChange_Caption=Εμφάνιση στην αλλαγή έντασης
 chbMuteOnZeroVolume_Caption=Σίγαση όταν η ένταση είναι μηδέν
 btnLockDevicesVolume_Hint=Κλείδωμα έντασης συσκευών
+btnLockBalance_Hint=Κλείδωμα του μπαλανς
 XiRemoteAccess_Caption=Απομακρυσμένη πρόσβαση
 chbEnableRemoteAccess_Caption=Ενεργοποίηση απομακρυσμένης πρόσβασης
 rbRunAsProgram_Caption=Ως πρόγραμμα

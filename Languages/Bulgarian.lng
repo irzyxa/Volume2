@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Отваряне на папката с профила
 chbShowTrayHintOnVolumeChange_Caption=Показване при промяна на звука
 chbMuteOnZeroVolume_Caption=Заглушаване при нулев звук
 btnLockDevicesVolume_Hint=Заключване на силата на звука за устройствата
+btnLockBalance_Hint=Заключване на баланса
 XiRemoteAccess_Caption=Отдалечен достъп
 chbEnableRemoteAccess_Caption=Активиране на отдалечен достъп
 rbRunAsProgram_Caption=Като програма

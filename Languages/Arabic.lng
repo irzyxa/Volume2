@@ -358,6 +358,7 @@ lblProfileFolder_Caption=فتح مجلد ملف التعريف
 chbShowTrayHintOnVolumeChange_Caption=إظهار عند تغيير مستوى الصوت
 chbMuteOnZeroVolume_Caption=كتم الصوت عندما يكون المستوى صفرًا
 btnLockDevicesVolume_Hint=قفل مستوى صوت الأجهزة
+btnLockBalance_Hint=قفل التوازن
 XiRemoteAccess_Caption=الوصول عن بُعد
 chbEnableRemoteAccess_Caption=تمكين الوصول عن بُعد
 rbRunAsProgram_Caption=كبرنامج

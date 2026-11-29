@@ -358,6 +358,7 @@ lblProfileFolder_Caption=باز کردن پوشه پروفایل
 chbShowTrayHintOnVolumeChange_Caption=نمایش هنگام تغییر ولوم
 chbMuteOnZeroVolume_Caption=بی‌صدا کردن هنگامی که ولوم صفر است
 btnLockDevicesVolume_Hint=قفل کردن ولوم دستگاه‌ها
+btnLockBalance_Hint=قفل کردن بالانس
 XiRemoteAccess_Caption=دسترسی از راه دور
 chbEnableRemoteAccess_Caption=فعال کردن دسترسی از راه دور
 rbRunAsProgram_Caption=به‌عنوان برنامه

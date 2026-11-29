@@ -358,6 +358,7 @@ lblProfileFolder_Caption=פתח את תיקיית הפרופיל
 chbShowTrayHintOnVolumeChange_Caption=הצג בעת שינוי עוצמת הקול
 chbMuteOnZeroVolume_Caption=השתק כאשר עוצמת הקול אפס
 btnLockDevicesVolume_Hint=נעל את עוצמת הקול של ההתקנים
+btnLockBalance_Hint=נעילת האיזון
 XiRemoteAccess_Caption=גישה מרחוק
 chbEnableRemoteAccess_Caption=הפעל גישה מרחוק
 rbRunAsProgram_Caption=כתוכנית

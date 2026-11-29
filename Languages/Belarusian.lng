@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Каталёґ профілю
 chbShowTrayHintOnVolumeChange_Caption=Бачыць пад час зьмены гуку
 chbMuteOnZeroVolume_Caption=Адлучыць, калі няма гуку
 btnLockDevicesVolume_Hint=Адзіны гук прыладаў
+btnLockBalance_Hint=Заблакаваць баланс
 XiRemoteAccess_Caption=Зьнешяе падлучэньне
 chbEnableRemoteAccess_Caption=Забараніць
 rbRunAsProgram_Caption=Праґрама

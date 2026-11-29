@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Open プロファイル保存先を開く
 chbShowTrayHintOnVolumeChange_Caption=音量変更を表示
 chbMuteOnZeroVolume_Caption=音量 0 の時はミュート
 btnLockDevicesVolume_Hint=デバイス音量の固定
+btnLockBalance_Hint=バランスをロック
 XiRemoteAccess_Caption=リモートアクセス
 chbEnableRemoteAccess_Caption=リモートアクセスを有効化
 rbRunAsProgram_Caption=プログラムとして

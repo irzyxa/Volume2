@@ -358,6 +358,7 @@ lblProfileFolder_Caption=프로필 폴더 열기
 chbShowTrayHintOnVolumeChange_Caption=볼륨 변경 시 표시
 chbMuteOnZeroVolume_Caption=볼륨이 0일 때 음소거
 btnLockDevicesVolume_Hint=장치 볼륨 잠금
+btnLockBalance_Hint=균형 잠금
 XiRemoteAccess_Caption=원격 접근
 chbEnableRemoteAccess_Caption=원격 접근 사용
 rbRunAsProgram_Caption=프로그램으로

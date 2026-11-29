@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Deschide dosarul profilului
 chbShowTrayHintOnVolumeChange_Caption=Afişează la schimbarea volumului
 chbMuteOnZeroVolume_Caption=Mute când volumul este zero
 btnLockDevicesVolume_Hint=Blochează volumul dispozitivelor
+btnLockBalance_Hint=Blochează echilibrul
 XiRemoteAccess_Caption=Acces la distanţă
 chbEnableRemoteAccess_Caption=Activează accesul la distanţă
 rbRunAsProgram_Caption=Ca program

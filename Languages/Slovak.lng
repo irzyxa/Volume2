@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Otvoriť priečinok profilu
 chbShowTrayHintOnVolumeChange_Caption=Zobraziť pri zmene hlasitosti
 chbMuteOnZeroVolume_Caption=Stlmiť pri nulovej hlasitosti
 btnLockDevicesVolume_Hint=Uzamknúť hlasitosť zariadení
+btnLockBalance_Hint=Zamknúť vyváženie
 XiRemoteAccess_Caption=Vzdialený prístup
 chbEnableRemoteAccess_Caption=Povoliť vzdialený prístup
 rbRunAsProgram_Caption=Ako program

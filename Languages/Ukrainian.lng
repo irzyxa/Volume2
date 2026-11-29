@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Тека профілю
 chbShowTrayHintOnVolumeChange_Caption=Показувати при змiнi гучностi
 chbMuteOnZeroVolume_Caption=Вимикати гучність при нульовій гучності
 btnLockDevicesVolume_Hint=Зв'язати гучність пристроїв
+btnLockBalance_Hint=Заблокувати баланс
 XiRemoteAccess_Caption=Віддалений доступ
 chbEnableRemoteAccess_Caption=Ввімкнути можливість віддаленого доступу
 rbRunAsProgram_Caption=Як програму

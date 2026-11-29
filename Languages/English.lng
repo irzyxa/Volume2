@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Open Profile folder
 chbShowTrayHintOnVolumeChange_Caption=Show on volume change
 chbMuteOnZeroVolume_Caption=Mute when volume is zero
 btnLockDevicesVolume_Hint=Lock Devices Volume
+btnLockBalance_Hint=Lock the balance
 XiRemoteAccess_Caption=Remote Access
 chbEnableRemoteAccess_Caption=Enable remote access
 rbRunAsProgram_Caption=As Program

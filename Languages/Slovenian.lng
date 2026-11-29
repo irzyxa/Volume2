@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Odpri mapo profila
 chbShowTrayHintOnVolumeChange_Caption=Pokaži ob spremembi glasnosti
 chbMuteOnZeroVolume_Caption=Utišaj, ko je glasnost nič
 btnLockDevicesVolume_Hint=Zakleni glasnost naprav
+btnLockBalance_Hint=Zakleni balans
 XiRemoteAccess_Caption=Oddaljeni dostop
 chbEnableRemoteAccess_Caption=Omogoči oddaljeni dostop
 rbRunAsProgram_Caption=Kot program

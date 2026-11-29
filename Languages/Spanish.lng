@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Abrir la carpeta del perfil
 chbShowTrayHintOnVolumeChange_Caption=Mostrar al cambiar el volumen
 chbMuteOnZeroVolume_Caption=Silenciar cuando el volumen es cero
 btnLockDevicesVolume_Hint=Bloquear el volumen de los dispositivos
+btnLockBalance_Hint=Bloquear el equilibrio
 XiRemoteAccess_Caption=Acceso remoto
 chbEnableRemoteAccess_Caption=Habilitar el acceso remoto
 rbRunAsProgram_Caption=Como programa

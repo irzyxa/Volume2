@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Mở thư mục Hồ sơ
 chbShowTrayHintOnVolumeChange_Caption=Hiển thị khi thay đổi âm lượng
 chbMuteOnZeroVolume_Caption=Tắt tiếng khi âm lượng bằng không
 btnLockDevicesVolume_Hint=Khóa Âm lượng Thiết bị
+btnLockBalance_Hint=Khóa cân bằng
 XiRemoteAccess_Caption=Truy cập từ xa
 chbEnableRemoteAccess_Caption=Cho phép truy cập từ xa
 rbRunAsProgram_Caption=Như chương trình

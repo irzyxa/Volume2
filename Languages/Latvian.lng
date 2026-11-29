@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Atvērt profila mapi
 chbShowTrayHintOnVolumeChange_Caption=Rādīt, mainoties skaļumam
 chbMuteOnZeroVolume_Caption=Izslēgt skaņu, ja skaļums ir nulle
 btnLockDevicesVolume_Hint=Bloķēt iekārtu skaļumu
+btnLockBalance_Hint=Fiksēt balansu
 XiRemoteAccess_Caption=Attālā piekļuve
 chbEnableRemoteAccess_Caption=Iespējot attālo piekļuvi
 rbRunAsProgram_Caption=Kā programmu

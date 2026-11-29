@@ -358,6 +358,7 @@ lblProfileFolder_Caption=პროფილის საქაღალდის
 chbShowTrayHintOnVolumeChange_Caption=ჩვენება ხმის შეცვლისას
 chbMuteOnZeroVolume_Caption=დადუმება, როცა ხმა ნულია
 btnLockDevicesVolume_Hint=მოწყობილობების ხმის ჩაკეტვა
+btnLockBalance_Hint=ბალანსის დაბლოკვა
 XiRemoteAccess_Caption=დისტანციური წვდომა
 chbEnableRemoteAccess_Caption=დისტანციური წვდომის ჩართვა
 rbRunAsProgram_Caption=პროგრამის სახით

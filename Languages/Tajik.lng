@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Феҳристи маълумотҳо
 chbShowTrayHintOnVolumeChange_Caption=Нишон ҳангоми тағйир додани ҳаҷми садо
 chbMuteOnZeroVolume_Caption= Хомӯши садо дар ҳаҷми сифр
 btnLockDevicesVolume_Hint=Қулф кардани баландии дастгоҳҳо
+btnLockBalance_Hint=Қуфл кардани тавозун
 XiRemoteAccess_Caption=Дастрасии дурдаст
 chbEnableRemoteAccess_Caption=Фаъол кардани дастрасии дурдаст
 rbRunAsProgram_Caption=Ҳамчун барнома

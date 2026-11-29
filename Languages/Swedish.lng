@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Öppna profilmappen
 chbShowTrayHintOnVolumeChange_Caption=Visa vid volymändring
 chbMuteOnZeroVolume_Caption=Tysta när volymen är noll
 btnLockDevicesVolume_Hint=Lås enheternas volym
+btnLockBalance_Hint=Lås balansen
 XiRemoteAccess_Caption=Fjärråtkomst
 chbEnableRemoteAccess_Caption=Aktivera fjärråtkomst
 rbRunAsProgram_Caption=Som program

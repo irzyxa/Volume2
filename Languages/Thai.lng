@@ -358,6 +358,7 @@ lblProfileFolder_Caption=เปิดโฟลเดอร์โปรไฟล�
 chbShowTrayHintOnVolumeChange_Caption=แสดงเมื่อระดับเสียงเปลี่ยน
 chbMuteOnZeroVolume_Caption=ปิดเสียงเมื่อระดับเสียงเป็นศูนย์
 btnLockDevicesVolume_Hint=ล็อกระดับเสียงของอุปกรณ์
+btnLockBalance_Hint=ล็อกสมดุล
 XiRemoteAccess_Caption=การเข้าถึงระยะไกล
 chbEnableRemoteAccess_Caption=เปิดใช้การเข้าถึงระยะไกล
 rbRunAsProgram_Caption=เป็นโปรแกรม

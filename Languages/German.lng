@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Profilpfad
 chbShowTrayHintOnVolumeChange_Caption=Zeigen bei Lautstärkenänderung
 chbMuteOnZeroVolume_Caption=Stumm schalten wenn Lautstärke 0 ist
 btnLockDevicesVolume_Hint=Lautstärke der Geräte sperren
+btnLockBalance_Hint=Balance sperren
 XiRemoteAccess_Caption=Remotezugriff
 chbEnableRemoteAccess_Caption=Remotezugriff aktivieren
 rbRunAsProgram_Caption=Als Programm

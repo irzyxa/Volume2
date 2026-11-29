@@ -358,6 +358,7 @@ lblProfileFolder_Caption=打开配置文件文件夹
 chbShowTrayHintOnVolumeChange_Caption=显示音量更改
 chbMuteOnZeroVolume_Caption=音量为零时静音
 btnLockDevicesVolume_Hint=锁定设备音量
+btnLockBalance_Hint=锁定平衡
 XiRemoteAccess_Caption=远程访问
 chbEnableRemoteAccess_Caption=启用远程访问
 rbRunAsProgram_Caption=为程序

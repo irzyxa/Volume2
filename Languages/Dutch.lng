@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Profielmap openen
 chbShowTrayHintOnVolumeChange_Caption=Weergeven bij wijziging van het volume
 chbMuteOnZeroVolume_Caption=Dempen wanneer het volume nul is
 btnLockDevicesVolume_Hint=Volume van apparaten vergrendelen
+btnLockBalance_Hint=Balans vergrendelen
 XiRemoteAccess_Caption=Externe toegang
 chbEnableRemoteAccess_Caption=Externe toegang inschakelen
 rbRunAsProgram_Caption=Als programma

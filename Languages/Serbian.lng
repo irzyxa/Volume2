@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Otvori fasciklu profila
 chbShowTrayHintOnVolumeChange_Caption=Prikaži pri promeni jačine zvuka
 chbMuteOnZeroVolume_Caption=Utišaj kada je jačina zvuka nula
 btnLockDevicesVolume_Hint=Zaključaj jačinu zvuka uređaja
+btnLockBalance_Hint=Zaključaj nivo kanala
 XiRemoteAccess_Caption=Daljinski pristup
 chbEnableRemoteAccess_Caption=Omogući daljinski pristup
 rbRunAsProgram_Caption=Kao program

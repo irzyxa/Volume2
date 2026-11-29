@@ -358,6 +358,7 @@ lblProfileFolder_Caption=配置資料夾
 chbShowTrayHintOnVolumeChange_Caption=音量變更時顯示
 chbMuteOnZeroVolume_Caption=音量為零時靜音
 btnLockDevicesVolume_Hint=鎖定裝置音量
+btnLockBalance_Hint=鎖定平衡
 XiRemoteAccess_Caption=遠端存取
 chbEnableRemoteAccess_Caption=啟用遠端存取
 rbRunAsProgram_Caption=以程式方式

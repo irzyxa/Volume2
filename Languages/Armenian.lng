@@ -358,6 +358,7 @@ lblProfileFolder_Caption=Պրոֆիլի թղթապանակը
 chbShowTrayHintOnVolumeChange_Caption=Ցույց տալ ձայնի փոփոխության դեպքում
 chbMuteOnZeroVolume_Caption=Անջատել ձայնը, երբ բարձրությունը զրո է
 btnLockDevicesVolume_Hint=Կողպել սարքերի ձայնի բարձրությունը
+btnLockBalance_Hint=Կողպել հավասարակշռությունը
 XiRemoteAccess_Caption=Հեռակա մուտք
 chbEnableRemoteAccess_Caption=Միացնել հեռակա մուտքը
 rbRunAsProgram_Caption=Որպես ծրագիր
