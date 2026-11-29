@@ -605,6 +605,7 @@ actnAddFromFile_Caption=เลือกไฟล์
 actnAddFromProc_Caption=เลือกโปรเซส
 LBright_Caption=ความสว่าง
 LDevice_Caption=อุปกรณ์:   
+LMonitor_Caption=จอภาพ:
 chbStartingAt_Caption=เริ่มเวลา:
 lblEndingAt_Caption=สิ้นสุดเวลา:
 CBLimitRuns_Caption=จำนวนครั้งที่เรียกใช้:

@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Välj fil
 actnAddFromProc_Caption=Välj process
 LBright_Caption=Ljusstyrka
 LDevice_Caption=Enhet:
+LMonitor_Caption=Skärm:
 chbStartingAt_Caption=Startar:
 lblEndingAt_Caption=Slutar:
 CBLimitRuns_Caption=Antal körningar:

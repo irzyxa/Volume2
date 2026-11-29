@@ -605,6 +605,7 @@ actnAddFromFile_Caption=בחר קובץ
 actnAddFromProc_Caption=בחר תהליך
 LBright_Caption=בהירות
 LDevice_Caption=התקן:   
+LMonitor_Caption=מסך:
 chbStartingAt_Caption=מתחיל ב:
 lblEndingAt_Caption=מסתיים ב:
 CBLimitRuns_Caption=מספר הפעלות:

@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Sélectionner le fichier
 actnAddFromProc_Caption=Sélectionner le processus
 LBright_Caption=Luminosité
 LDevice_Caption=Périphérique :
+LMonitor_Caption=Écran :
 chbStartingAt_Caption=Démarre à :
 lblEndingAt_Caption=Fini à :
 CBLimitRuns_Caption=Nombre de lancement :

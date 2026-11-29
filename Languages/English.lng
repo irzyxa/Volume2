@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Select file
 actnAddFromProc_Caption=Select process
 LBright_Caption=Brightness
 LDevice_Caption=Device:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Starting at:
 lblEndingAt_Caption=Ending at:
 CBLimitRuns_Caption=Number of runs:

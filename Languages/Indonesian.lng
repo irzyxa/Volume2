@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Pilih file
 actnAddFromProc_Caption=Pilih proses
 LBright_Caption=Kecerahan
 LDevice_Caption=Perangkat:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Dimulai pada:
 lblEndingAt_Caption=Berakhir pada:
 CBLimitRuns_Caption=Jumlah yang berjalan:

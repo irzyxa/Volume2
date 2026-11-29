@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Dosya seç
 actnAddFromProc_Caption=İşlem seç
 LBright_Caption=Parlaklık
 LDevice_Caption=Aygıt:   
+LMonitor_Caption=Monitör:
 chbStartingAt_Caption=Başlangıç:
 lblEndingAt_Caption=Bitiş:
 CBLimitRuns_Caption=Çalışma sayısı:

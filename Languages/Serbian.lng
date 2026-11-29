@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Izaberi datoteku
 actnAddFromProc_Caption=Izaberi proces
 LBright_Caption=Osvetljenost
 LDevice_Caption=Uređaj:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Počinje u:
 lblEndingAt_Caption=Završava se u:
 CBLimitRuns_Caption=Broj pokretanja:

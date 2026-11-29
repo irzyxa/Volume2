@@ -605,6 +605,7 @@ actnAddFromFile_Caption=اختيار ملف
 actnAddFromProc_Caption=اختيار عملية
 LBright_Caption=السطوع
 LDevice_Caption=الجهاز:
+LMonitor_Caption=الشاشة:
 chbStartingAt_Caption=يبدأ في:
 lblEndingAt_Caption=ينتهي في:
 CBLimitRuns_Caption=عدد مرات التشغيل:

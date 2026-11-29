@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Vybrať súbor
 actnAddFromProc_Caption=Vybrať proces
 LBright_Caption=Jas
 LDevice_Caption=Zariadenie:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Začiatok:
 lblEndingAt_Caption=Koniec:
 CBLimitRuns_Caption=Počet spustení:

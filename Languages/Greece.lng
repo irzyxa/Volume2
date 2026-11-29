@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Επιλέξτε αρχείο
 actnAddFromProc_Caption=Επιλέξτε διεργασία
 LBright_Caption=Φωτεινότητα
 LDevice_Caption=Συσκευή:
+LMonitor_Caption=Οθόνη:
 chbStartingAt_Caption=Αρχίζει σε:
 lblEndingAt_Caption=Λήγει σε:
 CBLimitRuns_Caption=Αριθμός ακολουθιών:

@@ -605,6 +605,7 @@ actnAddFromFile_Caption=ფაილის არჩევა
 actnAddFromProc_Caption=პროცესის არჩევა
 LBright_Caption=სიკაშკაშე
 LDevice_Caption=მოწყობილობა:   
+LMonitor_Caption=მონიტორი:
 chbStartingAt_Caption=დაწყება:
 lblEndingAt_Caption=დასრულება:
 CBLimitRuns_Caption=გაშვებების რაოდენობა:

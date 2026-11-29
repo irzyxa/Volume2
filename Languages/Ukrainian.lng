@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Вибрати файл
 actnAddFromProc_Caption=Вибрати процес
 LBright_Caption=Яскравість
 LDevice_Caption=Пристрій: 
+LMonitor_Caption=Монітор:
 chbStartingAt_Caption=Початок:
 lblEndingAt_Caption=Кінець:
 CBLimitRuns_Caption=Кідькість запусків:

@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Выбрать файл
 actnAddFromProc_Caption=Выбрать процесс
 LBright_Caption=Яркость
 LDevice_Caption=Устройство: 
+LMonitor_Caption=Монитор:
 chbStartingAt_Caption=Начать:
 lblEndingAt_Caption=Закончить:
 CBLimitRuns_Caption=Количество запусков:

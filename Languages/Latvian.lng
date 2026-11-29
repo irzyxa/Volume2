@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Izvēlēties failu
 actnAddFromProc_Caption=Izvēlēties procesu
 LBright_Caption=Spilgtums
 LDevice_Caption=Iekārta: 
+LMonitor_Caption=Monitors:
 chbStartingAt_Caption=Sākums:
 lblEndingAt_Caption=Beigas:
 CBLimitRuns_Caption=Palaišanas reižu skaits:

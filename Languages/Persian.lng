@@ -605,6 +605,7 @@ actnAddFromFile_Caption=انتخاب فایل
 actnAddFromProc_Caption=انتخاب عملیات
 LBright_Caption=روشنایی
 LDevice_Caption=دستگاه:   
+LMonitor_Caption=نمایشگر:
 chbStartingAt_Caption=شروع در:
 lblEndingAt_Caption=خاتمه در:
 CBLimitRuns_Caption=تعداد اجراها:

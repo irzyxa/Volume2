@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Ընտրել ֆայլը
 actnAddFromProc_Caption=Ընտրել գործընթացը
 LBright_Caption=Պայծառություն
 LDevice_Caption=Սարքավորում
+LMonitor_Caption=Մոնիտոր:
 chbStartingAt_Caption=Սկիզբ՝
 lblEndingAt_Caption=Ավարտ՝
 CBLimitRuns_Caption=Գործարկումների քանակ՝

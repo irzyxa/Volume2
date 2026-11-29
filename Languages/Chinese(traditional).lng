@@ -605,6 +605,7 @@ actnAddFromFile_Caption=選擇檔案
 actnAddFromProc_Caption=選擇程序
 LBright_Caption=亮度
 LDevice_Caption=裝置：
+LMonitor_Caption=螢幕：
 chbStartingAt_Caption=開始於：
 lblEndingAt_Caption=結束於：
 CBLimitRuns_Caption=執行次數：

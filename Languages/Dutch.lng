@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Selecteer bestand
 actnAddFromProc_Caption=Selecteer proces
 LBright_Caption=Helderheid
 LDevice_Caption=Apparaat:
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Begint om:
 lblEndingAt_Caption=Eindigt om:
 CBLimitRuns_Caption=Aantal keren uitvoeren:

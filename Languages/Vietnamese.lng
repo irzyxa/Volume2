@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Chọn tập tin
 actnAddFromProc_Caption=Chọn tiến trình
 LBright_Caption=Độ sáng
 LDevice_Caption=Thiết bị:   
+LMonitor_Caption=Màn hình:
 chbStartingAt_Caption=Bắt đầu tại:
 lblEndingAt_Caption=Kết thúc lúc:
 CBLimitRuns_Caption=Số lần chạy:

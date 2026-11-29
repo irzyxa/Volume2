@@ -605,6 +605,7 @@ actnAddFromFile_Caption=파일 선택
 actnAddFromProc_Caption=프로세스 선택
 LBright_Caption=밝기
 LDevice_Caption=장치:   
+LMonitor_Caption=모니터:
 chbStartingAt_Caption=시작 시간:
 lblEndingAt_Caption=종료 시간:
 CBLimitRuns_Caption=실행 횟수:

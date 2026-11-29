@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Интихоби файл
 actnAddFromProc_Caption=Раванди интихоб
 LBright_Caption=Дурахшӣ
 LDevice_Caption=Дастгоҳ: 
+LMonitor_Caption=Монитор:
 chbStartingAt_Caption=Оғоз кардан:
 lblEndingAt_Caption=Анҷом додан:
 CBLimitRuns_Caption=Шумораи  оғоз:

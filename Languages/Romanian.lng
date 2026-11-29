@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Selectează fișier
 actnAddFromProc_Caption=Selectează proces
 LBright_Caption=Luminozitate
 LDevice_Caption=Dispozitiv:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Începe la:
 lblEndingAt_Caption=Se termină la:
 CBLimitRuns_Caption=Număr de rulări:

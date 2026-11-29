@@ -605,6 +605,7 @@ actnAddFromFile_Caption=Fájl kiválasztása
 actnAddFromProc_Caption=Folyamat kiválasztása
 LBright_Caption=Fényerő
 LDevice_Caption=Eszköz:   
+LMonitor_Caption=Monitor:
 chbStartingAt_Caption=Kezdés:
 lblEndingAt_Caption=Befejezés:
 CBLimitRuns_Caption=Futtatások száma:

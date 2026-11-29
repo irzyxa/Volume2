@@ -605,6 +605,7 @@ actnAddFromFile_Caption=选择文件
 actnAddFromProc_Caption=选择进程
 LBright_Caption=亮度
 LDevice_Caption=设备：
+LMonitor_Caption=显示器：
 chbStartingAt_Caption=开始在:
 lblEndingAt_Caption=结束在:
 CBLimitRuns_Caption=运行次数:
