@@ -480,6 +480,7 @@ Label_MixerSystemSounds=เสียงระบบ
 Label_MixerTitle=ตัวผสมเสียง
 Label_MixerVerticalLayout=เลย์เอาต์แนวตั้ง
 Label_MixerListLayout=เลย์เอาต์รายการ
+Label_MainDisplay=หน้าจอหลัก
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=รายการแอปพลิเคชัน

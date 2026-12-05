@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Systemlyder
 Label_MixerTitle=Volummikser
 Label_MixerVerticalLayout=Loddrett oppsett
 Label_MixerListLayout=Listeoppsett
+Label_MainDisplay=Hovedskjerm
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste over programmer

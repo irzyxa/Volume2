@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Järjestelmän äänet
 Label_MixerTitle=Äänenvoimakkuuden sekoitin
 Label_MixerVerticalLayout=Pystyasettelu
 Label_MixerListLayout=Luetteloasettelu
+Label_MainDisplay=Ensisijainen näyttö
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Sovellusluettelo

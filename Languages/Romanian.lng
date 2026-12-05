@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Sunete de sistem
 Label_MixerTitle=Mixer volum
 Label_MixerVerticalLayout=Aspect vertical
 Label_MixerListLayout=Aspect listă
+Label_MainDisplay=Display principal
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Listă de aplicații

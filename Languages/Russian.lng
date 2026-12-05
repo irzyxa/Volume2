@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Системные звуки
 Label_MixerTitle=Микшер громкости
 Label_MixerVerticalLayout=Вертикальный вид
 Label_MixerListLayout=Вид списком
+Label_MainDisplay=Основной монитор
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Список приложений

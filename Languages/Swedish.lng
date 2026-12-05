@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Systemljud
 Label_MixerTitle=Volymmixer
 Label_MixerVerticalLayout=Vertikal layout
 Label_MixerListLayout=Listlayout
+Label_MainDisplay=Huvudskärm
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista över applikationer

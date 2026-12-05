@@ -480,6 +480,7 @@ Label_MixerSystemSounds=صداهای سیستم
 Label_MixerTitle=میکسر ولوم
 Label_MixerVerticalLayout=چیدمان عمودی
 Label_MixerListLayout=چیدمان فهرستی
+Label_MainDisplay=نمایشگر اصلی
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=فهرست برنامه ها

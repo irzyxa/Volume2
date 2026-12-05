@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Suara sistem
 Label_MixerTitle=Mixer volume
 Label_MixerVerticalLayout=Tata letak vertikal
 Label_MixerListLayout=Tata letak daftar
+Label_MainDisplay=Display utama
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Daftar aplikasi

@@ -480,6 +480,7 @@ Label_MixerSystemSounds=系统声音
 Label_MixerTitle=音量合成器
 Label_MixerVerticalLayout=垂直布局
 Label_MixerListLayout=列表布局
+Label_MainDisplay=主显示器
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=应用程序列表

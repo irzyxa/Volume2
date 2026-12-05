@@ -480,6 +480,7 @@ Label_MixerSystemSounds=システム音
 Label_MixerTitle=音量ミキサー
 Label_MixerVerticalLayout=縦レイアウト
 Label_MixerListLayout=リストレイアウト
+Label_MainDisplay=メインディスプレイ
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=アプリケーションの一覧

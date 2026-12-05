@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Systémové zvuky
 Label_MixerTitle=Zmiešavač hlasitosti
 Label_MixerVerticalLayout=Zvislé rozloženie
 Label_MixerListLayout=Rozloženie zoznamu
+Label_MainDisplay=Hlavná obrazovka
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Zoznam aplikácií

@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Zvukovi sustava
 Label_MixerTitle=Mješač glasnoće
 Label_MixerVerticalLayout=Okomiti raspored
 Label_MixerListLayout=Raspored popisom
+Label_MainDisplay=Glavni zaslon
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Popis aplikacija

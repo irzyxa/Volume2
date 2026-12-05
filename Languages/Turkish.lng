@@ -480,6 +480,7 @@ Label_MixerSystemSounds=Sistem sesleri
 Label_MixerTitle=Ses karıştırıcı
 Label_MixerVerticalLayout=Dikey düzen
 Label_MixerListLayout=Liste düzeni
+Label_MainDisplay=Ana ekran
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Uygulama listesi

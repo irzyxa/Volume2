@@ -480,6 +480,7 @@ Label_MixerSystemSounds=সিস্টেমের শব্দ
 Label_MixerTitle=ভলিউম মিক্সার
 Label_MixerVerticalLayout=উল্লম্ব বিন্যাস
 Label_MixerListLayout=তালিকা বিন্যাস
+Label_MainDisplay=প্রধান ডিসপ্লে
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=অ্যাপ্লিকেশনের তালিকা

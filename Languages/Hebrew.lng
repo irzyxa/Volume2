@@ -480,6 +480,7 @@ Label_MixerSystemSounds=צלילי מערכת
 Label_MixerTitle=מערבל עוצמת הקול
 Label_MixerVerticalLayout=פריסה אנכית
 Label_MixerListLayout=פריסת רשימה
+Label_MainDisplay=הצג הראשי
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=רשימת יישומים
