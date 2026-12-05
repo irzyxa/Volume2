@@ -615,6 +615,9 @@ aOnLockPC_Caption=Przy blokowaniu PC
 aOnUnlockPC_Caption=Przy odblokowywaniu PC
 aAfterIdleTime_Caption=Po czasie bezczynności
 aSetDefaultDevice_Caption=Ustaw urządzenie domyślne
+aSetAppVolume_Caption=Ustaw głośność aplikacji
+chbOnlyIfFull_Caption=Tylko jeśli startuje na 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe lub * dla wszystkich aplikacji
 aAfterCloseProgram_Caption=Po zamknięciu aplikacji
 
 [FmProjectHelp]

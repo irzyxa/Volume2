@@ -615,6 +615,9 @@ aOnLockPC_Caption=عند قفل الكمبيوتر
 aOnUnlockPC_Caption=عند إلغاء قفل الكمبيوتر
 aAfterIdleTime_Caption=بعد فترة خمول
 aSetDefaultDevice_Caption=تعيين الجهاز الافتراضي
+aSetAppVolume_Caption=ضبط حجم التطبيق
+chbOnlyIfFull_Caption=فقط إذا بدأ بنسبة 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe، أو * لكل التطبيقات
 aAfterCloseProgram_Caption=بعد إغلاق التطبيق
 
 [FmProjectHelp]

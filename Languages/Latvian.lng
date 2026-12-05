@@ -615,6 +615,9 @@ aOnLockPC_Caption=Bloķējot datoru
 aOnUnlockPC_Caption=Atbloķējot datoru
 aAfterIdleTime_Caption=Pēc dīkstāves laika
 aSetDefaultDevice_Caption=Iestatīt noklusējuma iekārtu
+aSetAppVolume_Caption=Iestatīt programmas skaļumu
+chbOnlyIfFull_Caption=Tikai, ja sākas ar 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe vai * visām programmām
 aAfterCloseProgram_Caption=Pēc programmas aizvēršanas
 
 [FmProjectHelp]

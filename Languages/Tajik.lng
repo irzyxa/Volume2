@@ -615,6 +615,9 @@ aOnLockPC_Caption=Ҳангоми қулфи компютер
 aOnUnlockPC_Caption=Ҳангоми кушодани қулфи компютер
 aAfterIdleTime_Caption=Пас аз бекорӣ
 aSetDefaultDevice_Caption=Дастгоҳи аслӣ
+aSetAppVolume_Caption=Насби баландии овози барнома
+chbOnlyIfFull_Caption=Танҳо агар бо 100% оғоз шавад
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe ё * барои ҳамаи барномаҳо
 aAfterCloseProgram_Caption=Пас аз пӯшидани барнома
 
 [FmProjectHelp]

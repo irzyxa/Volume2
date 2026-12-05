@@ -615,6 +615,9 @@ aOnLockPC_Caption=A számítógép zárolásakor
 aOnUnlockPC_Caption=A számítógép zárolásának feloldásakor
 aAfterIdleTime_Caption=Tétlenségi idő után
 aSetDefaultDevice_Caption=Alapértelmezett eszköz beállítása
+aSetAppVolume_Caption=Alkalmazás hangerejének beállítása
+chbOnlyIfFull_Caption=Csak ha 100%-on indul
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, vagy * minden alkalmazáshoz
 aAfterCloseProgram_Caption=Alkalmazás bezárása után
 
 [FmProjectHelp]

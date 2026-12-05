@@ -615,6 +615,9 @@ aOnLockPC_Caption=Ob zaklepanju računalnika
 aOnUnlockPC_Caption=Ob odklepanju računalnika
 aAfterIdleTime_Caption=Po času nedejavnosti
 aSetDefaultDevice_Caption=Nastavi privzeto napravo
+aSetAppVolume_Caption=Spremeni moč aplikacije
+chbOnlyIfFull_Caption=Samo če se začne pri 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe ali * za vse aplikacije
 aAfterCloseProgram_Caption=Po zaprtju aplikacije
 
 [FmProjectHelp]

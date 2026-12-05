@@ -615,6 +615,9 @@ aOnLockPC_Caption=هنگام قفل کردن رایانه
 aOnUnlockPC_Caption=هنگام باز کردن قفل رایانه
 aAfterIdleTime_Caption=پس از مدت بیکاری
 aSetDefaultDevice_Caption=تنظیم دستگاه پیش فرض
+aSetAppVolume_Caption=تنظیم ولوم برنامه
+chbOnlyIfFull_Caption=فقط اگر با 100% شروع شود
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe یا * برای همه برنامه‌ها
 aAfterCloseProgram_Caption=پس از بستن برنامه
 
 [FmProjectHelp]

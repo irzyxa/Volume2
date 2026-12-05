@@ -615,6 +615,9 @@ aOnLockPC_Caption=PC をロックする
 aOnUnlockPC_Caption=PC のロック解除
 aAfterIdleTime_Caption=待機時間後
 aSetDefaultDevice_Caption=デフォルトデバイス
+aSetAppVolume_Caption=アプリケーションの音量のセット
+chbOnlyIfFull_Caption=100% で開始する場合のみ
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe、またはすべてのアプリケーションは *
 aAfterCloseProgram_Caption=アプリケーション終了後
 
 [FmProjectHelp]

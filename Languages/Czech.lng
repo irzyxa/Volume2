@@ -615,6 +615,9 @@ aOnLockPC_Caption=Při zamčení PC
 aOnUnlockPC_Caption=Při odemčení PC
 aAfterIdleTime_Caption=Po době nečinnosti
 aSetDefaultDevice_Caption=Nastavit výchozí zařízení
+aSetAppVolume_Caption=Nastavit hlasitost aplikace
+chbOnlyIfFull_Caption=Pouze pokud začíná na 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, nebo * pro všechny aplikace
 aAfterCloseProgram_Caption=Po zavření aplikace
 
 [FmProjectHelp]

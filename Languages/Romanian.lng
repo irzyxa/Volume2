@@ -615,6 +615,9 @@ aOnLockPC_Caption=La blocarea PC-ului
 aOnUnlockPC_Caption=La deblocarea PC-ului
 aAfterIdleTime_Caption=După un timp de inactivitate
 aSetDefaultDevice_Caption=Setează dispozitiv implicit
+aSetAppVolume_Caption=Setează volumul aplicației
+chbOnlyIfFull_Caption=Doar dacă pornește la 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe sau * pentru toate aplicațiile
 aAfterCloseProgram_Caption=După închiderea aplicaţiei
 
 [FmProjectHelp]

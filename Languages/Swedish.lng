@@ -615,6 +615,9 @@ aOnLockPC_Caption=När datorn låses
 aOnUnlockPC_Caption=När datorn låses upp
 aAfterIdleTime_Caption=Efter inaktivitet
 aSetDefaultDevice_Caption=Ange standardenhet
+aSetAppVolume_Caption=Ange programmets volym
+chbOnlyIfFull_Caption=Endast om det startar på 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, eller * för alla program
 aAfterCloseProgram_Caption=Efter att programmet stängts
 
 [FmProjectHelp]

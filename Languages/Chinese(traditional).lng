@@ -615,6 +615,9 @@ aOnLockPC_Caption=鎖定電腦時
 aOnUnlockPC_Caption=解除鎖定電腦時
 aAfterIdleTime_Caption=閒置一段時間後
 aSetDefaultDevice_Caption=設置為預設裝置
+aSetAppVolume_Caption=設置應用程式音量
+chbOnlyIfFull_Caption=僅在以100%啟動時
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe，或 * 代表所有應用程式
 aAfterCloseProgram_Caption=應用程式關閉後
 
 [FmProjectHelp]

@@ -615,6 +615,9 @@ aOnLockPC_Caption=Bilgisayar Kitlendiğinde
 aOnUnlockPC_Caption=Bilgisayar Açıldığında
 aAfterIdleTime_Caption=Boşta kaldığında
 aSetDefaultDevice_Caption=Varsayılan aygıtı seç
+aSetAppVolume_Caption=Uygulama sesini ayarla
+chbOnlyIfFull_Caption=Yalnızca %100 ile başlarsa
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe veya * tüm uygulamalar için
 aAfterCloseProgram_Caption=Uygulama kapandıktan sonra
 
 [FmProjectHelp]

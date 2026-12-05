@@ -615,6 +615,9 @@ aOnLockPC_Caption=PC 잠금 시
 aOnUnlockPC_Caption=PC 잠금 해제 시
 aAfterIdleTime_Caption=유휴 시간 후
 aSetDefaultDevice_Caption=기본 장치 설정
+aSetAppVolume_Caption=응용 프로그램 볼륨 설정
+chbOnlyIfFull_Caption=100%로 시작하는 경우에만
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe 또는 * (모든 응용 프로그램)
 aAfterCloseProgram_Caption=프로그램을 닫은 후
 
 [FmProjectHelp]

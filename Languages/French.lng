@@ -615,6 +615,9 @@ aOnLockPC_Caption=Au verrouillage du PC
 aOnUnlockPC_Caption=Au déverrouillage du PC
 aAfterIdleTime_Caption=Après une période d'inactivité
 aSetDefaultDevice_Caption=Définir les périphériques par défaut
+aSetAppVolume_Caption=Régler le volume de l'application
+chbOnlyIfFull_Caption=Seulement s'il démarre à 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, ou * pour toutes les applications
 aAfterCloseProgram_Caption=Après la fermeture de l'application
 
 [FmProjectHelp]

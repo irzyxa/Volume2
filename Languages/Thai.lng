@@ -615,6 +615,9 @@ aOnLockPC_Caption=เมื่อล็อกคอมพิวเตอร์
 aOnUnlockPC_Caption=เมื่อปลดล็อกคอมพิวเตอร์
 aAfterIdleTime_Caption=หลังจากไม่มีการใช้งาน
 aSetDefaultDevice_Caption=ตั้งอุปกรณ์เริ่มต้น
+aSetAppVolume_Caption=ตั้งระดับเสียงแอปพลิเคชัน
+chbOnlyIfFull_Caption=เฉพาะเมื่อเริ่มที่ 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe หรือ * สำหรับทุกแอปพลิเคชัน
 aAfterCloseProgram_Caption=หลังจากปิดแอปพลิเคชัน
 
 [FmProjectHelp]

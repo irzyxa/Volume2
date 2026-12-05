@@ -615,6 +615,9 @@ aOnLockPC_Caption=Համակարգիչը կողպելիս
 aOnUnlockPC_Caption=Համակարգիչն ապակողպելիս
 aAfterIdleTime_Caption=Անգործության ժամանակից հետո
 aSetDefaultDevice_Caption=Սահմանել լռելյայն սարքը
+aSetAppVolume_Caption=Կարգավորել ծրագրի ձայնի բարձրությունը
+chbOnlyIfFull_Caption=Միայն եթե սկսվում է 100%-ով
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, կամ * բոլոր ծրագրերի համար
 aAfterCloseProgram_Caption=Ծրագիրը փակելուց հետո
 
 [FmProjectHelp]

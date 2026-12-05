@@ -615,6 +615,9 @@ aOnLockPC_Caption=Στο κλείδωμα PC
 aOnUnlockPC_Caption=Στο ξεκλείδωμα PC
 aAfterIdleTime_Caption=Μετά το χρόνο αδράνειας
 aSetDefaultDevice_Caption=Συσκευή αναπαραγωγής
+aSetAppVolume_Caption=Ορισμός έντασης εφαρμογής
+chbOnlyIfFull_Caption=Μόνο αν ξεκινά στο 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe ή * για όλες τις εφαρμογές
 aAfterCloseProgram_Caption=Μετά το κλείσιμο της εφαρμογής
 
 [FmProjectHelp]

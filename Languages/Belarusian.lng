@@ -615,6 +615,9 @@ aOnLockPC_Caption=Заблякаваны ПК
 aOnUnlockPC_Caption=Разблякаваны ПК
 aAfterIdleTime_Caption=Пасьля бязьдзеяньня ПК
 aSetDefaultDevice_Caption=Дапомная прылада
+aSetAppVolume_Caption=Устанавіць гучнасьць аплікацыі
+chbOnlyIfFull_Caption=Толькі калі запускаецца на 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, або * для ўсіх аплікацый
 aAfterCloseProgram_Caption=Пасьля закрыцьця аплікацыі
 
 [FmProjectHelp]

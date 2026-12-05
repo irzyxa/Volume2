@@ -615,6 +615,9 @@ aOnLockPC_Caption=При блокуванні ПК
 aOnUnlockPC_Caption=При розблокуванні ПК
 aAfterIdleTime_Caption=Після простою ПК
 aSetDefaultDevice_Caption=Пристрій за замовчуванням
+aSetAppVolume_Caption=Встановити гучність програми
+chbOnlyIfFull_Caption=Лише якщо запускається на 100%
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe або * для всіх програм
 aAfterCloseProgram_Caption=Після закриття
 
 [FmProjectHelp]

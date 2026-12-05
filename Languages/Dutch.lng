@@ -615,6 +615,9 @@ aOnLockPC_Caption=Bij vergrendelen van de pc
 aOnUnlockPC_Caption=Bij ontgrendelen van de pc
 aAfterIdleTime_Caption=Na inactiviteit
 aSetDefaultDevice_Caption=Instellen standaard apparaat
+aSetAppVolume_Caption=Programmavolume instellen
+chbOnlyIfFull_Caption=Alleen als het op 100% start
+ERunAfterProgramName_AllAppsHint=game.exe; player.exe, of * voor alle programma's
 aAfterCloseProgram_Caption=Na sluiten van toepassing
 
 [FmProjectHelp]
