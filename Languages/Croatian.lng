@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Postavi glasnoću aplikacije
 chbOnlyIfFull_Caption=Samo ako počinje na 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe ili * za svaku aplikaciju
 aAfterCloseProgram_Caption=Nakon zatvaranja aplikacije
+actnCodeD_Caption=%D - uređaj
+actnCodeDF_Caption=%DF - uređaj (zvučna kartica)
+actnCodeV_Caption=%V - glasnoća
+actnCodeA_Caption=%A - apsolutna glasnoća
+actnCodeDB_Caption=%dB - decibeli
+actnCodeS_Caption=%S - stanje uklj./isklj.
+actnCodeChN_Caption=%ChN - broj aktivnog kanala
+actnCodeNL_Caption=%NL - novi redak
+actnCodeDate_Caption=%Date - Datum
+actnCodeTime_Caption=%Time - Vrijeme
+actnCodeDateTime_Caption=%DateTime - Datum i vrijeme
+actnCodeTitle_Caption=%t - Naslov skladbe
+actnCodeArtist_Caption=%a - Izvođač
+actnCodePlayer_Caption=%n - Reproduktor
+actnCodeElapsed_Caption=%e - Proteklo vrijeme
+actnCodeLength_Caption=%d - Duljina skladbe
+actnCodeRemaining_Caption=%r - Preostalo vrijeme
+actnCodePosition_Caption=%p - Položaj u postocima
+actnCodePercent_Caption=%% - Znak postotka
+actnCodesClear_Caption=Očisti
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donacije

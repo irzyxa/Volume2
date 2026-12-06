@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Set application volume
 chbOnlyIfFull_Caption=Only if it starts at 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, or * for every app
 aAfterCloseProgram_Caption=After close application
+actnCodeD_Caption=%D - Device
+actnCodeDF_Caption=%DF - Device (Sound Card)
+actnCodeV_Caption=%V - Volume
+actnCodeA_Caption=%A - Absolute volume
+actnCodeDB_Caption=%dB - Decibels
+actnCodeS_Caption=%S - Status On/Off
+actnCodeChN_Caption=%ChN - Active channel number
+actnCodeNL_Caption=%NL - New Line
+actnCodeDate_Caption=%Date - Date
+actnCodeTime_Caption=%Time - Time
+actnCodeDateTime_Caption=%DateTime - Date and time
+actnCodeTitle_Caption=%t - Track title
+actnCodeArtist_Caption=%a - Artist
+actnCodePlayer_Caption=%n - Player
+actnCodeElapsed_Caption=%e - Elapsed time
+actnCodeLength_Caption=%d - Track length
+actnCodeRemaining_Caption=%r - Remaining time
+actnCodePosition_Caption=%p - Position in percent
+actnCodePercent_Caption=%% - Percent sign
+actnCodesClear_Caption=Clear
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donations

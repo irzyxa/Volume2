@@ -621,6 +621,26 @@ aSetAppVolume_Caption=ضبط حجم التطبيق
 chbOnlyIfFull_Caption=فقط إذا بدأ بنسبة 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe، أو * لكل التطبيقات
 aAfterCloseProgram_Caption=بعد إغلاق التطبيق
+actnCodeD_Caption=%D - الجهاز
+actnCodeDF_Caption=%DF - الجهاز (بطاقة الصوت)
+actnCodeV_Caption=%V - مستوى الصوت
+actnCodeA_Caption=%A - مستوى الصوت المطلق
+actnCodeDB_Caption=%dB - ديسيبل
+actnCodeS_Caption=%S - الحالة تشغيل/إيقاف
+actnCodeChN_Caption=%ChN - رقم القناة النشطة
+actnCodeNL_Caption=%NL - سطر جديد
+actnCodeDate_Caption=%Date - التاريخ
+actnCodeTime_Caption=%Time - الوقت
+actnCodeDateTime_Caption=%DateTime - التاريخ والوقت
+actnCodeTitle_Caption=%t - عنوان المقطع
+actnCodeArtist_Caption=%a - الفنان
+actnCodePlayer_Caption=%n - المشغّل
+actnCodeElapsed_Caption=%e - الوقت المنقضي
+actnCodeLength_Caption=%d - مدة المقطع
+actnCodeRemaining_Caption=%r - الوقت المتبقي
+actnCodePosition_Caption=%p - الموضع بالنسبة المئوية
+actnCodePercent_Caption=%% - علامة النسبة المئوية
+actnCodesClear_Caption=مسح
 
 [FmProjectHelp]
 FmProjectHelp_Caption=التبرعات

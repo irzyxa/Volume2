@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Atur volume aplikasi
 chbOnlyIfFull_Caption=Hanya jika mulai di 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, atau * untuk semua aplikasi
 aAfterCloseProgram_Caption=Setelah aplikasi ditutup
+actnCodeD_Caption=%D - Perangkat
+actnCodeDF_Caption=%DF - Perangkat (Sound Card)
+actnCodeV_Caption=%V - Volume
+actnCodeA_Caption=%A - Volume absolut
+actnCodeDB_Caption=%dB - Desibel
+actnCodeS_Caption=%S - Status Aktif/Nonaktif
+actnCodeChN_Caption=%ChN - Jumlah saluran aktif
+actnCodeNL_Caption=%NL - Garis Baru
+actnCodeDate_Caption=%Date - Tanggal
+actnCodeTime_Caption=%Time - Waktu
+actnCodeDateTime_Caption=%DateTime - Tanggal dan waktu
+actnCodeTitle_Caption=%t - Judul lagu
+actnCodeArtist_Caption=%a - Artis
+actnCodePlayer_Caption=%n - Pemutar
+actnCodeElapsed_Caption=%e - Waktu berlalu
+actnCodeLength_Caption=%d - Durasi lagu
+actnCodeRemaining_Caption=%r - Sisa waktu
+actnCodePosition_Caption=%p - Posisi dalam persen
+actnCodePercent_Caption=%% - Tanda persen
+actnCodesClear_Caption=Bersihkan
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donasi

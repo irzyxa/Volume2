@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Setează volumul aplicației
 chbOnlyIfFull_Caption=Doar dacă pornește la 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe sau * pentru toate aplicațiile
 aAfterCloseProgram_Caption=După închiderea aplicației
+actnCodeD_Caption=%D - Dispozitiv
+actnCodeDF_Caption=%DF - Dispozitiv (Sound Card)
+actnCodeV_Caption=%V - Volum
+actnCodeA_Caption=%A - Volum Absolut
+actnCodeDB_Caption=%dB - Decibeli
+actnCodeS_Caption=%S - Status Pornit/Oprit
+actnCodeChN_Caption=%ChN - Număr canal activ
+actnCodeNL_Caption=%NL - Linie Nouă
+actnCodeDate_Caption=%Date - Data
+actnCodeTime_Caption=%Time - Ora
+actnCodeDateTime_Caption=%DateTime - Data și ora
+actnCodeTitle_Caption=%t - Titlul piesei
+actnCodeArtist_Caption=%a - Artist
+actnCodePlayer_Caption=%n - Player
+actnCodeElapsed_Caption=%e - Timp scurs
+actnCodeLength_Caption=%d - Durata piesei
+actnCodeRemaining_Caption=%r - Timp rămas
+actnCodePosition_Caption=%p - Poziția în procente
+actnCodePercent_Caption=%% - Semnul procent
+actnCodesClear_Caption=Curăță
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donații

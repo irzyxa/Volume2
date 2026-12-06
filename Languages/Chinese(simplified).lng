@@ -621,6 +621,26 @@ aSetAppVolume_Caption=设置应用程序音量
 chbOnlyIfFull_Caption=仅当以100%启动时
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe，或 * 表示所有应用程序
 aAfterCloseProgram_Caption=应用程序关闭后
+actnCodeD_Caption=%D - 当前音频设备
+actnCodeDF_Caption=%DF - 当前音频设备（声卡）
+actnCodeV_Caption=%V - 音量（0-100）
+actnCodeA_Caption=%A - 音量（0-65535）
+actnCodeDB_Caption=%dB - 分贝
+actnCodeS_Caption=%S - 运行状态（开/关）
+actnCodeChN_Caption=%ChN - 活动通道编号
+actnCodeNL_Caption=%NL - 换行
+actnCodeDate_Caption=%Date - 日期
+actnCodeTime_Caption=%Time - 时间
+actnCodeDateTime_Caption=%DateTime - 日期和时间
+actnCodeTitle_Caption=%t - 曲目标题
+actnCodeArtist_Caption=%a - 艺术家
+actnCodePlayer_Caption=%n - 播放器
+actnCodeElapsed_Caption=%e - 已播放时间
+actnCodeLength_Caption=%d - 曲目长度
+actnCodeRemaining_Caption=%r - 剩余时间
+actnCodePosition_Caption=%p - 位置百分比
+actnCodePercent_Caption=%% - 百分号
+actnCodesClear_Caption=清除
 
 [FmProjectHelp]
 FmProjectHelp_Caption=捐赠

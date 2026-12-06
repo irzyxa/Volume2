@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Uygulama sesini ayarla
 chbOnlyIfFull_Caption=Yalnızca %100 ile başlarsa
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe veya * tüm uygulamalar için
 aAfterCloseProgram_Caption=Uygulama kapandıktan sonra
+actnCodeD_Caption=%D - Aygıt
+actnCodeDF_Caption=%DF - Aygıt (Ses kartı)
+actnCodeV_Caption=%V - Ses
+actnCodeA_Caption=%A - Mutlak ses
+actnCodeDB_Caption=%dB - Desibel
+actnCodeS_Caption=%S - Durum açık/kapalı
+actnCodeChN_Caption=%ChN - Aktif kanal numarası
+actnCodeNL_Caption=%NL - Yeni Hat
+actnCodeDate_Caption=%Date - Tarih
+actnCodeTime_Caption=%Time - Saat
+actnCodeDateTime_Caption=%DateTime - Tarih ve saat
+actnCodeTitle_Caption=%t - Parça başlığı
+actnCodeArtist_Caption=%a - Sanatçı
+actnCodePlayer_Caption=%n - Oynatıcı
+actnCodeElapsed_Caption=%e - Geçen süre
+actnCodeLength_Caption=%d - Parça uzunluğu
+actnCodeRemaining_Caption=%r - Kalan süre
+actnCodePosition_Caption=%p - Yüzde olarak konum
+actnCodePercent_Caption=%% - Yüzde işareti
+actnCodesClear_Caption=Temizle
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Destekler

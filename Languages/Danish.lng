@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Angiv programlydstyrke
 chbOnlyIfFull_Caption=Kun hvis den starter på 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe eller * for alle programmer
 aAfterCloseProgram_Caption=Efter programlukning
+actnCodeD_Caption=%D - Enhed
+actnCodeDF_Caption=%DF - Enhed (lydkort)
+actnCodeV_Caption=%V - Lydstyrke
+actnCodeA_Caption=%A - Absolut lydstyrke
+actnCodeDB_Caption=%dB - Decibel
+actnCodeS_Caption=%S - Status til/fra
+actnCodeChN_Caption=%ChN - Aktivt kanalnummer
+actnCodeNL_Caption=%NL - Ny linje
+actnCodeDate_Caption=%Date - Dato
+actnCodeTime_Caption=%Time - Tid
+actnCodeDateTime_Caption=%DateTime - Dato og tid
+actnCodeTitle_Caption=%t - Sporets titel
+actnCodeArtist_Caption=%a - Kunstner
+actnCodePlayer_Caption=%n - Afspiller
+actnCodeElapsed_Caption=%e - Forløbet tid
+actnCodeLength_Caption=%d - Sporets længde
+actnCodeRemaining_Caption=%r - Resterende tid
+actnCodePosition_Caption=%p - Position i procent
+actnCodePercent_Caption=%% - Procenttegn
+actnCodesClear_Caption=Ryd
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donationer

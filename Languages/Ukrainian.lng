@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Встановити гучність програми
 chbOnlyIfFull_Caption=Лише якщо запускається на 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe або * для всіх програм
 aAfterCloseProgram_Caption=Після закриття
+actnCodeD_Caption=%D - Пристрій
+actnCodeDF_Caption=%DF - Пристрій(Звукова карта)
+actnCodeV_Caption=%V - Гучність
+actnCodeA_Caption=%A - Абсолютна гучність
+actnCodeDB_Caption=%dB - Децибели
+actnCodeS_Caption=%S - Стан(вкл./викл.)
+actnCodeChN_Caption=%ChN - Номер активного каналу
+actnCodeNL_Caption=%NL - Новий рядок
+actnCodeDate_Caption=%Date - Дата
+actnCodeTime_Caption=%Time - Час
+actnCodeDateTime_Caption=%DateTime - Дата й час
+actnCodeTitle_Caption=%t - Назва треку
+actnCodeArtist_Caption=%a - Виконавець
+actnCodePlayer_Caption=%n - Програвач
+actnCodeElapsed_Caption=%e - Минулий час
+actnCodeLength_Caption=%d - Тривалість треку
+actnCodeRemaining_Caption=%r - Залишок часу
+actnCodePosition_Caption=%p - Позиція у відсотках
+actnCodePercent_Caption=%% - Знак відсотка
+actnCodesClear_Caption=Очистити
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Допомога проекту

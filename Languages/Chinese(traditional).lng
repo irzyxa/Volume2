@@ -621,6 +621,26 @@ aSetAppVolume_Caption=設置應用程式音量
 chbOnlyIfFull_Caption=僅在以100%啟動時
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe，或 * 代表所有應用程式
 aAfterCloseProgram_Caption=應用程式關閉後
+actnCodeD_Caption=%D - 聲音裝置
+actnCodeDF_Caption=%DF - 聲音裝置 (Sound Card)
+actnCodeV_Caption=%V - 音量
+actnCodeA_Caption=%A - 絕對音量（16位整數最大數值65535）
+actnCodeDB_Caption=%dB - 分貝
+actnCodeS_Caption=%S - 狀態 (開/關)
+actnCodeChN_Caption=%ChN - 活動通道编號
+actnCodeNL_Caption=%NL - 換行
+actnCodeDate_Caption=%Date - 日期
+actnCodeTime_Caption=%Time - 時間
+actnCodeDateTime_Caption=%DateTime - 日期和時間
+actnCodeTitle_Caption=%t - 曲目標題
+actnCodeArtist_Caption=%a - 演出者
+actnCodePlayer_Caption=%n - 播放器
+actnCodeElapsed_Caption=%e - 已播放時間
+actnCodeLength_Caption=%d - 曲目長度
+actnCodeRemaining_Caption=%r - 剩餘時間
+actnCodePosition_Caption=%p - 位置百分比
+actnCodePercent_Caption=%% - 百分號
+actnCodesClear_Caption=清除
 
 [FmProjectHelp]
 FmProjectHelp_Caption=贊助

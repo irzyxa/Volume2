@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Ange programmets volym
 chbOnlyIfFull_Caption=Endast om det startar på 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, eller * för alla program
 aAfterCloseProgram_Caption=Efter att programmet stängts
+actnCodeD_Caption=%D - Enhet
+actnCodeDF_Caption=%DF - Enhet (Sound Card)
+actnCodeV_Caption=%V - Volym
+actnCodeA_Caption=%A - Absolut volym
+actnCodeDB_Caption=%dB - Decibel
+actnCodeS_Caption=%S - Status på/av
+actnCodeChN_Caption=%ChN - Aktivt kanalnummer
+actnCodeNL_Caption=%NL - Ny linje
+actnCodeDate_Caption=%Date - Datum
+actnCodeTime_Caption=%Time - Tid
+actnCodeDateTime_Caption=%DateTime - Datum och tid
+actnCodeTitle_Caption=%t - Spårets titel
+actnCodeArtist_Caption=%a - Artist
+actnCodePlayer_Caption=%n - Spelare
+actnCodeElapsed_Caption=%e - Förfluten tid
+actnCodeLength_Caption=%d - Spårets längd
+actnCodeRemaining_Caption=%r - Återstående tid
+actnCodePosition_Caption=%p - Position i procent
+actnCodePercent_Caption=%% - Procenttecken
+actnCodesClear_Caption=Rensa
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donationer

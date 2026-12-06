@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Angi programvolum
 chbOnlyIfFull_Caption=Bare hvis det starter på 100 %
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, eller * for alle programmer
 aAfterCloseProgram_Caption=Etter programavslutning
+actnCodeD_Caption=%D - Enhet
+actnCodeDF_Caption=%DF - Enhet (lydkort)
+actnCodeV_Caption=%V - Volum
+actnCodeA_Caption=%A - Absolutt volum
+actnCodeDB_Caption=%dB - Desibel
+actnCodeS_Caption=%S - Status på/av
+actnCodeChN_Caption=%ChN - Aktivt kanalnummer
+actnCodeNL_Caption=%NL - Ny linje
+actnCodeDate_Caption=%Date - Dato
+actnCodeTime_Caption=%Time - Tid
+actnCodeDateTime_Caption=%DateTime - Dato og tid
+actnCodeTitle_Caption=%t - Sporets tittel
+actnCodeArtist_Caption=%a - Artist
+actnCodePlayer_Caption=%n - Spiller
+actnCodeElapsed_Caption=%e - Medgått tid
+actnCodeLength_Caption=%d - Sporets lengde
+actnCodeRemaining_Caption=%r - Gjenstående tid
+actnCodePosition_Caption=%p - Posisjon i prosent
+actnCodePercent_Caption=%% - Prosenttegn
+actnCodesClear_Caption=Tøm
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donasjoner

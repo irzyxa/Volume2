@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Aseta sovelluksen äänenvoimakkuus
 chbOnlyIfFull_Caption=Vain jos käynnistyy 100 %:lla
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe tai * kaikille sovelluksille
 aAfterCloseProgram_Caption=Sovelluksen sulkemisen jälkeen
+actnCodeD_Caption=%D - Laite
+actnCodeDF_Caption=%DF - Laite (äänikortti)
+actnCodeV_Caption=%V - Äänenvoimakkuus
+actnCodeA_Caption=%A - Absoluuttinen äänenvoimakkuus
+actnCodeDB_Caption=%dB - Desibelit
+actnCodeS_Caption=%S - Tila päällä/pois
+actnCodeChN_Caption=%ChN - Aktiivisen kanavan numero
+actnCodeNL_Caption=%NL - Rivinvaihto
+actnCodeDate_Caption=%Date - Päivämäärä
+actnCodeTime_Caption=%Time - Aika
+actnCodeDateTime_Caption=%DateTime - Päivämäärä ja aika
+actnCodeTitle_Caption=%t - Kappaleen nimi
+actnCodeArtist_Caption=%a - Esittäjä
+actnCodePlayer_Caption=%n - Soitin
+actnCodeElapsed_Caption=%e - Kulunut aika
+actnCodeLength_Caption=%d - Kappaleen pituus
+actnCodeRemaining_Caption=%r - Jäljellä oleva aika
+actnCodePosition_Caption=%p - Sijainti prosentteina
+actnCodePercent_Caption=%% - Prosenttimerkki
+actnCodesClear_Caption=Tyhjennä
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Lahjoitukset

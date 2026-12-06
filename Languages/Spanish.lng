@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Establecer volumen de la aplicación
 chbOnlyIfFull_Caption=Solo si empieza al 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, o * para todas las aplicaciones
 aAfterCloseProgram_Caption=Tras cerrar la aplicación
+actnCodeD_Caption=%D - Dispositivo
+actnCodeDF_Caption=%DF - Dispositivo (Sound Card)
+actnCodeV_Caption=%V - Volumen
+actnCodeA_Caption=%A - Volumen absoluto
+actnCodeDB_Caption=%dB - Decibelios
+actnCodeS_Caption=%S - Estado activado/desactivado
+actnCodeChN_Caption=%ChN - Numero de canal activo
+actnCodeNL_Caption=%NL - Nueva linea
+actnCodeDate_Caption=%Date - Fecha
+actnCodeTime_Caption=%Time - Hora
+actnCodeDateTime_Caption=%DateTime - Fecha y hora
+actnCodeTitle_Caption=%t - Título de la pista
+actnCodeArtist_Caption=%a - Artista
+actnCodePlayer_Caption=%n - Reproductor
+actnCodeElapsed_Caption=%e - Tiempo transcurrido
+actnCodeLength_Caption=%d - Duración de la pista
+actnCodeRemaining_Caption=%r - Tiempo restante
+actnCodePosition_Caption=%p - Posición en porcentaje
+actnCodePercent_Caption=%% - Signo de porcentaje
+actnCodesClear_Caption=Borrar
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donaciones

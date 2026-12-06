@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Կարգավորել ծրագրի ձայնի բարձրո�
 chbOnlyIfFull_Caption=Միայն եթե սկսվում է 100%-ով
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, կամ * բոլոր ծրագրերի համար
 aAfterCloseProgram_Caption=Ծրագիրը փակելուց հետո
+actnCodeD_Caption=%D - Սարք
+actnCodeDF_Caption=%DF - Սարք (Sound Card)
+actnCodeV_Caption=%V - Ձայնի բարձրություն
+actnCodeA_Caption=%A - Ձայնի բացարձակ բաձրություն
+actnCodeDB_Caption=%dB - Դեցիբել
+actnCodeS_Caption=%S - Վիճակը (միացնել/անջատել)
+actnCodeChN_Caption=%ChN - Գործող ձայնուղղու համարը
+actnCodeNL_Caption=%NL - Նոր տող
+actnCodeDate_Caption=%Date - Ամսաթիվ
+actnCodeTime_Caption=%Time - Ժամ
+actnCodeDateTime_Caption=%DateTime - Ամսաթիվ և ժամ
+actnCodeTitle_Caption=%t - Երգի վերնագիր
+actnCodeArtist_Caption=%a - Կատարող
+actnCodePlayer_Caption=%n - Նվագարկիչ
+actnCodeElapsed_Caption=%e - Անցած ժամանակ
+actnCodeLength_Caption=%d - Երգի տևողություն
+actnCodeRemaining_Caption=%r - Մնացած ժամանակ
+actnCodePosition_Caption=%p - Դիրքը տոկոսով
+actnCodePercent_Caption=%% - Տոկոսի նշան
+actnCodesClear_Caption=Մաքրել
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Օգնել նախագծին

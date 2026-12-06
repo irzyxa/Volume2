@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Nastavit hlasitost aplikace
 chbOnlyIfFull_Caption=Pouze pokud začíná na 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, nebo * pro všechny aplikace
 aAfterCloseProgram_Caption=Po zavření aplikace
+actnCodeD_Caption=%D - Zařízení
+actnCodeDF_Caption=%DF - Zařízení (Sound Card)
+actnCodeV_Caption=%V - Hlasitost
+actnCodeA_Caption=%A - Absolútní hlasitost
+actnCodeDB_Caption=%dB - Decibely
+actnCodeS_Caption=%S - Status Zap./Vyp.
+actnCodeChN_Caption=%ChN - Číslo aktivního kanálu
+actnCodeNL_Caption=%NL - Nový řádek
+actnCodeDate_Caption=%Date - Datum
+actnCodeTime_Caption=%Time - Čas
+actnCodeDateTime_Caption=%DateTime - Datum a čas
+actnCodeTitle_Caption=%t - Název skladby
+actnCodeArtist_Caption=%a - Interpret
+actnCodePlayer_Caption=%n - Přehrávač
+actnCodeElapsed_Caption=%e - Uplynulý čas
+actnCodeLength_Caption=%d - Délka skladby
+actnCodeRemaining_Caption=%r - Zbývající čas
+actnCodePosition_Caption=%p - Pozice v procentech
+actnCodePercent_Caption=%% - Znak procenta
+actnCodesClear_Caption=Vymazat
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Darovat 

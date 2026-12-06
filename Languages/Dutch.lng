@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Programmavolume instellen
 chbOnlyIfFull_Caption=Alleen als het op 100% start
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, of * voor alle programma's
 aAfterCloseProgram_Caption=Na sluiten van toepassing
+actnCodeD_Caption=%D - Apparaat
+actnCodeDF_Caption=%DF - Apparaat (Sound Card)
+actnCodeV_Caption=%V - Volume
+actnCodeA_Caption=%A - Absoluut volume
+actnCodeDB_Caption=%dB - Decibel
+actnCodeS_Caption=%S - Status Aan / Uit
+actnCodeChN_Caption=%ChN - Actieve kanaalnummer
+actnCodeNL_Caption=%NL - Nieuwe regel
+actnCodeDate_Caption=%Date - Datum
+actnCodeTime_Caption=%Time - Tijd
+actnCodeDateTime_Caption=%DateTime - Datum en tijd
+actnCodeTitle_Caption=%t - Titel van het nummer
+actnCodeArtist_Caption=%a - Artiest
+actnCodePlayer_Caption=%n - Speler
+actnCodeElapsed_Caption=%e - Verstreken tijd
+actnCodeLength_Caption=%d - Lengte van het nummer
+actnCodeRemaining_Caption=%r - Resterende tijd
+actnCodePosition_Caption=%p - Positie in procenten
+actnCodePercent_Caption=%% - Procentteken
+actnCodesClear_Caption=Wis
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donaties

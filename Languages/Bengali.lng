@@ -621,6 +621,26 @@ aSetAppVolume_Caption=অ্যাপ্লিকেশনের ভলিউম
 chbOnlyIfFull_Caption=শুধু যদি এটি ১০০%-এ শুরু হয়
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, অথবা সব অ্যাপের জন্য *
 aAfterCloseProgram_Caption=অ্যাপ্লিকেশন বন্ধ হওয়ার পর
+actnCodeD_Caption=%D - ডিভাইস
+actnCodeDF_Caption=%DF - ডিভাইস (সাউন্ড কার্ড)
+actnCodeV_Caption=%V - ভলিউম
+actnCodeA_Caption=%A - নির্দিষ্ট ভলিউম
+actnCodeDB_Caption=%dB - ডেসিবেল
+actnCodeS_Caption=%S - অবস্থা চালু/বন্ধ
+actnCodeChN_Caption=%ChN - সক্রিয় চ্যানেলের নম্বর
+actnCodeNL_Caption=%NL - নতুন লাইন
+actnCodeDate_Caption=%Date - তারিখ
+actnCodeTime_Caption=%Time - সময়
+actnCodeDateTime_Caption=%DateTime - তারিখ ও সময়
+actnCodeTitle_Caption=%t - ট্র্যাকের শিরোনাম
+actnCodeArtist_Caption=%a - শিল্পী
+actnCodePlayer_Caption=%n - প্লেয়ার
+actnCodeElapsed_Caption=%e - অতিবাহিত সময়
+actnCodeLength_Caption=%d - ট্র্যাকের দৈর্ঘ্য
+actnCodeRemaining_Caption=%r - অবশিষ্ট সময়
+actnCodePosition_Caption=%p - শতাংশে অবস্থান
+actnCodePercent_Caption=%% - শতাংশ চিহ্ন
+actnCodesClear_Caption=মুছে ফেলুন
 
 [FmProjectHelp]
 FmProjectHelp_Caption=অনুদান

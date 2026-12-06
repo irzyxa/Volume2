@@ -621,6 +621,26 @@ aSetAppVolume_Caption=تنظیم ولوم برنامه
 chbOnlyIfFull_Caption=فقط اگر با 100% شروع شود
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe یا * برای همه برنامه‌ها
 aAfterCloseProgram_Caption=پس از بستن برنامه
+actnCodeD_Caption=%D - دستگاه
+actnCodeDF_Caption=%DF - دستگاه (کارت صدا)
+actnCodeV_Caption=%V - ولوم
+actnCodeA_Caption=%A - ولوم کامل
+actnCodeDB_Caption=%dB - دسی‌بل
+actnCodeS_Caption=%S - وضعیت روشن/خاموش
+actnCodeChN_Caption=%ChN - شماره کانال فعال
+actnCodeNL_Caption=%NL - خط جدید
+actnCodeDate_Caption=%Date - تاریخ
+actnCodeTime_Caption=%Time - زمان
+actnCodeDateTime_Caption=%DateTime - تاریخ و زمان
+actnCodeTitle_Caption=%t - عنوان آهنگ
+actnCodeArtist_Caption=%a - هنرمند
+actnCodePlayer_Caption=%n - پخش‌کننده
+actnCodeElapsed_Caption=%e - زمان سپری‌شده
+actnCodeLength_Caption=%d - طول آهنگ
+actnCodeRemaining_Caption=%r - زمان باقی‌مانده
+actnCodePosition_Caption=%p - موقعیت به درصد
+actnCodePercent_Caption=%% - علامت درصد
+actnCodesClear_Caption=پاک کردن
 
 [FmProjectHelp]
 FmProjectHelp_Caption=همیاری

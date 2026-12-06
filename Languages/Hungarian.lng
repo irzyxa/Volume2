@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Alkalmazás hangerejének beállítása
 chbOnlyIfFull_Caption=Csak ha 100%-on indul
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, vagy * minden alkalmazáshoz
 aAfterCloseProgram_Caption=Alkalmazás bezárása után
+actnCodeD_Caption=%D - Eszköz
+actnCodeDF_Caption=%DF - Eszköz (Sound Card)
+actnCodeV_Caption=%V - Hangerő
+actnCodeA_Caption=%A - Abszolút hangerő
+actnCodeDB_Caption=%dB - Decibel
+actnCodeS_Caption=%S - Állapot Be/Ki
+actnCodeChN_Caption=%ChN - Aktív csatorna száma
+actnCodeNL_Caption=%NL - Új sor
+actnCodeDate_Caption=%Date - Dátum
+actnCodeTime_Caption=%Time - Idő
+actnCodeDateTime_Caption=%DateTime - Dátum és idő
+actnCodeTitle_Caption=%t - Szám címe
+actnCodeArtist_Caption=%a - Előadó
+actnCodePlayer_Caption=%n - Lejátszó
+actnCodeElapsed_Caption=%e - Eltelt idő
+actnCodeLength_Caption=%d - Szám hossza
+actnCodeRemaining_Caption=%r - Hátralévő idő
+actnCodePosition_Caption=%p - Pozíció százalékban
+actnCodePercent_Caption=%% - Százalékjel
+actnCodesClear_Caption=Töröl
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Adományozás

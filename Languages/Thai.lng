@@ -621,6 +621,26 @@ aSetAppVolume_Caption=ตั้งระดับเสียงแอปพล�
 chbOnlyIfFull_Caption=เฉพาะเมื่อเริ่มที่ 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe หรือ * สำหรับทุกแอปพลิเคชัน
 aAfterCloseProgram_Caption=หลังจากปิดแอปพลิเคชัน
+actnCodeD_Caption=%D - อุปกรณ์
+actnCodeDF_Caption=%DF - อุปกรณ์ (การ์ดเสียง)
+actnCodeV_Caption=%V - ระดับเสียง
+actnCodeA_Caption=%A - ระดับเสียงสัมบูรณ์
+actnCodeDB_Caption=%dB - เดซิเบล
+actnCodeS_Caption=%S - สถานะ เปิด/ปิด
+actnCodeChN_Caption=%ChN - หมายเลขช่องที่ใช้งาน
+actnCodeNL_Caption=%NL - ขึ้นบรรทัดใหม่
+actnCodeDate_Caption=%Date - วันที่
+actnCodeTime_Caption=%Time - เวลา
+actnCodeDateTime_Caption=%DateTime - วันที่และเวลา
+actnCodeTitle_Caption=%t - ชื่อเพลง
+actnCodeArtist_Caption=%a - ศิลปิน
+actnCodePlayer_Caption=%n - เครื่องเล่น
+actnCodeElapsed_Caption=%e - เวลาที่ผ่านไป
+actnCodeLength_Caption=%d - ความยาวเพลง
+actnCodeRemaining_Caption=%r - เวลาที่เหลือ
+actnCodePosition_Caption=%p - ตำแหน่งเป็นเปอร์เซ็นต์
+actnCodePercent_Caption=%% - เครื่องหมายเปอร์เซ็นต์
+actnCodesClear_Caption=ล้าง
 
 [FmProjectHelp]
 FmProjectHelp_Caption=บริจาค

@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Насби баландии овози барнома
 chbOnlyIfFull_Caption=Танҳо агар бо 100% оғоз шавад
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe ё * барои ҳамаи барномаҳо
 aAfterCloseProgram_Caption=Пас аз пӯшидани барнома
+actnCodeD_Caption=%D - Дастгоҳ
+actnCodeDF_Caption=%DF - Дастгоҳ(Корти овоз)
+actnCodeV_Caption=%V - Баландии овоз
+actnCodeA_Caption=%A - Баландии овоз комилан
+actnCodeDB_Caption=%dB - Детсибел
+actnCodeS_Caption=%S - Ҳолати (Гирон./Хомӯш)
+actnCodeChN_Caption=%ChN - Рақами канали фаъол
+actnCodeNL_Caption=%NL - Хати нав
+actnCodeDate_Caption=%Date - Сана
+actnCodeTime_Caption=%Time - Соат
+actnCodeDateTime_Caption=%DateTime - Сана ва соат
+actnCodeTitle_Caption=%t - Номи суруд
+actnCodeArtist_Caption=%a - Ҳунарманд
+actnCodePlayer_Caption=%n - Пахшкунак
+actnCodeElapsed_Caption=%e - Вақти гузашта
+actnCodeLength_Caption=%d - Дарозии суруд
+actnCodeRemaining_Caption=%r - Вақти боқимонда
+actnCodePosition_Caption=%p - Мавқеъ бо фоиз
+actnCodePercent_Caption=%% - Аломати фоиз
+actnCodesClear_Caption=Тоза
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Кӯмаки лоиҳа

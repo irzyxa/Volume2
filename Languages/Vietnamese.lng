@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Đặt âm lượng ứng dụng
 chbOnlyIfFull_Caption=Chỉ khi bắt đầu ở mức 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, hoặc * cho mọi ứng dụng
 aAfterCloseProgram_Caption=Sau khi đóng ứng dụng
+actnCodeD_Caption=%D - Thiết bị
+actnCodeDF_Caption=%DF - Thiết bị (Card âm thanh)
+actnCodeV_Caption=%V - Âm lượng
+actnCodeA_Caption=%A - Âm lượng tuyệt đối
+actnCodeDB_Caption=%dB - Decibel
+actnCodeS_Caption=%S - Trạng thái Bật/Tắt
+actnCodeChN_Caption=%ChN - Số kênh đang hoạt động
+actnCodeNL_Caption=%NL - Thêm dòng mới
+actnCodeDate_Caption=%Date - Ngày
+actnCodeTime_Caption=%Time - Giờ
+actnCodeDateTime_Caption=%DateTime - Ngày và giờ
+actnCodeTitle_Caption=%t - Tên bài hát
+actnCodeArtist_Caption=%a - Nghệ sĩ
+actnCodePlayer_Caption=%n - Trình phát
+actnCodeElapsed_Caption=%e - Thời gian đã phát
+actnCodeLength_Caption=%d - Độ dài bài hát
+actnCodeRemaining_Caption=%r - Thời gian còn lại
+actnCodePosition_Caption=%p - Vị trí theo phần trăm
+actnCodePercent_Caption=%% - Dấu phần trăm
+actnCodesClear_Caption=Làm sạch
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Đóng góp

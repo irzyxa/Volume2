@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Задаване на сила на звука на при
 chbOnlyIfFull_Caption=Само ако стартира на 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe или * за всички приложения
 aAfterCloseProgram_Caption=След затваряне на приложение
+actnCodeD_Caption=%D - Устройство
+actnCodeDF_Caption=%DF - Устройство (звукова карта)
+actnCodeV_Caption=%V - Сила на звука
+actnCodeA_Caption=%A - Абсолютна стойност
+actnCodeDB_Caption=%dB - Децибели
+actnCodeS_Caption=%S - Състояние Вкл./Изкл.
+actnCodeChN_Caption=%ChN - Номер на активен канал
+actnCodeNL_Caption=%NL - Нов ред
+actnCodeDate_Caption=%Date - Дата
+actnCodeTime_Caption=%Time - Час
+actnCodeDateTime_Caption=%DateTime - Дата и час
+actnCodeTitle_Caption=%t - Заглавие на песента
+actnCodeArtist_Caption=%a - Изпълнител
+actnCodePlayer_Caption=%n - Плейър
+actnCodeElapsed_Caption=%e - Изминало време
+actnCodeLength_Caption=%d - Дължина на песента
+actnCodeRemaining_Caption=%r - Оставащо време
+actnCodePosition_Caption=%p - Позиция в проценти
+actnCodePercent_Caption=%% - Знак за процент
+actnCodesClear_Caption=Изчистване
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Дарения

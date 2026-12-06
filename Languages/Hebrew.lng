@@ -621,6 +621,26 @@ aSetAppVolume_Caption=הגדר עוצמת קול של יישום
 chbOnlyIfFull_Caption=רק אם מתחיל ב-100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, או * לכל היישומים
 aAfterCloseProgram_Caption=לאחר סגירת יישום
+actnCodeD_Caption=%D - התקן
+actnCodeDF_Caption=%DF - התקן (כרטיס קול)
+actnCodeV_Caption=%V - עוצמת קול
+actnCodeA_Caption=%A - עוצמת קול מוחלטת
+actnCodeDB_Caption=%dB - דציבלים
+actnCodeS_Caption=%S - מצב פועל/כבוי
+actnCodeChN_Caption=%ChN - מספר הערוץ הפעיל
+actnCodeNL_Caption=%NL - שורה חדשה
+actnCodeDate_Caption=%Date - תאריך
+actnCodeTime_Caption=%Time - שעה
+actnCodeDateTime_Caption=%DateTime - תאריך ושעה
+actnCodeTitle_Caption=%t - שם הרצועה
+actnCodeArtist_Caption=%a - אמן
+actnCodePlayer_Caption=%n - נגן
+actnCodeElapsed_Caption=%e - זמן שחלף
+actnCodeLength_Caption=%d - אורך הרצועה
+actnCodeRemaining_Caption=%r - זמן שנותר
+actnCodePosition_Caption=%p - מיקום באחוזים
+actnCodePercent_Caption=%% - סימן אחוז
+actnCodesClear_Caption=נקה
 
 [FmProjectHelp]
 FmProjectHelp_Caption=תרומות

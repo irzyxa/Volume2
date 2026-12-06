@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Ορισμός έντασης εφαρμογής
 chbOnlyIfFull_Caption=Μόνο αν ξεκινά στο 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe ή * για όλες τις εφαρμογές
 aAfterCloseProgram_Caption=Μετά το κλείσιμο της εφαρμογής
+actnCodeD_Caption=%D - Συσκευή
+actnCodeDF_Caption=%DF - Συσκευή (κάρτα ήχου)
+actnCodeV_Caption=%V - Ένταση
+actnCodeA_Caption=%A - Απόλυτη ένταση
+actnCodeDB_Caption=%dB - Ντεσιμπέλ
+actnCodeS_Caption=%S - Kατάσταση On/Off
+actnCodeChN_Caption=%ChN - Αριθμός ενεργού καναλιού
+actnCodeNL_Caption=%NL - Νέα γραμμή
+actnCodeDate_Caption=%Date - Ημερομηνία
+actnCodeTime_Caption=%Time - Ώρα
+actnCodeDateTime_Caption=%DateTime - Ημερομηνία και ώρα
+actnCodeTitle_Caption=%t - Τίτλος κομματιού
+actnCodeArtist_Caption=%a - Καλλιτέχνης
+actnCodePlayer_Caption=%n - Αναπαραγωγέας
+actnCodeElapsed_Caption=%e - Χρόνος που πέρασε
+actnCodeLength_Caption=%d - Διάρκεια κομματιού
+actnCodeRemaining_Caption=%r - Υπολειπόμενος χρόνος
+actnCodePosition_Caption=%p - Θέση σε ποσοστό
+actnCodePercent_Caption=%% - Σύμβολο ποσοστού
+actnCodesClear_Caption=Εκκαθάριση
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Δωρεές

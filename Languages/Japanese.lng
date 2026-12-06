@@ -621,6 +621,26 @@ aSetAppVolume_Caption=アプリケーションの音量のセット
 chbOnlyIfFull_Caption=100% で開始する場合のみ
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe、またはすべてのアプリケーションは *
 aAfterCloseProgram_Caption=アプリケーション終了後
+actnCodeD_Caption=%D - デバイス
+actnCodeDF_Caption=%DF - デバイス (サウンドカード)
+actnCodeV_Caption=%V - 音量
+actnCodeA_Caption=%A - 絶対音量
+actnCodeDB_Caption=%dB - デシベル
+actnCodeS_Caption=%S - ステータス On/Off
+actnCodeChN_Caption=%ChN - アクティブチャンネル番号
+actnCodeNL_Caption=%NL - 改行
+actnCodeDate_Caption=%Date - 日付
+actnCodeTime_Caption=%Time - 時刻
+actnCodeDateTime_Caption=%DateTime - 日付と時刻
+actnCodeTitle_Caption=%t - 曲名
+actnCodeArtist_Caption=%a - アーティスト
+actnCodePlayer_Caption=%n - プレーヤー
+actnCodeElapsed_Caption=%e - 経過時間
+actnCodeLength_Caption=%d - 曲の長さ
+actnCodeRemaining_Caption=%r - 残り時間
+actnCodePosition_Caption=%p - 位置 (パーセント)
+actnCodePercent_Caption=%% - パーセント記号
+actnCodesClear_Caption=クリア
 
 [FmProjectHelp]
 FmProjectHelp_Caption=寄付

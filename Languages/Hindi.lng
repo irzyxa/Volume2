@@ -621,6 +621,26 @@ aSetAppVolume_Caption=ऐप्लिकेशन की वॉल्यूम �
 chbOnlyIfFull_Caption=सिर्फ़ तभी, जब यह 100 % से शुरू हो
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, या हर ऐप के लिए *
 aAfterCloseProgram_Caption=आवेदन बंद होने के बाद
+actnCodeD_Caption=%D - डिवाइस
+actnCodeDF_Caption=%DF - डिवाइस (साउंड कार्ड)
+actnCodeV_Caption=%V - वॉल्यूम
+actnCodeA_Caption=%A - पूर्ण वॉल्यूम
+actnCodeDB_Caption=%dB - डेसिबल
+actnCodeS_Caption=%S - स्टेटस ऑन/ऑफ़
+actnCodeChN_Caption=%ChN - सक्रिय चैनल नंबर
+actnCodeNL_Caption=%NL - नई लाइन
+actnCodeDate_Caption=%Date - तिथि
+actnCodeTime_Caption=%Time - समय
+actnCodeDateTime_Caption=%DateTime - तिथि और समय
+actnCodeTitle_Caption=%t - ट्रैक का शीर्षक
+actnCodeArtist_Caption=%a - कलाकार
+actnCodePlayer_Caption=%n - प्लेयर
+actnCodeElapsed_Caption=%e - बीता हुआ समय
+actnCodeLength_Caption=%d - ट्रैक की अवधि
+actnCodeRemaining_Caption=%r - शेष समय
+actnCodePosition_Caption=%p - प्रतिशत में स्थिति
+actnCodePercent_Caption=%% - प्रतिशत चिह्न
+actnCodesClear_Caption=साफ़ करें
 
 [FmProjectHelp]
 FmProjectHelp_Caption=दान

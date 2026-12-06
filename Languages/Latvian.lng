@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Iestatīt programmas skaļumu
 chbOnlyIfFull_Caption=Tikai, ja sākas ar 100%
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe vai * visām programmām
 aAfterCloseProgram_Caption=Pēc programmas aizvēršanas
+actnCodeD_Caption=%D - Iekārta
+actnCodeDF_Caption=%DF - Iekārta (Sound Card)
+actnCodeV_Caption=%V - Skaļums
+actnCodeA_Caption=%A - Absolūtais skaļums
+actnCodeDB_Caption=%dB - Decibeli
+actnCodeS_Caption=%S - Stāvoklis(iesl./izsl.)
+actnCodeChN_Caption=%ChN - Aktīvā kanāla Nr.
+actnCodeNL_Caption=%NL - Jauna rinda
+actnCodeDate_Caption=%Date - Datums
+actnCodeTime_Caption=%Time - Laiks
+actnCodeDateTime_Caption=%DateTime - Datums un laiks
+actnCodeTitle_Caption=%t - Ieraksta nosaukums
+actnCodeArtist_Caption=%a - Izpildītājs
+actnCodePlayer_Caption=%n - Atskaņotājs
+actnCodeElapsed_Caption=%e - Pagājušais laiks
+actnCodeLength_Caption=%d - Ieraksta garums
+actnCodeRemaining_Caption=%r - Atlikušais laiks
+actnCodePosition_Caption=%p - Pozīcija procentos
+actnCodePercent_Caption=%% - Procenta zīme
+actnCodesClear_Caption=Notīrīt
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Palīdzība projektam

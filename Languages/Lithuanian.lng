@@ -621,6 +621,26 @@ aSetAppVolume_Caption=Nustatyti programos garsumą
 chbOnlyIfFull_Caption=Tik jei prasideda nuo 100 %
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe arba * visoms programoms
 aAfterCloseProgram_Caption=Uždarius programą
+actnCodeD_Caption=%D - įrenginys
+actnCodeDF_Caption=%DF - įrenginys (garso plokštė)
+actnCodeV_Caption=%V - garsumas
+actnCodeA_Caption=%A - absoliutus garsumas
+actnCodeDB_Caption=%dB - decibelai
+actnCodeS_Caption=%S - būsena įj./išj.
+actnCodeChN_Caption=%ChN - aktyvaus kanalo numeris
+actnCodeNL_Caption=%NL - nauja eilutė
+actnCodeDate_Caption=%Date - Data
+actnCodeTime_Caption=%Time - Laikas
+actnCodeDateTime_Caption=%DateTime - Data ir laikas
+actnCodeTitle_Caption=%t - Takelio pavadinimas
+actnCodeArtist_Caption=%a - Atlikėjas
+actnCodePlayer_Caption=%n - Grotuvas
+actnCodeElapsed_Caption=%e - Praėjęs laikas
+actnCodeLength_Caption=%d - Takelio trukmė
+actnCodeRemaining_Caption=%r - Likęs laikas
+actnCodePosition_Caption=%p - Padėtis procentais
+actnCodePercent_Caption=%% - Procento ženklas
+actnCodesClear_Caption=Išvalyti
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Aukos

@@ -621,6 +621,26 @@ aSetAppVolume_Caption=აპლიკაციის ხმის დაყე�
 chbOnlyIfFull_Caption=მხოლოდ თუ 100%-ით იწყება
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, ან * ყველა აპლიკაციისთვის
 aAfterCloseProgram_Caption=აპლიკაციის დახურვის შემდეგ
+actnCodeD_Caption=%D - მოწყობილობა
+actnCodeDF_Caption=%DF - მოწყობილობა (ხმის ბარათი)
+actnCodeV_Caption=%V - ხმა
+actnCodeA_Caption=%A - აბსოლუტური ხმა
+actnCodeDB_Caption=%dB - დეციბელი
+actnCodeS_Caption=%S - მდგომარეობა ჩართ./გამორთ.
+actnCodeChN_Caption=%ChN - აქტიური არხის ნომერი
+actnCodeNL_Caption=%NL - ახალი ხაზი
+actnCodeDate_Caption=%Date - თარიღი
+actnCodeTime_Caption=%Time - დრო
+actnCodeDateTime_Caption=%DateTime - თარიღი და დრო
+actnCodeTitle_Caption=%t - ტრეკის სათაური
+actnCodeArtist_Caption=%a - შემსრულებელი
+actnCodePlayer_Caption=%n - მოთამაშე
+actnCodeElapsed_Caption=%e - გასული დრო
+actnCodeLength_Caption=%d - ტრეკის ხანგრძლივობა
+actnCodeRemaining_Caption=%r - დარჩენილი დრო
+actnCodePosition_Caption=%p - პოზიცია პროცენტებში
+actnCodePercent_Caption=%% - პროცენტის ნიშანი
+actnCodesClear_Caption=გასუფთავება
 
 [FmProjectHelp]
 FmProjectHelp_Caption=შემოწირულობები
