@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1956" height="544" viewBox="0 0 1956 544">
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1956" height="620" viewBox="0 0 1956 620">
 <svg id="back" x="0" y="0" width="978" height="90" viewBox="0 0 978 90">
 <!-- The OSD is placed by what its back draws; these two near-invisible pixels make it the whole picture, as the bars fill it -->
 <rect x="0" y="0" width="1" height="1" fill="#000000" fill-opacity="0.004"/>
@@ -97,4 +97,7 @@
 <svg id="Preview" x="0" y="535" width="94" height="9" viewBox="0 0 94 9">
 <image width="94" height="9" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF4AAAAJCAYAAAC7WZshAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAALUSURBVHja7JZPSFRBGMB/7+3q217aiu4Wu6sGYZZgBw8eO4QQQVidLKmgkC5BJ6FThz3UxWtCUIRBf8yOQRCBdDC8eAlaCqQO6qaIrkXq2mb7psN+I9Pz7SIRxEIDy3zf75v5wZs3O29QkFGQVTCmAAWdkmcVDArrNVivsEGDdQobkzyjoF5BWMGkz39QwYywmwH+sxX8dwx/g7Cq/IWBZiAK7KPUaoGUxFHpXYO5Ri1lzEEcKaAOsIUlhWl/DdACWEBjgH93BX8swF+VzQaKEuteGXUvgClfzWR+F2X8xT/0ewH+6lz4vFvawR/b2A/wrI+ELk4c5TDAi5O0aaZjXTPnaEfexR3tJ3L7GqFcU2lX69poP3s9u7Rbp7o55Pe/PEF7Of+7I6VxeRf3+SkiliJkKYYsxYiluA5gKeKW4q6wi8I6JB+xFD3CzhisQ9hVyYctxS5ht4SlJY8Z/oEK/p4A/4D2hwsOjpuHlUZiALOtNOgHnk+SBJhr2TomtmJdM+doR8HBmW7HAay1Ouqbcr/593g2tu3BQmK7P9tcWuQg/1K8NM70AxeABDAJDAH1wBWZugk8lOP0krC3wDjQbbDHwAfgOHAa2ABuSH8OOAC8B9I+fw1wv4y/02BPxH8MOA9shJ0CBSDSuMIyQOssX/UDJ+eZB2iZY1EzHeuaOUccUadAoX2awnIMVbfGKtBg+L/ZHh5gJxa2+5uzLJTzx5dYBFLaL0fQIyAuDwawCtyTRZnQ7xN4IHFG+imDfZb+FfAFWAcKwp7Kd2omwP+mgj9jsKz0r2UzrKMgp0ApGJcvbpfkSkFaWJ/B+oSlDdYlbFzynIKo3Go++fwdCjaFDQf4L1fwjxn+xmq+1dj8b/+khY3FD3oJlq8vx/A57B2yv+F3ZWwR+C6xvvL+lCMjBESE/ZC/e60cF8i8oowJCcvL5tR+T878nfprjGuw9juy5vwaAFoH3nU/F093AAAAAElFTkSuQmCC"/>
 </svg>
+  <svg id="Notification" x="0" y="556" width="320" height="64" viewBox="0 0 320 64">
+    <rect x="0.5" y="0.5" width="319" height="63" fill="#000000" fill-opacity="0.8" stroke="#00FF00"/>
+  </svg>
 </svg>

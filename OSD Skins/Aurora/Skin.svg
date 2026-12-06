@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="816" height="1123" viewBox="0 0 816 1123">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="816" height="1274" viewBox="0 0 816 1274">
   <svg id="Back" x="0" y="0" width="300" height="82" viewBox="0 0 300 82">
     <defs>
       <linearGradient id="volbase" x1="0" y1="0" x2="1" y2="1">
@@ -243,4 +243,7 @@
     </defs>
     <rect width="174" height="3" rx="1" fill="url(#AuroraPeakTone)" />
   </svg>
+  <svg id="Notification" x="0" y="1135" width="360" height="92" viewBox="0 0 360 92"><defs><linearGradient id="ab" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#263345"/><stop offset="0.55" stop-color="#1E2B40"/><stop offset="1" stop-color="#16346A"/></linearGradient><radialGradient id="ag" cx="1" cy="0.1" r="1"><stop stop-color="#245ACA" stop-opacity="0.32"/><stop offset="1" stop-color="#245ACA" stop-opacity="0"/></radialGradient></defs><g transform="translate(0,0)"><rect x="0.5" y="0.5" width="359" height="91" rx="16" fill="url(#ab)"/><rect x="0.5" y="0.5" width="359" height="91" rx="16" fill="url(#ag)" stroke="#FFFFFF" stroke-opacity="0.12"/></g></svg>
+  <svg id="Notification_Logo" x="0" y="1239" width="24" height="13" viewBox="0 0 24 13"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0672DC"/><stop offset="1" stop-color="#0069D2"/></linearGradient></defs><path d="M3 97H182V3Z" transform="scale(0.12973,0.13000)" fill="url(#tg)" stroke="#054189" stroke-width="8.48" stroke-linejoin="round"/></svg>
+  <svg id="Notification_Close" x="0" y="1264" width="10" height="10" viewBox="0 0 10 10"><path d="M1 1L9 9M9 1L1 9" fill="none" stroke="#F5F8FF" stroke-opacity="0.80" stroke-width="1.3" stroke-linecap="round"/></svg>
 </svg>

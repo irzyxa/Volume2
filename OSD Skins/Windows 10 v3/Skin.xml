@@ -43,9 +43,6 @@
     <Text Enable="true" X="32" Y="116" Format="%V" FormatMute="%V" Alignment="1" HideOnMute="true" LayerIndex="-1">
       <Font Size="13" Color="#FFFFFFFF" ColorMute="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
-    <NotificationText Enable="false" X="0" Y="0" Width="0" Height="0" Alignment="0" LayerIndex="-1">
-      <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
-    </NotificationText>
     <CDDriveLetter Enable="false" X="0" Y="0" Alignment="0" LayerIndex="-1">
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </CDDriveLetter>
@@ -56,7 +53,19 @@
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
+  <Notification Enable="true" Image="Notification.svg">
+    <Text Enable="true" X="50" Y="26" Alignment="0" MaxWidth="328" Format="Volume²">
+      <Font Size="14" Color="#FFFFFFFF" Name="Segoe UI" Bold="true" Italic="false"/>
+    </Text>
+    <Text Enable="true" X="50" Y="52" Alignment="0" MaxWidth="344" MaxHeight="86" WordWrap="true" Format="%m">
+      <Font Size="13" Color="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+    </Text>
+  </Notification>
   <Layers>
     <Layer Enable="true" Image="Meter_Back.svg" X="27" Y="20" LayerIndex="0" Colorize="true"/>
+    <Layer Enable="true" Image="Notification_Logo.svg" X="16" Y="20" LayerIndex="0" Osd="Notification"/>
+    <Layer Enable="true" Image="Notification_Close.svg" X="336" Y="21" LayerIndex="1" Osd="Notification">
+      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
+    </Layer>
   </Layers>
 </XMLskinSettings>

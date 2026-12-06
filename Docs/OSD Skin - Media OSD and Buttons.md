@@ -1,7 +1,7 @@
 # OSD skins: the media OSD and buttons
 
 This page describes what a skin (`OSD Skins\<name>\Skin.xml`) can do for the media OSD, which shows the playing track when
-the media keys are pressed, and how an element of a skin can be made a button. All coordinates are in skin pixels; the
+the media keys are pressed, for Volume²'s notifications, and how an element of a skin can be made a button. All coordinates are in skin pixels; the
 OSD stretches them with its size setting.
 
 ## The Media element
@@ -56,8 +56,9 @@ The media OSD is one element next to `<OSD>`, with all its parts inside it. A sk
 * `Text Format`: what the text shows. `%t` the title, `%a` the artist, `%n` the player, `%e` elapsed time, `%d` length of
   the track, `%r` time left, `%p` percent played, `%%` a percent sign. The codes of the volume OSD's texts work too: `%V`
   the volume, `%A` the volume from 0 to 65535, `%S` on or off, `%D` the device (or the apps whose volume changed), `%DF`
-  the device's full name, `%NL` a new line. On the media OSD the codes are case-sensitive: `%a` is the artist and `%A`
-  the volume, `%d` the length and `%D` the device. One text can hold several, such as the track on one line,
+  the device's full name, `%NL` a new line; the tooltip's `%dB` the volume in decibels, `%ChN` the channel; and `%Date`,
+  `%Time`, `%DateTime` the date and time the OSD was shown, in the system's format. On the
+  media OSD the codes are case-sensitive: `%a` is the artist and `%A` the volume, `%d` the length and `%D` the device. One text can hold several, such as the track on one line,
   `%t (%a)`, or the times, `%e/%d` (`00:12/02:00`); the elapsed time and the length can also be two texts of their own.
   A text with a time is not shown for a player that reports no length (a live stream).
 * `Text WordWrap`: with `WordWrap="true"` a long text, such as the title of a podcast episode or an audiobook, goes on
@@ -110,6 +111,43 @@ The media OSD is one element next to `<OSD>`, with all its parts inside it. A sk
   media OSD draws them, and it draws no layer without `Osd`. `LayerIndex="0"` is drawn on the picture under the other
   elements, any other value over them.
 
+## The Notification element
+
+Volume²'s notifications (a scheduled task's message, a new default device, audio enhancements turned on or off) are shown
+on the OSD when the skin has an enabled `<Notification>` with a picture; otherwise they appear in a notification of
+Volume²'s own in the corner of the taskbar. Like `<Media>` it is one element next to `<OSD>`, with its texts inside it.
+
+```xml
+<Notification Enable="true" Image="Notification.svg">
+  <Text Enable="true" X="60" Y="34" Alignment="0" MaxWidth="344" Format="Volume²">
+    <Font Size="12" Color="#B3000000" ColorDark="#C8FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+  </Text>
+  <Text Enable="true" X="34" Y="62" Alignment="0" MaxWidth="362" MaxHeight="102" WordWrap="true" Format="%m">
+    <Font Size="14" Color="#E4000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+  </Text>
+</Notification>
+<Layers>
+  <Layer Enable="true" Image="Notification_Logo.svg" X="34" Y="29" LayerIndex="0" Osd="Notification"/>
+  <Layer Enable="true" Image="Notification_Close.svg" X="352" Y="29" LayerIndex="1" Osd="Notification">
+    <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
+  </Layer>
+</Layers>
+```
+
+* `Notification Image`: the picture the notification is drawn on, one frame; the OSD is its size. It is colorized like
+  the background. Without it the notification goes to the taskbar corner.
+* A message longer than its `WordWrap` text holds makes the notification taller: the picture's middle row is repeated,
+  the text's box across it grows by the lines it needs, and texts and layers below the middle move down. Keep the middle
+  row of the picture plain, and give the message text a `MaxHeight` past the middle.
+* `Text`: a text of the notification, as many as the skin needs, with the attributes of the media OSD's texts.
+* `Text Format`: `%m` the message and every code of the media OSD's texts, such as `%V` or `%t`; anything else is shown
+  as written, such as the name `Volume²` as a title. A text that comes out empty is not drawn. A scheduled task's
+  message takes the same codes, so `%NL` in it starts a new line.
+* Layers of the notification are in `<Layers>` with `Osd="Notification"`: only the notification draws them, and it draws
+  no layer without `Osd`. `LayerIndex="0"` is drawn on the picture under the texts, any other value over them. A layer
+  with a `Click` is a button, such as a close button with `Action="Close"`. While the pointer is on a button the
+  notification stays; its time starts again when the pointer leaves. A right click anywhere closes it too.
+
 ## Buttons
 
 An element becomes a button with a `Click` element inside it (a click, not a drag: the OSD can still be dragged). Its area
@@ -127,8 +165,8 @@ is the element itself.
 </Layers>
 ```
 
-The elements that take a `Click`: `PlayPause`, `Previous`, `Next`, `Progress`, `Cover` and a `Layer` (of the volume OSD or
-of the media OSD), and on the volume OSD `Meter`, `MeterEffect` and `MeterMuteEffect`.
+The elements that take a `Click`: `PlayPause`, `Previous`, `Next`, `Progress`, `Cover` and a `Layer` (of the volume OSD,
+the media OSD or the notification), and on the volume OSD `Meter`, `MeterEffect` and `MeterMuteEffect`.
 
 ```xml
 <Meter X="63" Y="58" Orientation="BitMoveRight" Min="0" Max="225" HideOnMute="false" Colorize="true">
@@ -150,10 +188,11 @@ of the media OSD), and on the volume OSD `Meter`, `MeterEffect` and `MeterMuteEf
 * `MeterEffect`, `MeterMuteEffect`: with `Action="Mute"` the speaker icon mutes and the muted one unmutes.
 * The clicks change the device the OSD shows. An application's volume (the OSD with its icon) takes no volume clicks.
 
-* `Action`: `MediaPlayPause`, `MediaNext`, `MediaPrevious`, `MediaStop`, `MediaSeek`, `Mute`, `Volume`. Not needed inside
-  the buttons, `MediaSeek` is the default inside `Progress` and `Volume` inside `Meter`.
+* `Action`: `MediaPlayPause`, `MediaNext`, `MediaPrevious`, `MediaStop`, `MediaSeek`, `Mute`, `Volume`, `Close`. Not
+  needed inside the buttons, `MediaSeek` is the default inside `Progress` and `Volume` inside `Meter`. `Close` hides the
+  OSD at once, on any OSD.
 * `Osd` (on a layer of the volume OSD): the OSD the button belongs to: `Volume`, `Balance`, `Eject`, `USB`, `Brightness`,
-  `Battery`, `Notification` or `NetDrive`. Without it the button is on every one of them.
+  `Battery` or `NetDrive`. Without it the button is on every one of them.
 * `Grow`: skin pixels the area reaches past the element on every side, to make a small glyph or a thin bar easy to hit.
   `MediaSeek` still goes by the place along the bar itself: a click past one of its ends is the start or the end.
 * `HoverColor`, `PressedColor`: every button gets a hand cursor, and with these the image of a button or of a layer

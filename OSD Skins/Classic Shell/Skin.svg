@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1193" height="256" viewBox="0 0 1193 256">
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1193" height="359" viewBox="0 0 1193 359">
 <svg id="back" x="0" y="0" width="301" height="91" viewBox="0 0 301 91">
 <rect width="301" height="91" fill="#D4D0C8" />
 <rect x="1" y="1" width="298" height="1" fill="#FFFFFF" />
@@ -68,4 +68,11 @@
 <svg id="Preview" x="0" y="202" width="96" height="54" viewBox="0 0 96 54">
 <image width="96" height="54" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAGAAAAA2CAYAAAA4T5zSAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAT1SURBVHja7JtLaFxVGIC/c+6592YmmZmk05g0aexDI1IppviqTUMtFloFQREX6qIorVB1o9CF0IViad3UratCRXQhKF0oSBFBEPuwL7TQt9Q2aUzSzPtx79zHcdEH1oU0SmZGPB/M5jKLc893/v/8/zkzQmuNoXVIMwVGgBFgMAKMAIMRYAQYjAAjwGAE/K9Q506fXOt2JEbROjTT0Twy6bR6b+cHB5TrdqxVyn438P1ISBMQzcCyJJ7fsCqVak4JITqqlaJbLZeQlmVmpwk4jo2UFr7vJ5XW2pfSQinbCGhaBKgbH8s3OcdUQUZAWxAEIZmeHrq6ukhn0iQci0YjoCuVJtudJgj/rkjTRLGgJ7uApKuIYo346zd0jLQ76M0uwCKmXe6hVHsMQ5BJJzl66CB9g0NUi0VSvYOsWnEf337zNZfLks3Pb2JqJo9raaSQICUIQRjG6CikVslx/MgxOrOLuH9pHwhQyqYRBChlEwuFN3Wez744zugTG0lbPmGsjYCbK7h30QA/7tlDrhbQ199DlLmXk4d/4uQvhzhyZpKhlMKvznLi4jSVcgUnkWbF8BBnTxwkueRh3np1PTu2v8/TW98m0zjG3v3fEzlpHhlejOeXKNRg4uwxznkpHnvyWZRsGAF/Znq2yuaXn2Pdxhd46qXNDCVyHPjhKj+fOkLsW3y67xMybpWjpQyRjqhNXObzmUv0DC5h9aalaGwatRrCL/Dxvr18d0Gzashm15f7WTjQjaM1XakExY5ObEuCSUG3UyvOMrBsmFe2buGBsU0sd0so7TK2dgRdr+AXCtCRYGTxEFEMhckrpGxJLB36h1dSzHus37CG6au/MTL2DL0rQzY8uoyvDhzhwdVryP16ChyXQqBQUY2wTTYBceni6XeCoLGrXq20tA/QOibG4u6hAWqlEvVGgOsoXDeBEJp6IwAkigg0SNvGsh1q5RLVapUwgoV3ZakWiziJTgg9aqGkL5vG9zz8IKQRRHSnElybmSVCIkRr3tW2r/cBO3d/uK1tIkAIiYVmYnzi1jPPA6jcWTknIXdtFgA/KN56fnWyfnuq8z0QEtEm7236ACPACDD8V6qgOI5xHIcO10brGNolkwrQsSaMro9JtGgMvu+jNYg57O5zEuA6Drl8kTD0SKUSxFHcHvMvBb4fUir7SNmaRRHFMf19fbiOIgzD+RHguDa2FbL7o8OcO13E6XbbQoA/U2H1unvY8frj5AoecQtqfIEgne7Gq5fnNwVlUgkuTtQ5c2IcMqn2SEHFPNnl/Qz2Z9GiQhw3PzItaWFZkiiK5rcTDqOY7pQDqS6Svcn26KL9gO6Ug+cHhGFI3IIznlhqHK0RQjCXn/ybKsiUoaYMvXNbUiDQXJ7IQfl3apU22QN0niuTQwhiojAkatEeoP9BCpqTgKAR0ogstrw4yvjoCKrLbov5D/IeK0YWEYkEXWkL3YI9QEiJ7TjEpQjmqw/w/AZSJdj+2hiJlAth3CZxLKmXfManyihLIlrUC9QqJWKtkfMlQEoLdMj5C1euh1m7HCm2CUIIlLLnloKUsoSUDlHDRqo7vA9wzGT/G27eBwghUJ3JZHe+ULyRt8ySbkrNgEAIiZQyI958Y9uqXL7wkJRSCyOgWecWWJYlpqamDwrzR23TiBkBBiPACDAYAUaAwQgwAgxGgBFgMAKMAENz+GMA2Q3w1ki2RRIAAAAASUVORK5CYII="/>
 </svg>
+  <svg id="Notification" x="0" y="268" width="301" height="91" viewBox="0 0 301 91"><rect width="301" height="91" fill="#D4D0C8" />
+<rect x="1" y="1" width="298" height="1" fill="#FFFFFF" />
+<rect x="1" y="1" width="1" height="88" fill="#FFFFFF" />
+<rect x="299" y="1" width="1" height="88" fill="#808080" />
+<rect x="1" y="89" width="299" height="1" fill="#808080" />
+<rect x="300" width="1" height="91" fill="#404040" />
+<rect y="90" width="301" height="1" fill="#404040" /></svg>
 </svg>

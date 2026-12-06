@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="779" viewBox="0 0 640 779">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="955" viewBox="0 0 640 955">
   <svg id="Back" x="0" y="0" width="218" height="73" viewBox="0 0 218 73">
     <!-- Volume2 draws the background twice: the shadow outside the opaque panel has half the Windows 11 opacity --><style>.shadow{fill:#000000;fill-opacity:0.15}.border{fill:none;stroke:#000000;stroke-opacity:0.1}.panel{fill:#2C2C2C}</style><defs><filter id="Back_soft" x="-15%" y="-60%" width="130%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs><rect class="shadow" x="12" y="16" width="194" height="49" rx="8" filter="url(#Back_soft)"/><g transform="translate(12,12)"><rect class="border" x="-0.5" y="-0.5" width="195" height="50" rx="8.5"/><rect class="panel" width="194" height="49" rx="8"/></g>
   </svg>
@@ -86,4 +86,7 @@
       <text fill="#FFFFFF" x="184" y="41" font-family="Segoe UI" font-size="14" text-anchor="middle">46</text>
     </g>
   </svg>
+  <svg id="Notification" x="0" y="791" width="384" height="120" viewBox="0 0 384 120"><defs><filter id="soft" x="-15%" y="-60%" width="130%" height="220%"><feGaussianBlur stdDeviation="7"/></filter></defs><g transform="translate(12,12)"><rect x="0" y="4" width="360" height="96" rx="8" fill="#000000" fill-opacity="0.15" filter="url(#soft)"/><rect x="-0.5" y="-0.5" width="361" height="97" rx="8.5" fill="none" stroke="#000000" stroke-opacity="0.1"/><rect x="0" y="0" width="360" height="96" rx="8" fill="#2C2C2C"/></g></svg>
+  <svg id="Notification_Logo" x="0" y="923" width="18" height="10" viewBox="0 0 18 10"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0672DC"/><stop offset="1" stop-color="#0069D2"/></linearGradient></defs><path d="M3 97H182V3Z" transform="scale(0.09730,0.10000)" fill="url(#tg)" stroke="#054189" stroke-width="11.31" stroke-linejoin="round"/></svg>
+  <svg id="Notification_Close" x="0" y="945" width="10" height="10" viewBox="0 0 10 10"><path d="M1 1L9 9M9 1L1 9" fill="none" stroke="#FFFFFF" stroke-opacity="0.70" stroke-width="1.3" stroke-linecap="round"/></svg>
 </svg>

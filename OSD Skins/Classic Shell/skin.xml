@@ -33,9 +33,6 @@
     <Text Enable="true" X="180" Y="27" Format="%d%%" FormatMute="%d%%" Alignment="0" HideOnMute="false" LayerIndex="0">
       <Font Size="13" Color="#FF000000" ColorMute="#FF000000" Name="" Bold="true" Italic="false"/>
     </Text>
-    <NotificationText Enable="false" X="0" Y="0" Width="0" Height="0" Alignment="0" LayerIndex="-1">
-      <Font Size="0" Color="#00000000" Name="" Bold="false" Italic="false"/>
-    </NotificationText>
     <CDDriveLetter Enable="false" X="0" Y="0" Alignment="0" LayerIndex="-1">
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </CDDriveLetter>
@@ -46,6 +43,11 @@
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
+  <Notification Enable="true" Image="Notification.svg">
+    <Text Enable="true" X="150" Y="36" Alignment="1" MaxWidth="292" MaxHeight="86" WordWrap="true" Format="%m">
+      <Font Size="14" Color="#FF000000" Name="System" Bold="false" Italic="false"/>
+    </Text>
+  </Notification>
   <Layers>
     <Layer Enable="true" Image="Volume_Parts.svg" X="39" Y="21" LayerIndex="0" Colorize="true" HideOnMute="true"/>
     <Layer Enable="true" Image="Media_Cover_Frame.svg" X="229" Y="14" LayerIndex="0" Colorize="true" Osd="Media"/>

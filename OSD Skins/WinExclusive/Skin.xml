@@ -31,9 +31,6 @@
     <Text Enable="false" X="0" Y="0" Format="" FormatMute="" Alignment="0" HideOnMute="false" LayerIndex="-1">
       <Font Size="0" Color="#00FFFFFF" ColorMute="#00FFFFFF" Name="" Bold="false" Italic="false"/>
     </Text>
-    <NotificationText Enable="false" X="0" Y="0" Width="0" Height="0" Alignment="0" LayerIndex="-1">
-      <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
-    </NotificationText>
     <CDDriveLetter Enable="false" X="0" Y="0" Alignment="0" LayerIndex="-1">
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </CDDriveLetter>
@@ -44,4 +41,9 @@
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
+  <Notification Enable="true" Image="Notification.svg">
+    <Text Enable="true" X="172" Y="35" Alignment="1" MaxWidth="322" MaxHeight="72" WordWrap="true" Format="%m">
+      <Font Size="13" Color="#E6000000" Name="System" Bold="false" Italic="false"/>
+    </Text>
+  </Notification>
 </XMLskinSettings>

@@ -31,9 +31,6 @@
     <Text Enable="false" X="0" Y="0" Format="%d%%" FormatMute="%d%%" Alignment="1" HideOnMute="false" LayerIndex="-1">
       <Font Size="0" Color="#FFFFFFFF" ColorMute="#FFFFFFFF" Name="" Bold="false" Italic="false"/>
     </Text>
-    <NotificationText Enable="false" X="0" Y="0" Width="0" Height="0" Alignment="0" LayerIndex="-1">
-      <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
-    </NotificationText>
     <CDDriveLetter Enable="false" X="0" Y="0" Alignment="0" LayerIndex="-1">
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </CDDriveLetter>
@@ -44,4 +41,18 @@
       <Font Size="16" Color="#FF000000" Name="" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
+  <Notification Enable="true" Image="Notification.png">
+    <Text Enable="true" X="38" Y="16" Alignment="0" MaxWidth="238" Format="Volume²">
+      <Font Size="13" Color="#FFFFFFFF" Name="System" Bold="true" Italic="false"/>
+    </Text>
+    <Text Enable="true" X="14" Y="47" Alignment="0" MaxWidth="252" MaxHeight="82" WordWrap="true" Format="%m">
+      <Font Size="13" Color="#FFFFFFFF" Name="System" Bold="false" Italic="false"/>
+    </Text>
+  </Notification>
+  <Layers>
+    <Layer Enable="true" Image="Notification_Logo.svg" X="10" Y="10" LayerIndex="0" Osd="Notification"/>
+    <Layer Enable="true" Image="Notification_Close.svg" X="246" Y="11" LayerIndex="1" Osd="Notification">
+      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
+    </Layer>
+  </Layers>
 </XMLskinSettings>

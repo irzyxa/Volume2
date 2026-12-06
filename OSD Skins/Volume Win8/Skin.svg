@@ -1,4 +1,4 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1182" height="376" viewBox="0 0 1182 376">
+﻿<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1182" height="452" viewBox="0 0 1182 452">
 <svg id="Back" x="0" y="0" width="360" height="60" viewBox="0 0 360 60">
 <rect x="0" y="0" width="360" height="60" fill="#1D1D1D" />
 </svg>
@@ -59,4 +59,7 @@
 <svg id="Preview" x="0" y="360" width="94" height="16" viewBox="0 0 94 16">
 <image width="94" height="16" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAF4AAAAQCAYAAACfgMhyAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAIGNIUk0AAHolAACAgwAA+f8AAIDpAAB1MAAA6mAAADqYAAAXb5JfxUYAAAJBSURBVHja7JfNThpRFIC/e2dghiGTGElamwDGhak4a9PUHbwDGxM2uGLPkifwBdxpXPgedtEdbFyQaG0MISUW06JQOjNM4XZRbbX+YLWlCZlvObnJOfe795wzV6RSqXfADCGT5EwHngN26GKiGBIIQg8TJ5APWeV5HkoplFK4rotSKlT3RO4Vfyk6m81imia2bVMoFBgOh6H8J6L//kEIQRAEuK4LwPr6OuVymdXVVTKZDI7jsLa2xvb2NvF4/MZBDYfD0OoVH1JKNE0bL973fZaWlsjn81SrVTY2Nmi321iWxcrKCq1Wi+XlZebm5jg/P0dK+TOIev2CyOLsoxONnn0jUfsyNeKFEPi+z+npKUKI+8UPBgMWFhYolUpsbW0hpaTf75PJZAiCANu26XQ6zM/PU6vVMAwDgNFohFqcof/SenSiia9RXunO1IjXNI12u83e3t548XeVTCwWQwjxT3u7urgl03Tj79rPDfHRaJTj42M2NzepVqsUi0Xi8Tj1eh3HcfA8j2QySaPRIBKJXAuive/yzLBAXFj8Q2I9l6Ojo+n5c5GSXq93q/wb4g3D4PDwkEql8qP8EwnK5TKdTof9/X1yuRz1ep2Tk5Nrw1VKiXr7ge6bxqMT7QIfp2zACiHQdX28eKUUuq5j2zZKKXZ2dmg2mwAcHByQTqfZ3d3Fsqxbg1ytgpB7DiSVSn0CZsc9oC6HqOd5mKY5Vb34P/D5QcPVNM1ffTgWC7X9pZdr2BsmT0S/mGd+6GKinH0fAMC6y7j34m9KAAAAAElFTkSuQmCC"/>
 </svg>
+  <svg id="Notification" x="0" y="388" width="320" height="64" viewBox="0 0 320 64">
+    <rect width="320" height="64" fill="#1D1D1D"/>
+  </svg>
 </svg>
