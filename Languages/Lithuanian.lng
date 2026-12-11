@@ -481,6 +481,7 @@ Label_MixerTitle=Garsumo maišytuvas
 Label_MixerVerticalLayout=Vertikalus išdėstymas
 Label_MixerListLayout=Sąrašo išdėstymas
 Label_MainDisplay=Pagrindinis ekranas
+Label_MixerOutputDevice=Išvesties įrenginys
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programų sąrašas

@@ -481,6 +481,7 @@ Label_MixerTitle=Мікшер гучності
 Label_MixerVerticalLayout=Вертикальний вигляд
 Label_MixerListLayout=Вигляд списком
 Label_MainDisplay=Основний монітор
+Label_MixerOutputDevice=Пристрій виводу
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Список додатків

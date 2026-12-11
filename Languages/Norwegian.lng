@@ -481,6 +481,7 @@ Label_MixerTitle=Volummikser
 Label_MixerVerticalLayout=Loddrett oppsett
 Label_MixerListLayout=Listeoppsett
 Label_MainDisplay=Hovedskjerm
+Label_MixerOutputDevice=Utgangsenhet
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste over programmer

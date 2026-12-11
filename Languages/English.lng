@@ -481,6 +481,7 @@ Label_MixerTitle=Volume mixer
 Label_MixerVerticalLayout=Vertical layout
 Label_MixerListLayout=List layout
 Label_MainDisplay=Main display
+Label_MixerOutputDevice=Output device
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=List of applications

@@ -481,6 +481,7 @@ Label_MixerTitle=Mikser głośności
 Label_MixerVerticalLayout=Układ pionowy
 Label_MixerListLayout=Układ listy
 Label_MainDisplay=Główny ekran
+Label_MixerOutputDevice=Urządzenie wyjściowe
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacji

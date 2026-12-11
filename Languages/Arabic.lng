@@ -481,6 +481,7 @@ Label_MixerTitle=خالط مستوى الصوت
 Label_MixerVerticalLayout=تخطيط عمودي
 Label_MixerListLayout=تخطيط القائمة
 Label_MainDisplay=الشاشة الرئيسية
+Label_MixerOutputDevice=جهاز الإخراج
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=قائمة التطبيقات

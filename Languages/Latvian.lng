@@ -481,6 +481,7 @@ Label_MixerTitle=Skaļuma mikseris
 Label_MixerVerticalLayout=Vertikāls izkārtojums
 Label_MixerListLayout=Saraksta izkārtojums
 Label_MainDisplay=Galvenais monitors
+Label_MixerOutputDevice=Izvades ierīce
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programmu saraksts

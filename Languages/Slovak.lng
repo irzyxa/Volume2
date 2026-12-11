@@ -481,6 +481,7 @@ Label_MixerTitle=Zmiešavač hlasitosti
 Label_MixerVerticalLayout=Zvislé rozloženie
 Label_MixerListLayout=Rozloženie zoznamu
 Label_MainDisplay=Hlavná obrazovka
+Label_MixerOutputDevice=Výstupné zariadenie
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Zoznam aplikácií

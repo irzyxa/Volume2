@@ -481,6 +481,7 @@ Label_MixerTitle=Μείκτης έντασης
 Label_MixerVerticalLayout=Κάθετη διάταξη
 Label_MixerListLayout=Διάταξη λίστας
 Label_MainDisplay=Κύρια οθόνη
+Label_MixerOutputDevice=Συσκευή εξόδου
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Κατάλογος των προσαρτημάτων

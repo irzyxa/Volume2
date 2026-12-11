@@ -481,6 +481,7 @@ Label_MixerTitle=Ձայնի խառնիչ
 Label_MixerVerticalLayout=Ուղղահայաց դասավորություն
 Label_MixerListLayout=Ցուցակային դասավորություն
 Label_MainDisplay=Հիմնական էկրան
+Label_MixerOutputDevice=Ելքի սարք
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Ծրագրերի ցուցակ

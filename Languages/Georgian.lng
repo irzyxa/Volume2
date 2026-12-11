@@ -481,6 +481,7 @@ Label_MixerTitle=ხმის მიქსერი
 Label_MixerVerticalLayout=ვერტიკალური განლაგება
 Label_MixerListLayout=სიის განლაგება
 Label_MainDisplay=ძირითადი ეკრანი
+Label_MixerOutputDevice=გამოტანის მოწყობილობა
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=აპლიკაციების სია

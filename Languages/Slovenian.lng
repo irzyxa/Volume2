@@ -481,6 +481,7 @@ Label_MixerTitle=Mešalnik glasnosti
 Label_MixerVerticalLayout=Navpična postavitev
 Label_MixerListLayout=Postavitev seznama
 Label_MainDisplay=Glavni zaslon
+Label_MixerOutputDevice=Izhodna naprava
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacij

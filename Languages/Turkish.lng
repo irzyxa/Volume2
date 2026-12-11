@@ -481,6 +481,7 @@ Label_MixerTitle=Ses karıştırıcı
 Label_MixerVerticalLayout=Dikey düzen
 Label_MixerListLayout=Liste düzeni
 Label_MainDisplay=Ana ekran
+Label_MixerOutputDevice=Çıkış aygıtı
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Uygulama listesi

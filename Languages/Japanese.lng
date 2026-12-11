@@ -481,6 +481,7 @@ Label_MixerTitle=音量ミキサー
 Label_MixerVerticalLayout=縦レイアウト
 Label_MixerListLayout=リストレイアウト
 Label_MainDisplay=メインディスプレイ
+Label_MixerOutputDevice=出力デバイス
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=アプリケーションの一覧

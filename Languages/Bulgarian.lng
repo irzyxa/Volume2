@@ -481,6 +481,7 @@ Label_MixerTitle=Смесител на звука
 Label_MixerVerticalLayout=Вертикално оформление
 Label_MixerListLayout=Оформление със списък
 Label_MainDisplay=Основен дисплей
+Label_MixerOutputDevice=Изходно устройство
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Списък с приложения

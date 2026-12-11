@@ -481,6 +481,7 @@ Label_MixerTitle=Misturador de volume
 Label_MixerVerticalLayout=Disposição vertical
 Label_MixerListLayout=Disposição em lista
 Label_MainDisplay=Ecrã principal
+Label_MixerOutputDevice=Dispositivo de saída
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=lista de apêndices

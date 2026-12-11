@@ -481,6 +481,7 @@ Label_MixerTitle=Volymmixer
 Label_MixerVerticalLayout=Vertikal layout
 Label_MixerListLayout=Listlayout
 Label_MainDisplay=Huvudskärm
+Label_MixerOutputDevice=Utdataenhet
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista över applikationer

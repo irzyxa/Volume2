@@ -481,6 +481,7 @@ Label_MixerTitle=Lautstärkemixer
 Label_MixerVerticalLayout=Vertikales Layout
 Label_MixerListLayout=Listenlayout
 Label_MainDisplay=Hauptbildschirm
+Label_MixerOutputDevice=Ausgabegerät
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste der Anwendungen

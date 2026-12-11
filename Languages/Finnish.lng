@@ -481,6 +481,7 @@ Label_MixerTitle=Äänenvoimakkuuden sekoitin
 Label_MixerVerticalLayout=Pystyasettelu
 Label_MixerListLayout=Luetteloasettelu
 Label_MainDisplay=Ensisijainen näyttö
+Label_MixerOutputDevice=Lähtölaite
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Sovellusluettelo

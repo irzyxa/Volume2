@@ -481,6 +481,7 @@ Label_MixerTitle=מערבל עוצמת הקול
 Label_MixerVerticalLayout=פריסה אנכית
 Label_MixerListLayout=פריסת רשימה
 Label_MainDisplay=הצג הראשי
+Label_MixerOutputDevice=התקן פלט
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=רשימת יישומים

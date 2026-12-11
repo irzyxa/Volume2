@@ -481,6 +481,7 @@ Label_MixerTitle=میکسر ولوم
 Label_MixerVerticalLayout=چیدمان عمودی
 Label_MixerListLayout=چیدمان فهرستی
 Label_MainDisplay=نمایشگر اصلی
+Label_MixerOutputDevice=دستگاه خروجی
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=فهرست برنامه ها
