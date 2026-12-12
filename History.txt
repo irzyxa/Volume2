@@ -1,4 +1,68 @@
-﻿#RU Версия 26.2.0.476 (22.11.2026)
+﻿#RU Версия 26.3.0.480 (12.12.2026)
++Экранный индикатор яркости появляется при любом изменении яркости, в том числе клавишами Fn ноутбука, клик по его полосе или колесо мыши над ним меняют яркость, горячие клавиши яркости меняют подсветку ноутбука напрямую (#390)
++Горячие клавиши и задачи "Установить яркость" выбирают монитор: активный, все мониторы, основной или выбранный (#425)
++Индикаторы громкости и яркости Windows скрыты, пока включен экранный индикатор Volume² (Пользовательские переменные - HideWindowsOSD) (#296)
++Вертикальный вид микшера громкости: колонка для каждого устройства и приложения (#470)
++Устройство вывода для каждого приложения в контекстном меню микшера громкости (#482)
++Цвет в трее для каждого аудио устройства, задается в Диспетчере аудио устройств (#471)
++Уведомления Volume² показываются на экранном индикаторе или во всплывающем окне Volume² вместо уведомления Windows в трее (#80)
++Кнопка блокировки сохраняет баланс каналов после перезапуска, смены устройства и изменений извне (#410)
++Новое действие в Расписании - Установить громкость приложения: приложение запускается с выбранной громкостью, когда у него впервые появляется звук (#475)
++Экранный индикатор можно показывать на основном мониторе (#477)
++Отступ экранного индикатора от края экрана и панели задач (#472)
++Экранный индикатор со стилем Текст показывает играющий трек с медиа кнопками, в его тексте может быть несколько %C(x,y), по одному на строке (#469)
++Регулятор громкости в трее выглядит как микшер, у всплывающих окон в стиле Windows 11 мягкая тень (#110)
++Микшер, Диспетчер аудио устройств и регулятор громкости в трее следуют цветовой схеме из настроек
++Настройки, диалоги и всплывающие окна громкости следуют контрастным темам Windows (#480)
++Добавлен язык хинди, установщик предлагает 42 языка
++Системный язык находит язык пользователя и для региональных вариантов, для Тайваня, Гонконга и Макао - традиционный китайский
++Сообщения задач Расписания могут показывать громкость, устройство, дату и время или играющий трек
+*Громкость расписания "При выходе" сохраняется при следующем запуске, если включено "Восстанавливать громкость при запуске программы" (#474)
+*Микшер громкости Windows, открытый из Volume², может оставаться открытым (Пользовательские переменные - AutoCloseSystemMixer) (#440)
+*Исправлено: постоянно показанный экранный индикатор остается над панелью задач после клика по нему (#221)
+*Исправлено: текст экранного индикатора снова рисуется с ClearType (#466)
+*Всплывающие окна и экранный индикатор не заходят под панель задач, которая не резервирует место на экране, на Windows 7 регулятор громкости снова открывается под верхней панелью задач (#468)
+*Переключение Windows между светлой и темной темой сразу перерисовывает открытый микшер и показанный экранный индикатор
+*Смена устройства по умолчанию горячей клавишей всегда показывает подтверждение, выбор устройства в микшере - нет
+*Колесо мыши над медиа экранным индикатором больше не меняет громкость
+*Исправлено: иконка альтернативного устройства в трее сразу следует за Alt + колесо мыши, если альтернативное устройство - микрофон по умолчанию
+*Кнопки Изменить, Удалить и Запустить в Расписании относятся к выбранной задаче
+*В окне новой версии снова работает кнопка Steam
+*Встроенные PNG скины экранного индикатора хранят все картинки в одном файле Skin.svg
+
+#US Version 26.3.0.480 (12.12.2026)
++The brightness OSD shows on every brightness change, the laptop's Fn keys too, a click on its bar or the wheel over it sets the brightness, the brightness hotkeys move a laptop's backlight directly (#390)
++Brightness hotkeys and Set brightness tasks choose their display: the active one, all displays, the main display or one in particular (#425)
++Windows' own volume and brightness flyouts are hidden while Volume²'s OSD is on (User Variables - HideWindowsOSD) (#296)
++Vertical layout for the volume mixer: a column for each device and application (#470)
++An output device for each application in the volume mixer's right-click menu (#482)
++Tray color for each audio device, set in the Audio device manager (#471)
++Volume²'s notifications show on the OSD or in a Volume² flyout instead of Windows' tray balloon (#80)
++A lock button keeps the channel balance across restarts, device changes and outside changes (#410)
++New schedule action - Set application volume: an application starts at a chosen volume when its sound first appears (#475)
++The OSD can show on the main display (#477)
++OSD margin from the screen edge and the taskbar (#472)
++The Text style OSD shows the playing track with media buttons, its text can hold several %C(x,y), one on each line (#469)
++The volume popup is laid out like the mixer, the Windows 11 style flyouts cast a soft shadow (#110)
++The mixer, the Audio device manager and the volume popup follow the color scheme chosen in the options
++Settings, dialogs and the volume flyouts follow Windows contrast themes (#480)
++Hindi language added, the installer offers 42 languages
++The System language finds the user's language for regional variants too, Traditional Chinese for Taiwan, Hong Kong and Macau
++Schedule task messages can show the volume, the device, the date and time or the playing track
+*An On Close schedule's volume is kept at the next start when "Restore system volume, when program started" is on (#474)
+*Windows' volume mixer opened from Volume² can stay open (User Variables - AutoCloseSystemMixer) (#440)
+*Fixed: an always-shown OSD stays above the taskbar after a click on it (#221)
+*Fixed: OSD text is drawn with ClearType again (#466)
+*Flyouts and the OSD keep clear of a taskbar that reserves no screen space, on Windows 7 the volume popup opens under a top taskbar again (#468)
+*Switching Windows between light and dark repaints an open mixer and the shown OSD at once
+*Switching the default device with a hotkey always shows the confirmation, picking a device in the mixer does not
+*The wheel over the media OSD no longer changes the volume
+*Fixed: the Alt tray icon follows Alt + wheel at once when the Alt device is the default microphone
+*The Schedule's Edit, Delete and Run buttons act on the selected task
+*The new-version dialog's Steam button works again
+*The bundled PNG OSD skins keep all their pictures in one Skin.svg file
+
+#RU Версия 26.2.0.476 (22.11.2026)
 +Новый микшер громкости в стиле Windows 11 вместо классического: ползунки устройств и приложений с живыми уровнями, светлая и темная тема, микшер Windows можно выбрать в настройках (#448)
 +Новое действие для Горячих клавиш - показать медиа экранный индикатор без нажатия медиа клавиши (#449)
 +Один запрос UAC при нажатии Применить для всех опций, требующих прав администратора, рядом с такими опциями показан щит (#460)
