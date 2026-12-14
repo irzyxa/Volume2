@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=উল্লম্ব বিন্যাস
 Label_MixerListLayout=তালিকা বিন্যাস
 Label_MainDisplay=প্রধান ডিসপ্লে
 Label_MixerOutputDevice=আউটপুট ডিভাইস
+Label_MixerResetPosition=অবস্থান রিসেট করুন
+Label_MixerSnapToEdges=প্রান্তে স্ন্যাপ করুন
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=অ্যাপ্লিকেশনের তালিকা

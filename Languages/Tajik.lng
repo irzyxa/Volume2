@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Намуди амудӣ
 Label_MixerListLayout=Намуди феҳрист
 Label_MainDisplay=Монитори асосӣ
 Label_MixerOutputDevice=Дастгоҳи баромад
+Label_MixerResetPosition=Барқарор кардани мавқеъ
+Label_MixerSnapToEdges=Часпидан ба кунҷҳо
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Рӯйхати барномаҳо

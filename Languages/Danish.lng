@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Lodret layout
 Label_MixerListLayout=Listelayout
 Label_MainDisplay=Hovedskærm
 Label_MixerOutputDevice=Outputenhed
+Label_MixerResetPosition=Nulstil position
+Label_MixerSnapToEdges=Fastgør til kanter
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste over programmer

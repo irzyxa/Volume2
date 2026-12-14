@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=ვერტიკალური განლაგ�
 Label_MixerListLayout=სიის განლაგება
 Label_MainDisplay=ძირითადი ეკრანი
 Label_MixerOutputDevice=გამოტანის მოწყობილობა
+Label_MixerResetPosition=პოზიციის გადაყენება
+Label_MixerSnapToEdges=კიდეებზე მიმაგრება
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=აპლიკაციების სია

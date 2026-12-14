@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=פריסה אנכית
 Label_MixerListLayout=פריסת רשימה
 Label_MainDisplay=הצג הראשי
 Label_MixerOutputDevice=התקן פלט
+Label_MixerResetPosition=אפס מיקום
+Label_MixerSnapToEdges=הצמדה לקצוות
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=רשימת יישומים

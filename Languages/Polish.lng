@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Układ pionowy
 Label_MixerListLayout=Układ listy
 Label_MainDisplay=Główny ekran
 Label_MixerOutputDevice=Urządzenie wyjściowe
+Label_MixerResetPosition=Zresetuj pozycję
+Label_MixerSnapToEdges=Przyciągaj do krawędzi
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacji

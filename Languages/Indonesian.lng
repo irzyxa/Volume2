@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Tata letak vertikal
 Label_MixerListLayout=Tata letak daftar
 Label_MainDisplay=Display utama
 Label_MixerOutputDevice=Perangkat output
+Label_MixerResetPosition=Setel ulang posisi
+Label_MixerSnapToEdges=Tempel ke tepi
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Daftar aplikasi

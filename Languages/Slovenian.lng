@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Navpična postavitev
 Label_MixerListLayout=Postavitev seznama
 Label_MainDisplay=Glavni zaslon
 Label_MixerOutputDevice=Izhodna naprava
+Label_MixerResetPosition=Ponastavi položaj
+Label_MixerSnapToEdges=Pripni na robove
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacij

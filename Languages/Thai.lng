@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=เลย์เอาต์แนวตั้ง
 Label_MixerListLayout=เลย์เอาต์รายการ
 Label_MainDisplay=หน้าจอหลัก
 Label_MixerOutputDevice=อุปกรณ์เอาต์พุต
+Label_MixerResetPosition=รีเซ็ตตำแหน่ง
+Label_MixerSnapToEdges=ยึดติดขอบ
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=รายการแอปพลิเคชัน

@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Pystyasettelu
 Label_MixerListLayout=Luetteloasettelu
 Label_MainDisplay=Ensisijainen näyttö
 Label_MixerOutputDevice=Lähtölaite
+Label_MixerResetPosition=Palauta sijainti
+Label_MixerSnapToEdges=Kiinnitä reunoihin
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Sovellusluettelo

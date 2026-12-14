@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=چیدمان عمودی
 Label_MixerListLayout=چیدمان فهرستی
 Label_MainDisplay=نمایشگر اصلی
 Label_MixerOutputDevice=دستگاه خروجی
+Label_MixerResetPosition=بازنشانی موقعیت
+Label_MixerSnapToEdges=چسبیدن به لبه‌ها
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=فهرست برنامه ها

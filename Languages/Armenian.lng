@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Ուղղահայաց դասավորություն
 Label_MixerListLayout=Ցուցակային դասավորություն
 Label_MainDisplay=Հիմնական էկրան
 Label_MixerOutputDevice=Ելքի սարք
+Label_MixerResetPosition=Վերականգնել դիրքը
+Label_MixerSnapToEdges=Կպչել եզրերին
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Ծրագրերի ցուցակ

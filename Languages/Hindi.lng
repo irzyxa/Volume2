@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=वर्टिकल लेआउट
 Label_MixerListLayout=लिस्ट का लेआउट
 Label_MainDisplay=मुख्य डिस्प्ले
 Label_MixerOutputDevice=आउटपुट डिवाइस
+Label_MixerResetPosition=स्थिति रीसेट करें
+Label_MixerSnapToEdges=किनारों से जोड़ें
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=ऐप्लिकेशन की लिस्ट

@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=縦レイアウト
 Label_MixerListLayout=リストレイアウト
 Label_MainDisplay=メインディスプレイ
 Label_MixerOutputDevice=出力デバイス
+Label_MixerResetPosition=位置をリセット
+Label_MixerSnapToEdges=端に吸着
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=アプリケーションの一覧

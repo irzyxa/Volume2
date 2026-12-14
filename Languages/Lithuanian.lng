@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Vertikalus išdėstymas
 Label_MixerListLayout=Sąrašo išdėstymas
 Label_MainDisplay=Pagrindinis ekranas
 Label_MixerOutputDevice=Išvesties įrenginys
+Label_MixerResetPosition=Atstatyti padėtį
+Label_MixerSnapToEdges=Prilipti prie kraštų
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programų sąrašas

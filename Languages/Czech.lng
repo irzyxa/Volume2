@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Svislé rozložení
 Label_MixerListLayout=Rozložení seznamu
 Label_MainDisplay=Hlavní obrazovka
 Label_MixerOutputDevice=Výstupní zařízení
+Label_MixerResetPosition=Obnovit pozici
+Label_MixerSnapToEdges=Přichytávat k okrajům
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Seznam aplikací

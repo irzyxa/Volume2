@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Aspect vertical
 Label_MixerListLayout=Aspect listă
 Label_MainDisplay=Display principal
 Label_MixerOutputDevice=Dispozitiv de ieșire
+Label_MixerResetPosition=Resetează poziția
+Label_MixerSnapToEdges=Fixare la margini
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Listă de aplicații

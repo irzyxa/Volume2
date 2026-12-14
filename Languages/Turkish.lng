@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Dikey düzen
 Label_MixerListLayout=Liste düzeni
 Label_MainDisplay=Ana ekran
 Label_MixerOutputDevice=Çıkış aygıtı
+Label_MixerResetPosition=Konumu sıfırla
+Label_MixerSnapToEdges=Kenarlara yapış
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Uygulama listesi

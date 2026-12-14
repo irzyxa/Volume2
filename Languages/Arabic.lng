@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=تخطيط عمودي
 Label_MixerListLayout=تخطيط القائمة
 Label_MainDisplay=الشاشة الرئيسية
 Label_MixerOutputDevice=جهاز الإخراج
+Label_MixerResetPosition=إعادة تعيين الموضع
+Label_MixerSnapToEdges=الالتصاق بالحواف
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=قائمة التطبيقات

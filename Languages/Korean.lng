@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=세로 레이아웃
 Label_MixerListLayout=목록 레이아웃
 Label_MainDisplay=주 디스플레이
 Label_MixerOutputDevice=출력 장치
+Label_MixerResetPosition=위치 초기화
+Label_MixerSnapToEdges=가장자리에 맞춤
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=응용 프로그램 목록

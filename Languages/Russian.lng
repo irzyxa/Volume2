@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Вертикальный вид
 Label_MixerListLayout=Вид списком
 Label_MainDisplay=Основной монитор
 Label_MixerOutputDevice=Устройство вывода
+Label_MixerResetPosition=Сбросить положение
+Label_MixerSnapToEdges=Прилипать к краям
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Список приложений

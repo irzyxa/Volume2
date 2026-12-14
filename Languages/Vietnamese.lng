@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Bố cục dọc
 Label_MixerListLayout=Bố cục danh sách
 Label_MainDisplay=Màn hình chính
 Label_MixerOutputDevice=Thiết bị đầu ra
+Label_MixerResetPosition=Đặt lại vị trí
+Label_MixerSnapToEdges=Bắt dính vào cạnh
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Danh sách các ứng dụng

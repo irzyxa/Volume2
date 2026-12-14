@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Verticale indeling
 Label_MixerListLayout=Lijstindeling
 Label_MainDisplay=Hoofdscherm
 Label_MixerOutputDevice=Uitvoerapparaat
+Label_MixerResetPosition=Positie herstellen
+Label_MixerSnapToEdges=Uitlijnen op randen
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lijst van toepassingen

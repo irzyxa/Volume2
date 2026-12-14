@@ -482,6 +482,8 @@ Label_MixerVerticalLayout=Κάθετη διάταξη
 Label_MixerListLayout=Διάταξη λίστας
 Label_MainDisplay=Κύρια οθόνη
 Label_MixerOutputDevice=Συσκευή εξόδου
+Label_MixerResetPosition=Επαναφορά θέσης
+Label_MixerSnapToEdges=Προσκόλληση στις άκρες
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Κατάλογος των προσαρτημάτων
