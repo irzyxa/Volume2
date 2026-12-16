@@ -1,0 +1,25 @@
+name: Trigger Chocolatey Release
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag (e.g. 26.3.0.480)'
+        required: true
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send repository_dispatch to irzyxa/chocolatey-packages
+        uses: peter-evans/repository-dispatch@v3
+        with:
+          token: ${{ secrets.CHOCO_REPO_TOKEN }}
+          repository: irzyxa/chocolatey-packages
+          event-type: volume2-release
+          client-payload: |
+            {
+              "tag": "${{ github.event.release.tag_name || github.event.inputs.tag }}"
+            }
