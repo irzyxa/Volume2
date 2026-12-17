@@ -2,7 +2,7 @@
 <XMLskinSettings xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 
   <info>
-    <author>Dmitry Taur & Alex Pris</author>
+    <author>Dmitry Taur &amp; Alex Pris</author>
     <website></website>
 
     <skinVersion>2</skinVersion>
