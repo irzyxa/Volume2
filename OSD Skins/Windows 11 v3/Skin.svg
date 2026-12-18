@@ -26,7 +26,7 @@
     <path class="ink" d="M0.8,1.75Q0.8,0.8 1.75,0.8L1.75,0.8Q2.7,0.8 2.7,1.75L2.7,14.25Q2.7,15.2 1.75,15.2L1.75,15.2Q0.8,15.2 0.8,14.25ZM4.79,8.71Q3.7,8 4.79,7.29L14.11,1.21Q15.2,0.5 15.2,1.8L15.2,14.2Q15.2,15.5 14.11,14.79Z"/>
   </svg>
   <svg id="Meter" x="0" y="426" width="110" height="4" viewBox="0 0 110 4">
-    <rect width="110" height="4" rx="2" fill="#E8E8E8"/>
+    <style>@media (prefers-color-scheme: light){.meter{fill:#005FB8}}@media (prefers-color-scheme: dark){.meter{fill:#60CDFF}}</style><rect class="meter" width="110" height="4" rx="2"/>
   </svg>
   <svg id="Meter_Track" x="0" y="442" width="110" height="4" viewBox="0 0 110 4">
     <style>@media (prefers-color-scheme: light){.track{fill:#000000;fill-opacity:0.447}}@media (prefers-color-scheme: dark){.track{fill:#FFFFFF;fill-opacity:0.545}}</style><rect class="track" width="110" height="4" rx="2"/>

@@ -20,7 +20,7 @@
     <path fill="#FFFFFF" transform="translate(1,1)" d="M0,0L2,0L2,11L0,11ZM11,0L11,11L3,5.5Z"/>
   </svg>
   <svg id="Meter" x="0" y="260" width="110" height="4" viewBox="0 0 110 4">
-    <rect width="110" height="4" rx="2" fill="#FFFFFF"/>
+    <rect width="110" height="4" rx="2" fill="#60CDFF"/>
   </svg>
   <svg id="Meter_Track" x="0" y="276" width="110" height="4" viewBox="0 0 110 4">
     <rect width="110" height="4" rx="2" fill="#A8A8A8"/>
