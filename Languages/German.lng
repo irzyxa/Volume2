@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Nach Leerlaufzeit
 aSetDefaultDevice_Caption=Setze Standard Gerät
 aSetAppVolume_Caption=Setze Anwendungslautstärke
 chbOnlyIfFull_Caption=Nur wenn sie bei 100% startet
+chbRunOnStart_Caption=Auch beim Start von Volume² ausführen
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe oder * für alle Anwendungen
 aAfterCloseProgram_Caption=Nach dem Schließen der Anwendung
 actnCodeD_Caption=%D - Gerät

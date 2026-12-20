@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Joutoajan jälkeen
 aSetDefaultDevice_Caption=Aseta oletuslaite
 aSetAppVolume_Caption=Aseta sovelluksen äänenvoimakkuus
 chbOnlyIfFull_Caption=Vain jos käynnistyy 100 %:lla
+chbRunOnStart_Caption=Suorita myös, kun Volume² käynnistyy
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe tai * kaikille sovelluksille
 aAfterCloseProgram_Caption=Sovelluksen sulkemisen jälkeen
 actnCodeD_Caption=%D - Laite

@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=უმოქმედობის შემდეგ
 aSetDefaultDevice_Caption=ნაგულისხმევი მოწყობილობის დაყენება
 aSetAppVolume_Caption=აპლიკაციის ხმის დაყენება
 chbOnlyIfFull_Caption=მხოლოდ თუ 100%-ით იწყება
+chbRunOnStart_Caption=ასევე გაშვება Volume²-ის დაწყებისას
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, ან * ყველა აპლიკაციისთვის
 aAfterCloseProgram_Caption=აპლიკაციის დახურვის შემდეგ
 actnCodeD_Caption=%D - მოწყობილობა

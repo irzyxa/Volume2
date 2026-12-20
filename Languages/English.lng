@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=After Idle Time
 aSetDefaultDevice_Caption=Set Default Device
 aSetAppVolume_Caption=Set application volume
 chbOnlyIfFull_Caption=Only if it starts at 100%
+chbRunOnStart_Caption=Also run when Volume² starts
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, or * for every app
 aAfterCloseProgram_Caption=After close application
 actnCodeD_Caption=%D - Device

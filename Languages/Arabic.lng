@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=بعد فترة خمول
 aSetDefaultDevice_Caption=تعيين الجهاز الافتراضي
 aSetAppVolume_Caption=ضبط حجم التطبيق
 chbOnlyIfFull_Caption=فقط إذا بدأ بنسبة 100%
+chbRunOnStart_Caption=التشغيل أيضًا عند بدء Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe، أو * لكل التطبيقات
 aAfterCloseProgram_Caption=بعد إغلاق التطبيق
 actnCodeD_Caption=%D - الجهاز

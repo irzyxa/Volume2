@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=לאחר זמן חוסר פעילות
 aSetDefaultDevice_Caption=הגדר התקן ברירת מחדל
 aSetAppVolume_Caption=הגדר עוצמת קול של יישום
 chbOnlyIfFull_Caption=רק אם מתחיל ב-100%
+chbRunOnStart_Caption=הפעל גם כש-Volume² מתחיל
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, או * לכל היישומים
 aAfterCloseProgram_Caption=לאחר סגירת יישום
 actnCodeD_Caption=%D - התקן

@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=閒置一段時間後
 aSetDefaultDevice_Caption=設置為預設裝置
 aSetAppVolume_Caption=設置應用程式音量
 chbOnlyIfFull_Caption=僅在以100%啟動時
+chbRunOnStart_Caption=Volume² 啟動時也執行
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe，或 * 代表所有應用程式
 aAfterCloseProgram_Caption=應用程式關閉後
 actnCodeD_Caption=%D - 聲音裝置

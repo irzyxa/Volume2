@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Sau thời gian nhàn rỗi
 aSetDefaultDevice_Caption=Thiết lập thiết bị âm thanh mặc định
 aSetAppVolume_Caption=Đặt âm lượng ứng dụng
 chbOnlyIfFull_Caption=Chỉ khi bắt đầu ở mức 100%
+chbRunOnStart_Caption=Chạy cả khi Volume² khởi động
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, hoặc * cho mọi ứng dụng
 aAfterCloseProgram_Caption=Sau khi đóng ứng dụng
 actnCodeD_Caption=%D - Thiết bị

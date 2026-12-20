@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Po neveiklumo laiko
 aSetDefaultDevice_Caption=Nustatyti numatytąjį įrenginį
 aSetAppVolume_Caption=Nustatyti programos garsumą
 chbOnlyIfFull_Caption=Tik jei prasideda nuo 100 %
+chbRunOnStart_Caption=Vykdyti ir paleidus Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe arba * visoms programoms
 aAfterCloseProgram_Caption=Uždarius programą
 actnCodeD_Caption=%D - įrenginys

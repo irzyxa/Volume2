@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Μετά το χρόνο αδράνειας
 aSetDefaultDevice_Caption=Συσκευή αναπαραγωγής
 aSetAppVolume_Caption=Ορισμός έντασης εφαρμογής
 chbOnlyIfFull_Caption=Μόνο αν ξεκινά στο 100%
+chbRunOnStart_Caption=Εκτέλεση και κατά την εκκίνηση του Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe ή * για όλες τις εφαρμογές
 aAfterCloseProgram_Caption=Μετά το κλείσιμο της εφαρμογής
 actnCodeD_Caption=%D - Συσκευή

@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=निष्क्रिय समय के बाद
 aSetDefaultDevice_Caption=डिफ़ॉल्ट उपकरण
 aSetAppVolume_Caption=ऐप्लिकेशन की वॉल्यूम सेट करें
 chbOnlyIfFull_Caption=सिर्फ़ तभी, जब यह 100 % से शुरू हो
+chbRunOnStart_Caption=Volume² शुरू होने पर भी चलाएँ
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, या हर ऐप के लिए *
 aAfterCloseProgram_Caption=आवेदन बंद होने के बाद
 actnCodeD_Caption=%D - डिवाइस

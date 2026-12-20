@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=После простоя ПК
 aSetDefaultDevice_Caption=Устройство по умолчанию
 aSetAppVolume_Caption=Установить громкость приложения
 chbOnlyIfFull_Caption=Только если запускается на 100%
+chbRunOnStart_Caption=Также запускать при старте Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe или * для всех приложений
 aAfterCloseProgram_Caption=После закрытия
 actnCodeD_Caption=%D - Устройство

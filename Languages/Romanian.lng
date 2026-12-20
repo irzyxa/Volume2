@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=După un timp de inactivitate
 aSetDefaultDevice_Caption=Setează dispozitiv implicit
 aSetAppVolume_Caption=Setează volumul aplicației
 chbOnlyIfFull_Caption=Doar dacă pornește la 100%
+chbRunOnStart_Caption=Rulează și la pornirea Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe sau * pentru toate aplicațiile
 aAfterCloseProgram_Caption=După închiderea aplicației
 actnCodeD_Caption=%D - Dispozitiv

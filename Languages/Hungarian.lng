@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Tétlenségi idő után
 aSetDefaultDevice_Caption=Alapértelmezett eszköz beállítása
 aSetAppVolume_Caption=Alkalmazás hangerejének beállítása
 chbOnlyIfFull_Caption=Csak ha 100%-on indul
+chbRunOnStart_Caption=Futtatás a Volume² indulásakor is
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, vagy * minden alkalmazáshoz
 aAfterCloseProgram_Caption=Alkalmazás bezárása után
 actnCodeD_Caption=%D - Eszköz

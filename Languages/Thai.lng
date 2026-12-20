@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=หลังจากไม่มีการใช้ง
 aSetDefaultDevice_Caption=ตั้งอุปกรณ์เริ่มต้น
 aSetAppVolume_Caption=ตั้งระดับเสียงแอปพลิเคชัน
 chbOnlyIfFull_Caption=เฉพาะเมื่อเริ่มที่ 100%
+chbRunOnStart_Caption=เรียกใช้เมื่อ Volume² เริ่มทำงานด้วย
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe หรือ * สำหรับทุกแอปพลิเคชัน
 aAfterCloseProgram_Caption=หลังจากปิดแอปพลิเคชัน
 actnCodeD_Caption=%D - อุปกรณ์

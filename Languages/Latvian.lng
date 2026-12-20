@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Pēc dīkstāves laika
 aSetDefaultDevice_Caption=Iestatīt noklusējuma iekārtu
 aSetAppVolume_Caption=Iestatīt programmas skaļumu
 chbOnlyIfFull_Caption=Tikai, ja sākas ar 100%
+chbRunOnStart_Caption=Palaist arī, kad startē Volume²
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe vai * visām programmām
 aAfterCloseProgram_Caption=Pēc programmas aizvēršanas
 actnCodeD_Caption=%D - Iekārta

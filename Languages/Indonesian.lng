@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Setelah waktu diam
 aSetDefaultDevice_Caption=Mengatur Default Device
 aSetAppVolume_Caption=Atur volume aplikasi
 chbOnlyIfFull_Caption=Hanya jika mulai di 100%
+chbRunOnStart_Caption=Jalankan juga saat Volume² dimulai
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, atau * untuk semua aplikasi
 aAfterCloseProgram_Caption=Setelah aplikasi ditutup
 actnCodeD_Caption=%D - Perangkat

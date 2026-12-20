@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=নিষ্ক্রিয় থাকার পর
 aSetDefaultDevice_Caption=ডিফল্ট ডিভাইস নির্ধারণ করুন
 aSetAppVolume_Caption=অ্যাপ্লিকেশনের ভলিউম নির্ধারণ করুন
 chbOnlyIfFull_Caption=শুধু যদি এটি ১০০%-এ শুরু হয়
+chbRunOnStart_Caption=Volume² শুরু হলেও চালান
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, অথবা সব অ্যাপের জন্য *
 aAfterCloseProgram_Caption=অ্যাপ্লিকেশন বন্ধ হওয়ার পর
 actnCodeD_Caption=%D - ডিভাইস

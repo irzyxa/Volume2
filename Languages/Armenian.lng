@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Անգործության ժամանակից հետո
 aSetDefaultDevice_Caption=Սահմանել լռելյայն սարքը
 aSetAppVolume_Caption=Կարգավորել ծրագրի ձայնի բարձրությունը
 chbOnlyIfFull_Caption=Միայն եթե սկսվում է 100%-ով
+chbRunOnStart_Caption=Նաև գործարկել Volume²-ի մեկնարկին
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe, կամ * բոլոր ծրագրերի համար
 aAfterCloseProgram_Caption=Ծրագիրը փակելուց հետո
 actnCodeD_Caption=%D - Սարք

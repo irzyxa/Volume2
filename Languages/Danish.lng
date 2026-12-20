@@ -624,6 +624,7 @@ aAfterIdleTime_Caption=Efter inaktivitet
 aSetDefaultDevice_Caption=Angiv standardenhed
 aSetAppVolume_Caption=Angiv programlydstyrke
 chbOnlyIfFull_Caption=Kun hvis den starter på 100%
+chbRunOnStart_Caption=Kør også når Volume² starter
 ERunAfterProgramName_AllAppsHint=game.exe; player.exe eller * for alle programmer
 aAfterCloseProgram_Caption=Efter programlukning
 actnCodeD_Caption=%D - Enhed
