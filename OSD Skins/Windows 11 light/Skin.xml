@@ -21,10 +21,10 @@
     </Meter>
     <MeterMute X="0" Y="0" Orientation="HORIZONTAL" Min="0" Max="0" Colorize="true"/>
     <MeterEffect Enable="true" Orientation="BITSTRIPBOTTOM" Min="0" Max="3" LayerIndex="0" HideOnMute="true" X="15" Y="18" Colorize="false" FileName="" AppIcon="true">
-      <Click Action="Mute" Grow="3" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Action="Mute" Grow="3" HoverColor="System" PressedColor="AccentDark2"/>
     </MeterEffect>
     <MeterMuteEffect Enable="true" LayerIndex="0" X="15" Y="18" Colorize="false">
-      <Click Action="Mute" Grow="3" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Action="Mute" Grow="3" HoverColor="System" PressedColor="AccentDark2"/>
     </MeterMuteEffect>
     <DigitalMeter Orientation="HORIZONTAL">
       <Hundreds X="293" Y="25" HideZero="true"/>
@@ -39,57 +39,57 @@
       <RightChannel X="0" Y="0" Inverse="false"/>
     </PeakMeter>
     <Text Enable="false" X="135" Y="7" Format="%D" FormatMute="%D" Alignment="0" HideOnMute="false" LayerIndex="-1">
-      <Font Size="16" Color="#FF000000" ColorDark="#FFFFFFFF" ColorMute="#FF6F6F6F" ColorMuteDark="#FF9E9E9E" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
+      <Font Size="16" Color="#FF000000" ColorMute="#FF6F6F6F" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
     </Text>
     <Text Enable="true" X="316" Y="33" Format="%V" FormatMute="%V" Alignment="1" HideOnMute="false" LayerIndex="-1">
-      <Font Size="26" Color="#FF000000" ColorDark="#FFFFFFFF" ColorMute="#FF6F6F6F" ColorMuteDark="#FF9E9E9E" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
+      <Font Size="26" Color="#FF000000" ColorMute="#FF6F6F6F" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
     </Text>
     <CDDriveLetter Enable="true" X="60" Y="33" Alignment="0" LayerIndex="-1">
-      <Font Size="20" Color="#FF000000" ColorDark="#FFFFFFFF" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
+      <Font Size="20" Color="#FF000000" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
     </CDDriveLetter>
     <USBDriveLetter Enable="true" X="60" Y="24" Alignment="0" LayerIndex="-1">
-      <Font Size="16" Color="#FF000000" ColorDark="#FFFFFFFF" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
+      <Font Size="16" Color="#FF000000" Name="Segoe UI Variable Display" Bold="false" Italic="false"/>
     </USBDriveLetter>
     <USBFriendlyName Enable="true" X="60" Y="43" Alignment="0" LayerIndex="-1">
-      <Font Size="12" Color="#9B000000" ColorDark="#C5FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="12" Color="#9B000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
   <Notification Enable="true" Image="Notification.svg">
     <Text Enable="true" X="49" Y="29" Alignment="0" MaxWidth="333" Format="Volume²">
-      <Font Size="12" Color="#B3000000" ColorDark="#C8FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="12" Color="#B3000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
     <Text Enable="true" X="23" Y="57" Alignment="0" MaxWidth="351" MaxHeight="97" WordWrap="true" Format="%m">
-      <Font Size="14" Color="#E6000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="14" Color="#E6000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
   </Notification>
   <Layers>
     <Layer Enable="true" Image="Notification_Logo.svg" X="23" Y="24" LayerIndex="0" Osd="Notification"/>
     <Layer Enable="true" Image="Notification_Close.svg" X="341" Y="24" LayerIndex="1" Osd="Notification">
-      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
     </Layer>
   </Layers>
   <Media Enable="true" Image="Media.svg">
     <Cover Enable="true" X="306" Y="16" Size="34" Radius="4"/>
     <Text Enable="true" X="66" Y="24" Alignment="0" MaxWidth="298" Format="%t (%a)">
-      <Font Size="13" Color="#E4000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="13" Color="#E4000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
     <PlayPause Enable="true" X="27" Y="17" Image="Media_PlayPause.svg">
-      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2"/>
     </PlayPause>
     <Previous Enable="true" X="12" Y="18" Image="Media_Previous.svg">
-      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2"/>
     </Previous>
     <Next Enable="true" X="43" Y="18" Image="Media_Next.svg">
-      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2" HoverColorDark="System" PressedColorDark="AccentLight1"/>
+      <Click Grow="3" HoverColor="System" PressedColor="AccentDark2"/>
     </Next>
     <Text Enable="true" X="14" Y="46" Alignment="0" MaxWidth="0" Format="%e">
-      <Font Size="11" Color="#9B000000" ColorDark="#C5FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="11" Color="#9B000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
-    <Progress Enable="true" X="56" Y="44" Width="200" Height="3" TrackColor="#1F000000" TrackColorDark="#33FFFFFF" FillColor="Colorization">
+    <Progress Enable="true" X="56" Y="44" Width="200" Height="3" TrackColor="#1F000000" FillColor="Colorization">
       <Click Grow="6"/>
     </Progress>
     <Text Enable="true" X="298" Y="46" Alignment="2" MaxWidth="0" Format="%d">
-      <Font Size="11" Color="#9B000000" ColorDark="#C5FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="11" Color="#9B000000" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
   </Media>
   <Layers/>
