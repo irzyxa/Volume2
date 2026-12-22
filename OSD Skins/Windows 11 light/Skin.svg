@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="718" height="1006" viewBox="0 0 718 1006">
   <svg id="Back" x="0" y="0" width="359" height="71" viewBox="0 0 359 71">
-    <style>.shadow{fill:#000000}.border{fill:none}.dim{fill:#2C2C2C}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.dim{fill-opacity:0}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.dim{fill-opacity:0.6}}</style>
+    <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
     <defs>
       <filter id="Back_soft" x="-5%" y="-25%" width="110%" height="150%">
         <feGaussianBlur stdDeviation="2.5" />
@@ -17,10 +17,9 @@
     <rect class="border" x="6.5" y="6.5" width="341" height="53" rx="9" />
     <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
     <rect x="55" y="32" width="229" height="4" rx="2" fill="url(#Back_track)" />
-    <rect class="dim" x="54" y="31" width="231" height="6" rx="3" />
   </svg>
   <svg id="Media" x="0" y="83" width="718" height="71" viewBox="0 0 718 71">
-    <style>.shadow{fill:#000000}.border{fill:none}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}}</style>
+    <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
     <defs>
       <filter id="Media_soft" x="-5%" y="-25%" width="110%" height="150%">
         <feGaussianBlur stdDeviation="2.5" />
@@ -38,7 +37,6 @@
     </g>
   </svg>
   <svg id="Media_Next" x="0" y="166" width="13" height="13" viewBox="0 0 13 13">
-    <style>@media (prefers-color-scheme: light){.base{fill:#5C6369}}@media (prefers-color-scheme: dark){.base{fill:#C3C9CE}}</style>
     <defs>
       <linearGradient id="Media_Next_arrow" gradientUnits="userSpaceOnUse" x1="1" y1="0" x2="9" y2="0">
         <stop offset="0" stop-color="#35C1F1" />
@@ -46,10 +44,9 @@
       </linearGradient>
     </defs>
     <path fill="url(#Media_Next_arrow)" d="M1,1L9,6.5L1,12Z" class="glyph" />
-    <rect x="10" y="1" width="2" height="11" rx="0.5" class="base" />
+    <rect x="10" y="1" width="2" height="11" rx="0.5" fill="#5C6369" />
   </svg>
   <svg id="Media_PlayPause" x="0" y="191" width="28" height="14" viewBox="0 0 28 14">
-    <style>@media (prefers-color-scheme: light){.base{fill:#5C6369}}@media (prefers-color-scheme: dark){.base{fill:#C3C9CE}}</style>
     <g>
       <defs>
         <linearGradient id="Media_Play_arrow" gradientUnits="userSpaceOnUse" x1="4" y1="0" x2="12" y2="0">
@@ -60,24 +57,22 @@
       <path fill="url(#Media_Play_arrow)" d="M4,2L12,7L4,12Z" />
     </g>
     <g transform="translate(14,0)">
-      <rect x="3.5" y="2" width="2.5" height="10" rx="0.5" class="base" />
-      <rect x="8" y="2" width="2.5" height="10" rx="0.5" class="base" />
+      <rect x="3.5" y="2" width="2.5" height="10" rx="0.5" fill="#5C6369" />
+      <rect x="8" y="2" width="2.5" height="10" rx="0.5" fill="#5C6369" />
     </g>
   </svg>
   <svg id="Media_Previous" x="0" y="217" width="13" height="13" viewBox="0 0 13 13">
-    <style>@media (prefers-color-scheme: light){.base{fill:#5C6369}}@media (prefers-color-scheme: dark){.base{fill:#C3C9CE}}</style>
     <defs>
       <linearGradient id="Media_Previous_arrow" gradientUnits="userSpaceOnUse" x1="12" y1="0" x2="4" y2="0">
         <stop offset="0" stop-color="#35C1F1" />
         <stop offset="1" stop-color="#0078D4" />
       </linearGradient>
     </defs>
-    <rect x="1" y="1" width="2" height="11" rx="0.5" class="base" />
+    <rect x="1" y="1" width="2" height="11" rx="0.5" fill="#5C6369" />
     <path fill="url(#Media_Previous_arrow)" d="M12,1L12,12L4,6.5Z" class="glyph" />
   </svg>
   <svg id="Meter" x="0" y="242" width="6" height="24" viewBox="0 0 6 24">
-    <style>@media (prefers-color-scheme: light){.ink{fill:#000000}}@media (prefers-color-scheme: dark){.ink{fill:#FFFFFF}}</style>
-    <rect x="2" y="6.2" width="2" height="11.6" class="ink" />
+    <rect x="2" y="6.2" width="2" height="11.6" fill="#000000" />
   </svg>
   <svg id="Meter_All" x="0" y="278" width="230" height="4" viewBox="0 0 230 4">
     <defs>
@@ -91,7 +86,6 @@
     <rect width="230" height="4" rx="2" fill="url(#Meter_All_fill)" />
   </svg>
   <svg id="Meter_Effect" x="0" y="294" width="32" height="128" viewBox="0 0 32 128">
-    <style>.lift{fill:#FFFFFF}@media (prefers-color-scheme: light){.base{fill:#5C6369}.cone{fill:#727D86}.lift{fill-opacity:0}}@media (prefers-color-scheme: dark){.base{fill:#C3C9CE}.cone{fill:#A4ADB5}.lift{fill-opacity:0.65}}</style>
     <g>
       <defs>
         <linearGradient id="Meter_Effect_rim0" x1="0" y1="0" x2="0" y2="1">
@@ -99,10 +93,9 @@
           <stop offset="1" stop-color="#8E979E" />
         </linearGradient>
       </defs>
-      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-      <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+      <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
       <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Meter_Effect_rim0)" />
-      <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
       <path fill="#35C1F1" d="M15.25,12.95L18.35,9.50A8.75,8.75 0 0 1 18.35,22.50L15.25,19.05Z" class="glyph" />
       <path fill="#50E6FF" d="M15.25,12.95L15.85,12.28A5.00,5.00 0 0 1 15.85,19.72L15.25,19.05Z" class="glyph" />
     </g>
@@ -113,10 +106,9 @@
           <stop offset="1" stop-color="#8E979E" />
         </linearGradient>
       </defs>
-      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-      <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+      <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
       <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Meter_Effect_rim1)" />
-      <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
       <path fill="#199BE2" d="M15.25,12.95L20.83,6.75A12.45,12.45 0 0 1 20.83,25.25L15.25,19.05Z" class="glyph" />
       <path fill="#35C1F1" d="M15.25,12.95L18.35,9.50A8.75,8.75 0 0 1 18.35,22.50L15.25,19.05Z" class="glyph" />
       <path fill="#50E6FF" d="M15.25,12.95L15.85,12.28A5.00,5.00 0 0 1 15.85,19.72L15.25,19.05Z" class="glyph" />
@@ -128,10 +120,9 @@
           <stop offset="1" stop-color="#8E979E" />
         </linearGradient>
       </defs>
-      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-      <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+      <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
       <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Meter_Effect_rim2)" />
-      <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
       <path fill="#50E6FF" d="M15.25,12.95L23.17,4.15A15.95,15.95 0 0 1 23.17,27.85L15.25,19.05Z" class="glyph" />
       <path fill="#35C1F1" d="M15.25,12.95L20.83,6.75A12.45,12.45 0 0 1 20.83,25.25L15.25,19.05Z" class="glyph" />
       <path fill="#1B9DE2" d="M15.25,12.95L18.35,9.50A8.75,8.75 0 0 1 18.35,22.50L15.25,19.05Z" class="glyph" />
@@ -144,10 +135,9 @@
           <stop offset="1" stop-color="#8E979E" />
         </linearGradient>
       </defs>
-      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-      <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+      <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+      <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
       <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Meter_Effect_rim3)" />
-      <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
       <path fill="#0078D4" d="M15.25,12.95L23.17,4.15A15.95,15.95 0 0 1 23.17,27.85L15.25,19.05Z" class="glyph" />
       <path fill="#199BE2" d="M15.25,12.95L20.83,6.75A12.45,12.45 0 0 1 20.83,25.25L15.25,19.05Z" class="glyph" />
       <path fill="#35C1F1" d="M15.25,12.95L18.35,9.50A8.75,8.75 0 0 1 18.35,22.50L15.25,19.05Z" class="glyph" />
@@ -155,7 +145,6 @@
     </g>
   </svg>
   <svg id="Mute_Effect" x="0" y="434" width="32" height="32" viewBox="0 0 32 32">
-    <style>.lift{fill:#FFFFFF}.hot{fill:none;stroke:#FF5260}@media (prefers-color-scheme: light){.base{fill:#5C6369}.cone{fill:#727D86}.lift{fill-opacity:0}.hot{stroke-opacity:0}}@media (prefers-color-scheme: dark){.base{fill:#C3C9CE}.cone{fill:#A4ADB5}.lift{fill-opacity:0.65}.hot{stroke-opacity:1}}</style>
     <defs>
       <linearGradient id="Mute_Effect_rim" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#A1AAB3" />
@@ -168,17 +157,15 @@
         <stop offset="1" stop-color="#C21734" />
       </linearGradient>
     </defs>
-    <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-    <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+    <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+    <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
     <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Mute_Effect_rim)" />
-    <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
     <path d="M27.5,11.5L19.5,19.5" stroke="#E72938" stroke-width="2.5" stroke-linecap="round" fill="none" class="glyph" />
     <path d="M19.5,11.5L27.5,19.5" stroke="url(#Mute_Effect_cross)" stroke-width="2.5" stroke-linecap="round" fill="none" class="glyph" />
-    <path class="hot" d="M27.5,11.5L19.5,19.5M19.5,11.5L27.5,19.5" stroke-width="2.5" stroke-linecap="round" />
   </svg>
   <svg id="Bright" x="0" y="478" width="359" height="71" viewBox="0 0 359 71">
-    <style>.shadow{fill:#000000}.border{fill:none}.dim{fill:#2C2C2C}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.dim{fill-opacity:0}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.dim{fill-opacity:0.6}}</style>
     <g>
+      <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
       <defs>
         <filter id="Bright_soft" x="-5%" y="-25%" width="110%" height="150%">
           <feGaussianBlur stdDeviation="2.5" />
@@ -202,7 +189,6 @@
       <rect class="border" x="6.5" y="6.5" width="341" height="53" rx="9" />
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <rect x="55" y="32" width="229" height="4" rx="2" fill="url(#Bright_track)" />
-      <rect class="dim" x="54" y="31" width="231" height="6" rx="3" />
       <g transform="translate(15,18)">
         <path d="M26.00,16.00L29.50,16.00M23.07,23.07L25.55,25.55M16.00,26.00L16.00,29.50M8.93,23.07L6.45,25.55M6.00,16.00L2.50,16.00M8.93,8.93L6.45,6.45M16.00,6.00L16.00,2.50M23.07,8.93L25.55,6.45" stroke="url(#Bright_rays)" stroke-width="2.4" stroke-linecap="round" fill="none" />
         <circle cx="16" cy="16" r="6.75" fill="url(#Bright_disc)" />
@@ -210,8 +196,8 @@
     </g>
   </svg>
   <svg id="Battery" x="0" y="561" width="359" height="71" viewBox="0 0 359 71">
-    <style>.shadow{fill:#000000}.border{fill:none}.dim{fill:#2C2C2C}.frame{fill:none}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.dim{fill-opacity:0}.base{fill:#5C6369}.frame{stroke:#727D86}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.dim{fill-opacity:0.6}.base{fill:#C3C9CE}.frame{stroke:#A4ADB5}}</style>
     <g>
+      <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
       <defs>
         <filter id="Battery_soft" x="-5%" y="-25%" width="110%" height="150%">
           <feGaussianBlur stdDeviation="2.5" />
@@ -235,17 +221,16 @@
       <rect class="border" x="6.5" y="6.5" width="341" height="53" rx="9" />
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <rect x="55" y="32" width="229" height="4" rx="2" fill="url(#Battery_track)" />
-      <rect class="dim" x="54" y="31" width="231" height="6" rx="3" />
       <g transform="translate(15,18)">
-        <rect x="3" y="9" width="23" height="14" rx="3" class="frame" stroke-width="2" />
-        <rect x="26.5" y="13" width="2.5" height="6" rx="1" class="base" />
+        <rect x="3" y="9" width="23" height="14" rx="3" fill="none" stroke="#727D86" stroke-width="2" />
+        <rect x="26.5" y="13" width="2.5" height="6" rx="1" fill="#5C6369" />
         <rect x="6" y="12" width="12" height="8" rx="1" fill="url(#Battery_charge)" />
       </g>
     </g>
   </svg>
   <svg id="Eject" x="0" y="644" width="359" height="71" viewBox="0 0 359 71">
-    <style>.shadow{fill:#000000}.border{fill:none}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.base{fill:#5C6369}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.base{fill:#C3C9CE}}</style>
     <g>
+      <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
       <defs>
         <filter id="Eject_soft" x="-5%" y="-25%" width="110%" height="150%">
           <feGaussianBlur stdDeviation="2.5" />
@@ -260,13 +245,13 @@
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <g transform="translate(15,18)">
         <path fill="url(#Eject_arrow)" d="M16,5L27,18.5L5,18.5Z" />
-        <rect x="5" y="22" width="22" height="4" rx="1" class="base" />
+        <rect x="5" y="22" width="22" height="4" rx="1" fill="#5C6369" />
       </g>
     </g>
   </svg>
   <svg id="Usb" x="0" y="727" width="718" height="71" viewBox="0 0 718 71">
-    <style>.shadow{fill:#000000}.border{fill:none}.lift{fill:#FFFFFF}.hot{fill:none;stroke:#FF5260}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.base{fill:#5C6369}.cone{fill:#727D86}.lift{fill-opacity:0}.hot{stroke-opacity:0}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.base{fill:#C3C9CE}.cone{fill:#A4ADB5}.lift{fill-opacity:0.65}.hot{stroke-opacity:1}}</style>
     <g>
+      <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
       <defs>
         <filter id="Usb0_soft" x="-5%" y="-25%" width="110%" height="150%">
           <feGaussianBlur stdDeviation="2.5" />
@@ -289,12 +274,11 @@
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <g transform="translate(15,18)">
         <rect x="11.5" y="2.5" width="9" height="8" rx="1" fill="url(#Usb0_rim)" />
-        <rect class="lift" x="11.5" y="2.5" width="9" height="8" rx="1" />
-        <rect x="13.5" y="5" width="2" height="2" class="base" />
-        <rect x="16.5" y="5" width="2" height="2" class="base" />
-        <rect x="9" y="10" width="14" height="19" rx="2.5" class="cone" />
+        <rect x="13.5" y="5" width="2" height="2" fill="#5C6369" />
+        <rect x="16.5" y="5" width="2" height="2" fill="#5C6369" />
+        <rect x="9" y="10" width="14" height="19" rx="2.5" fill="#727D86" />
         <rect x="12" y="14" width="8" height="4" rx="1" fill="url(#Usb0_rim_label)" />
-        <circle cx="24" cy="24" r="7.5" class="panel" />
+        <circle cx="24" cy="24" r="7.5" fill="#E4E6F2" />
         <circle cx="24" cy="24" r="6" fill="url(#Usb0_ok)" />
         <path d="M21.2,24.2L23.2,26.2L27,22.2" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" />
       </g>
@@ -324,20 +308,18 @@
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <g transform="translate(15,18)">
         <rect x="11.5" y="2.5" width="9" height="8" rx="1" fill="url(#Usb1_rim)" />
-        <rect class="lift" x="11.5" y="2.5" width="9" height="8" rx="1" />
-        <rect x="13.5" y="5" width="2" height="2" class="base" />
-        <rect x="16.5" y="5" width="2" height="2" class="base" />
-        <rect x="9" y="10" width="14" height="19" rx="2.5" class="cone" />
+        <rect x="13.5" y="5" width="2" height="2" fill="#5C6369" />
+        <rect x="16.5" y="5" width="2" height="2" fill="#5C6369" />
+        <rect x="9" y="10" width="14" height="19" rx="2.5" fill="#727D86" />
         <rect x="12" y="14" width="8" height="4" rx="1" fill="url(#Usb1_rim_label)" />
-        <circle cx="24" cy="24" r="7.5" class="panel" />
+        <circle cx="24" cy="24" r="7.5" fill="#E4E6F2" />
         <path d="M27,21L21,27" stroke="#E72938" stroke-width="2.5" stroke-linecap="round" fill="none" class="glyph" />
         <path d="M21,21L27,27" stroke="url(#Usb1_cross)" stroke-width="2.5" stroke-linecap="round" fill="none" class="glyph" />
-        <path class="hot" d="M27,21L21,27M21,21L27,27" stroke-width="2.5" stroke-linecap="round" />
       </g>
     </g>
   </svg>
   <svg id="Preview" x="0" y="810" width="100" height="25" viewBox="0 0 100 25">
-    <style>.shadow{fill:#000000}.border{fill:none}.dim{fill:#2C2C2C}.lift{fill:#FFFFFF}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}.dim{fill-opacity:0}.base{fill:#5C6369}.cone{fill:#727D86}.lift{fill-opacity:0}.ink{fill:#000000}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}.dim{fill-opacity:0.6}.base{fill:#C3C9CE}.cone{fill:#A4ADB5}.lift{fill-opacity:0.65}.ink{fill:#FFFFFF}}</style>
+    <style>.shadow{fill:#000000;fill-opacity:0.094}.border{fill:none;stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}</style>
     <defs>
       <linearGradient id="Preview_rim" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0" stop-color="#A1AAB3" />
@@ -355,20 +337,18 @@
       <rect class="border" x="6.5" y="6.5" width="341" height="53" rx="9" />
       <rect class="panel" x="7" y="7" width="340" height="52" rx="8.5" />
       <rect x="55" y="32" width="229" height="4" rx="2" fill="url(#Preview_track)" />
-      <rect class="dim" x="54" y="31" width="231" height="6" rx="3" />
       <g transform="translate(15,18)">
-        <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" class="base" />
-        <path class="cone" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
+        <rect x="4" y="10.75" width="4" height="10.5" rx="0.5" fill="#5C6369" />
+        <path fill="#727D86" d="M8,10.75L14,3.4L14,28.6L8,21.25Z" />
         <rect x="14" y="3.4" width="1.25" height="25.2" fill="url(#Preview_rim)" />
-        <rect class="lift" x="14" y="3.4" width="1.25" height="25.2" />
         <path fill="#35C1F1" d="M15.25,12.95L18.35,9.50A8.75,8.75 0 0 1 18.35,22.50L15.25,19.05Z" class="glyph" />
         <path fill="#50E6FF" d="M15.25,12.95L15.85,12.28A5.00,5.00 0 0 1 15.85,19.72L15.25,19.05Z" class="glyph" />
       </g>
-      <rect x="86" y="28.2" width="2" height="11.6" class="ink" />
-      <text x="301" y="42" font-family="Segoe UI" font-size="26" class="ink">14</text>
+      <rect x="86" y="28.2" width="2" height="11.6" fill="#000000" />
+      <text x="301" y="42" font-family="Segoe UI" font-size="26" fill="#000000">14</text>
     </g>
   </svg>
-  <svg id="Notification" x="0" y="847" width="379" height="115" viewBox="0 0 379 115"><style>.shadow{fill:#000000}.border{fill:none}@media (prefers-color-scheme: light){.shadow{fill-opacity:0.094}.border{stroke:#555555;stroke-opacity:0.21}.panel{fill:#E4E6F2}}@media (prefers-color-scheme: dark){.shadow{fill-opacity:0.15}.border{stroke:#757575;stroke-opacity:0.4}.panel{fill:#2C2C2C}}</style><defs><filter id="soft" x="-15%" y="-60%" width="130%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter></defs><g transform="translate(7,7)"><rect x="0" y="2" width="360" height="96" rx="8" class="shadow" filter="url(#soft)"/><rect x="0" y="0" width="360" height="96" rx="8.5" class="panel"/><rect x="-0.5" y="-0.5" width="361" height="97" rx="9" class="border"/></g></svg>
+  <svg id="Notification" x="0" y="847" width="379" height="115" viewBox="0 0 379 115"><defs><filter id="soft" x="-15%" y="-60%" width="130%" height="220%"><feGaussianBlur stdDeviation="2.5"/></filter></defs><g transform="translate(7,7)"><rect x="0" y="2" width="360" height="96" rx="8" fill="#000000" fill-opacity="0.094" filter="url(#soft)"/><rect x="0" y="0" width="360" height="96" rx="8.5" fill="#E4E6F2"/><rect x="-0.5" y="-0.5" width="361" height="97" rx="9" fill="none" stroke="#555555" stroke-opacity="0.21"/></g></svg>
   <svg id="Notification_Logo" x="0" y="974" width="18" height="10" viewBox="0 0 18 10"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0672DC"/><stop offset="1" stop-color="#0069D2"/></linearGradient></defs><path d="M3 97H182V3Z" transform="scale(0.09730,0.10000)" fill="url(#tg)" stroke="#054189" stroke-width="11.31" stroke-linejoin="round"/></svg>
-  <svg id="Notification_Close" x="0" y="996" width="10" height="10" viewBox="0 0 10 10"><style>.close{fill:none}@media (prefers-color-scheme: light){.close{stroke:#000000;stroke-opacity:0.60}}@media (prefers-color-scheme: dark){.close{stroke:#FFFFFF;stroke-opacity:0.70}}</style><path d="M1 1L9 9M9 1L1 9" class="close" stroke-width="1.3" stroke-linecap="round"/></svg>
+  <svg id="Notification_Close" x="0" y="996" width="10" height="10" viewBox="0 0 10 10"><path d="M1 1L9 9M9 1L1 9" fill="none" stroke="#000000" stroke-opacity="0.60" stroke-width="1.3" stroke-linecap="round"/></svg>
 </svg>
