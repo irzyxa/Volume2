@@ -47,10 +47,10 @@
   </OSD>
   <Notification Enable="true" Image="Notification.svg">
     <Text Enable="true" X="60" Y="34" Alignment="0" MaxWidth="344" Format="Volume²">
-      <Font Size="12" Color="#B3000000" ColorDark="#C8FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="12" Color="#FF191919" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
     <Text Enable="true" X="34" Y="62" Alignment="0" MaxWidth="362" MaxHeight="102" WordWrap="true" Format="%m">
-      <Font Size="14" Color="#E4000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+      <Font Size="14" Color="#B9000000" ColorDark="#BCFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
     </Text>
   </Notification>
   <Media Enable="true" Image="Media.svg">

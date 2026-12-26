@@ -42,8 +42,13 @@
     </USBFriendlyName>
   </OSD>
   <Notification Enable="true" Image="Notification.svg">
-    <Text Enable="true" X="165" Y="24" Alignment="1" MaxWidth="315" MaxHeight="61" WordWrap="true" Format="%m">
+    <Text Enable="true" X="165" Y="24" Alignment="1" MaxWidth="293" MaxHeight="61" WordWrap="true" Format="%m">
       <Font Size="13" Color="#FFFFFFFF" Name="System" Bold="false" Italic="false"/>
     </Text>
   </Notification>
+  <Layers>
+    <Layer Enable="true" Image="Notification_Close.svg" X="301" Y="17" LayerIndex="1" Osd="Notification">
+      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
+    </Layer>
+  </Layers>
 </XMLskinSettings>

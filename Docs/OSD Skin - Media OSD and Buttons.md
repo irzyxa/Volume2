@@ -120,10 +120,10 @@ Volume²'s own in the corner of the taskbar. Like `<Media>` it is one element ne
 ```xml
 <Notification Enable="true" Image="Notification.svg">
   <Text Enable="true" X="60" Y="34" Alignment="0" MaxWidth="344" Format="Volume²">
-    <Font Size="12" Color="#B3000000" ColorDark="#C8FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+    <Font Size="12" Color="#FF000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
   </Text>
   <Text Enable="true" X="34" Y="62" Alignment="0" MaxWidth="362" MaxHeight="102" WordWrap="true" Format="%m">
-    <Font Size="14" Color="#E4000000" ColorDark="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
+    <Font Size="14" Color="#B9000000" ColorDark="#BCFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
   </Text>
 </Notification>
 <Layers>
@@ -136,9 +136,10 @@ Volume²'s own in the corner of the taskbar. Like `<Media>` it is one element ne
 
 * `Notification Image`: the picture the notification is drawn on, one frame; the OSD is its size. It is colorized like
   the background. Without it the notification goes to the taskbar corner.
-* A message longer than its `WordWrap` text holds makes the notification taller: the picture's middle row is repeated,
-  the text's box across it grows by the lines it needs, and texts and layers below the middle move down. Keep the middle
-  row of the picture plain, and give the message text a `MaxHeight` past the middle.
+* A message longer than its `WordWrap` text holds, or a picture lower than Windows' notification of that message, makes the
+  notification taller: the picture's middle row is repeated, the text's box across it grows by the lines it needs, texts
+  and layers below the middle move down, and a layer across the middle stays centred. Keep the middle row of the picture
+  plain (an icon there goes into a layer), and give the message text a `MaxHeight` past the middle.
 * `Text`: a text of the notification, as many as the skin needs, with the attributes of the media OSD's texts.
 * `Text Format`: `%m` the message and every code of the media OSD's texts, such as `%V` or `%t`; anything else is shown
   as written, such as the name `Volume²` as a title. A text that comes out empty is not drawn. A scheduled task's

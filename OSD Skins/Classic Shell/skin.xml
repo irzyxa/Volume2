@@ -44,13 +44,16 @@
     </USBFriendlyName>
   </OSD>
   <Notification Enable="true" Image="Notification.svg">
-    <Text Enable="true" X="150" Y="36" Alignment="1" MaxWidth="292" MaxHeight="86" WordWrap="true" Format="%m">
+    <Text Enable="true" X="150" Y="36" Alignment="1" MaxWidth="270" MaxHeight="86" WordWrap="true" Format="%m">
       <Font Size="14" Color="#FF000000" Name="System" Bold="false" Italic="false"/>
     </Text>
   </Notification>
   <Layers>
     <Layer Enable="true" Image="Volume_Parts.svg" X="39" Y="21" LayerIndex="0" Colorize="true" HideOnMute="true"/>
     <Layer Enable="true" Image="Media_Cover_Frame.svg" X="229" Y="14" LayerIndex="0" Colorize="true" Osd="Media"/>
+    <Layer Enable="true" Image="Notification_Close.svg" X="278" Y="12" LayerIndex="1" Osd="Notification">
+      <Click Action="Close" Grow="7" HoverColor="System" PressedColor="AccentDark2"/>
+    </Layer>
   </Layers>
   <Media Enable="true">
     <Cover Enable="true" X="231" Y="16" Size="58" Radius="0"/>
