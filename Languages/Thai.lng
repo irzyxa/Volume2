@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=ความสว่าง
 CBEdgeLeft_Items[3]=สมดุล
 CBEdgeLeft_Items[4]=ระดับเสียง (อุปกรณ์สำรอง)
 CBEdgeLeft_Items[5]=ระดับเสียง (แอปพลิเคชัน)
+CBEdgeLeft_Items[6]=ปิด/เปิดเสียง
 CBUseMoveWatch_Caption=เปิดใช้การควบคุมที่ขอบหน้าจอ
 LStartMove_Caption=หน่วงเวลาก่อนการเปลี่ยนครั้งแรก:
 LStartStep_Caption=หนึ่งการทำงานทุก:

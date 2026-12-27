@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=בהירות
 CBEdgeLeft_Items[3]=איזון
 CBEdgeLeft_Items[4]=עוצמת קול (התקן חלופי)
 CBEdgeLeft_Items[5]=עוצמת קול (יישום)
+CBEdgeLeft_Items[6]=השתקה פועלת/כבויה
 CBUseMoveWatch_Caption=הפעל שליטה מקצה המסך
 LStartMove_Caption=השהיה לפני השינוי הראשון:
 LStartStep_Caption=פעולה אחת בכל:

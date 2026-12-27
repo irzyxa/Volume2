@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=ब्राइटनेस
 CBEdgeLeft_Items[3]=बैलेंस
 CBEdgeLeft_Items[4]=वॉल्यूम (वैकल्पिक डिवाइस)
 CBEdgeLeft_Items[5]=वॉल्यूम (ऐप्लिकेशन)
+CBEdgeLeft_Items[6]=म्यूट चालू/बंद करें
 CBUseMoveWatch_Caption=स्क्रीन के किनारे से नियंत्रण चालू करें
 LStartMove_Caption=पहले बदलाव से पहले विलंब:
 LStartStep_Caption=हर बार एक ऐक्शन:

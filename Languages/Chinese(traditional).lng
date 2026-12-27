@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=亮度
 CBEdgeLeft_Items[3]=平衡
 CBEdgeLeft_Items[4]=音量（備選裝置）
 CBEdgeLeft_Items[5]=音量（應用程式）
+CBEdgeLeft_Items[6]=打開/關閉 靜音
 CBUseMoveWatch_Caption=啟用螢幕邊緣控制
 LStartMove_Caption=首次調整前的延遲：
 LStartStep_Caption=調整一次聲音

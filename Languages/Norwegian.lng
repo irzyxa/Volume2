@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Lysstyrke
 CBEdgeLeft_Items[3]=Balanse
 CBEdgeLeft_Items[4]=Volum (alternativ enhet)
 CBEdgeLeft_Items[5]=Volum (program)
+CBEdgeLeft_Items[6]=Demp av/på
 CBUseMoveWatch_Caption=Aktiver styring ved skjermkanten
 LStartMove_Caption=Forsinkelse før første endring:
 LStartStep_Caption=Én handling per:

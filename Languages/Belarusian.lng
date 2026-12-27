@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Яскравасьць
 CBEdgeLeft_Items[3]=Балянс
 CBEdgeLeft_Items[4]=Гучнасьць (альтэрнатыўная прылада)
 CBEdgeLeft_Items[5]=Гучнасьць (аплікацыя)
+CBEdgeLeft_Items[6]=Ул. / Адл. гук
 CBUseMoveWatch_Caption=Зактываваць кіраваньне на скрайку экрану
 LStartMove_Caption=Затрымка перад першай зьменай:
 LStartStep_Caption=Адно дзеяньне што:

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Osvetljenost
 CBEdgeLeft_Items[3]=Balans
 CBEdgeLeft_Items[4]=Jačina zvuka (alternativni uređaj)
 CBEdgeLeft_Items[5]=Jačina zvuka (aplikacija)
+CBEdgeLeft_Items[6]=Zvuk On/Off
 CBUseMoveWatch_Caption=Omogući kontrolu na ivici ekrana
 LStartMove_Caption=Kašnjenje pre prve promene:
 LStartStep_Caption=Jedna radnja svakih:

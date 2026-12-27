@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Ryškumas
 CBEdgeLeft_Items[3]=Balansas
 CBEdgeLeft_Items[4]=Garsumas (alternatyvus įrenginys)
 CBEdgeLeft_Items[5]=Garsumas (programa)
+CBEdgeLeft_Items[6]=Nutildyti įj./išj.
 CBUseMoveWatch_Caption=Įjungti valdymą ekrano krašte
 LStartMove_Caption=Delsa prieš pirmąjį pakeitimą:
 LStartStep_Caption=Vienas veiksmas kas:

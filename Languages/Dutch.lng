@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Helderheid
 CBEdgeLeft_Items[3]=Balans
 CBEdgeLeft_Items[4]=Volume (ander apparaat)
 CBEdgeLeft_Items[5]=Volume (toepassing)
+CBEdgeLeft_Items[6]=Dempen aan/uit
 CBUseMoveWatch_Caption=Bediening via de schermrand inschakelen
 LStartMove_Caption=Vertraging vóór de eerste wijziging:
 LStartStep_Caption=Eén actie iedere:

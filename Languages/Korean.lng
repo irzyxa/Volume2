@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=밝기
 CBEdgeLeft_Items[3]=균형
 CBEdgeLeft_Items[4]=볼륨 (대체 장치)
 CBEdgeLeft_Items[5]=볼륨 (응용 프로그램)
+CBEdgeLeft_Items[6]=음소거 켜기/끄기
 CBUseMoveWatch_Caption=화면 가장자리 제어 사용
 LStartMove_Caption=첫 변경 전 지연:
 LStartStep_Caption=한 번 동작 간격:

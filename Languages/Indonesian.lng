@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Kecerahan
 CBEdgeLeft_Items[3]=Keseimbangan
 CBEdgeLeft_Items[4]=Volume (perangkat alternatif)
 CBEdgeLeft_Items[5]=Volume (aplikasi)
+CBEdgeLeft_Items[6]=Bisu On/Off
 CBUseMoveWatch_Caption=Aktifkan kontrol di tepi layar
 LStartMove_Caption=Jeda sebelum perubahan pertama:
 LStartStep_Caption=Satu tindakan setiap:

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Яскравість
 CBEdgeLeft_Items[3]=Баланс
 CBEdgeLeft_Items[4]=Гучність (альтернативний пристрій)
 CBEdgeLeft_Items[5]=Гучність (додаток)
+CBEdgeLeft_Items[6]=Вкл. / Викл. звук
 CBUseMoveWatch_Caption=Увімкнути керування біля краю екрана
 LStartMove_Caption=Затримка перед першою зміною:
 LStartStep_Caption=Одна дія кожні

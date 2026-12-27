@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Ljusstyrka
 CBEdgeLeft_Items[3]=Balans
 CBEdgeLeft_Items[4]=Volym (alternativ enhet)
 CBEdgeLeft_Items[5]=Volym (program)
+CBEdgeLeft_Items[6]=Tyst på/av
 CBUseMoveWatch_Caption=Aktivera styrning vid skärmkanten
 LStartMove_Caption=Fördröjning före första ändringen:
 LStartStep_Caption=En åtgärd var:

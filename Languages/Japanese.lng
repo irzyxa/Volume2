@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=明るさ
 CBEdgeLeft_Items[3]=バランス
 CBEdgeLeft_Items[4]=音量 (代替デバイス)
 CBEdgeLeft_Items[5]=音量 (アプリケーション)
+CBEdgeLeft_Items[6]=ミュート有効/無効
 CBUseMoveWatch_Caption=画面端での操作を有効にする
 LStartMove_Caption=最初の変更までの遅延:
 LStartStep_Caption=ひとつひとつの動作:

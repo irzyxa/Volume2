@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Luminozitate
 CBEdgeLeft_Items[3]=Balans
 CBEdgeLeft_Items[4]=Volum (dispozitiv alternativ)
 CBEdgeLeft_Items[5]=Volum (aplicație)
+CBEdgeLeft_Items[6]=Mute Pornit/Oprit
 CBUseMoveWatch_Caption=Activează controlul la marginea ecranului
 LStartMove_Caption=Întârziere înainte de prima modificare:
 LStartStep_Caption=O singură acțiune la fiecare:

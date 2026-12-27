@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Լուսավորություն
 CBEdgeLeft_Items[3]=Հավասարակշռություն
 CBEdgeLeft_Items[4]=Ձայն (այլընտրանքային սարք)
 CBEdgeLeft_Items[5]=Ձայնի բարձրություն (ծրագիր)
+CBEdgeLeft_Items[6]=Միացնել/անջատել ձայնը
 CBUseMoveWatch_Caption=Ակտիվացնել ղեկավարումը էկրանի եզրագծում
 LStartMove_Caption=Ուշացում մինչև առաջին փոփոխությունը:
 LStartStep_Caption=Յուրաքանչյուր մեկ գործողությամբ

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Kirkkaus
 CBEdgeLeft_Items[3]=Tasapaino
 CBEdgeLeft_Items[4]=Äänenvoimakkuus (vaihtoehtoinen laite)
 CBEdgeLeft_Items[5]=Äänenvoimakkuus (sovellus)
+CBEdgeLeft_Items[6]=Mykistys päälle/pois
 CBUseMoveWatch_Caption=Ota näytön reunaohjaus käyttöön
 LStartMove_Caption=Viive ennen ensimmäistä muutosta:
 LStartStep_Caption=Yksi toiminto joka:

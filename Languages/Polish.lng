@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Jasność
 CBEdgeLeft_Items[3]=Balans
 CBEdgeLeft_Items[4]=Głośność (alternatywne urządzenie)
 CBEdgeLeft_Items[5]=Głośność (aplikacja)
+CBEdgeLeft_Items[6]=Wł./Wył.dźwięk
 CBUseMoveWatch_Caption=Włącz sterowanie na krawędzi ekranu
 LStartMove_Caption=Opóźnienie przed pierwszą zmianą:
 LStartStep_Caption=Jedna akcja co:

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Độ sáng
 CBEdgeLeft_Items[3]=Cân bằng
 CBEdgeLeft_Items[4]=Âm lượng (thiết bị dự phòng)
 CBEdgeLeft_Items[5]=Âm lượng (ứng dụng)
+CBEdgeLeft_Items[6]=Làm câm (Mở/Tắt)
 CBUseMoveWatch_Caption=Bật điều khiển ở cạnh màn hình
 LStartMove_Caption=Trì hoãn trước thay đổi đầu tiên:
 LStartStep_Caption=Một hành động mỗi khi:

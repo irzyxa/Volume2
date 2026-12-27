@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Spilgtums
 CBEdgeLeft_Items[3]=Balanss
 CBEdgeLeft_Items[4]=Skaļums (alternatīvā iekārta)
 CBEdgeLeft_Items[5]=Skaļums (programma)
+CBEdgeLeft_Items[6]=Skaņa Iesl./Izsl.
 CBUseMoveWatch_Caption=Aktivizēt vadību ekrāna malā
 LStartMove_Caption=Aizkave pirms pirmās izmaiņas:
 LStartStep_Caption=Vina darbība ik

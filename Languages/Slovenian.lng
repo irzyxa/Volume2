@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Osvetljenost
 CBEdgeLeft_Items[3]=Ravnovesje
 CBEdgeLeft_Items[4]=Glasnost (alternativna naprava)
 CBEdgeLeft_Items[5]=Glasnost (aplikacija)
+CBEdgeLeft_Items[6]=Zvok On/Off
 CBUseMoveWatch_Caption=Omogoči upravljanje na robu zaslona
 LStartMove_Caption=Zakasnitev pred prvo spremembo:
 LStartStep_Caption=Nivo spremembe vsakih:

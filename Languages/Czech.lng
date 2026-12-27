@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Jas
 CBEdgeLeft_Items[3]=Vyvážení
 CBEdgeLeft_Items[4]=Hlasitost (alternativní zařízení)
 CBEdgeLeft_Items[5]=Hlasitost (aplikace)
+CBEdgeLeft_Items[6]=Ztlumit Zap./Vyp.
 CBUseMoveWatch_Caption=Povolit ovládání na okraji obrazovky
 LStartMove_Caption=Prodleva před první změnou:
 LStartStep_Caption=Jedna akce každých:

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Lysstyrke
 CBEdgeLeft_Items[3]=Balance
 CBEdgeLeft_Items[4]=Lydstyrke (alternativ enhed)
 CBEdgeLeft_Items[5]=Lydstyrke (program)
+CBEdgeLeft_Items[6]=Lyd til/fra
 CBUseMoveWatch_Caption=Aktivér styring ved skærmkanten
 LStartMove_Caption=Forsinkelse før første ændring:
 LStartStep_Caption=Én handling hver:

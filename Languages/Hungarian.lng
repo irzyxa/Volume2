@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Fényerő
 CBEdgeLeft_Items[3]=Balansz
 CBEdgeLeft_Items[4]=Hangerő (alternatív eszköz)
 CBEdgeLeft_Items[5]=Hangerő (alkalmazás)
+CBEdgeLeft_Items[6]=Némítás Be/Ki
 CBUseMoveWatch_Caption=Képernyőszéli vezérlés engedélyezése
 LStartMove_Caption=Késleltetés az első változtatás előtt:
 LStartStep_Caption=Egy akció folyamatosan:

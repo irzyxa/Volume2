@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=السطوع
 CBEdgeLeft_Items[3]=التوازن
 CBEdgeLeft_Items[4]=مستوى الصوت (الجهاز البديل)
 CBEdgeLeft_Items[5]=مستوى الصوت (التطبيق)
+CBEdgeLeft_Items[6]=كتم الصوت - نعم\لا
 CBUseMoveWatch_Caption=تفعيل التحكم من حافة الشاشة
 LStartMove_Caption=تأخير قبل التغيير الأول:
 LStartStep_Caption=إجراء واحد كل:

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Яркост
 CBEdgeLeft_Items[3]=Баланс
 CBEdgeLeft_Items[4]=Сила на звука (алтернативно устройство)
 CBEdgeLeft_Items[5]=Сила на звука (приложение)
+CBEdgeLeft_Items[6]=Вкл./изкл. на звука
 CBUseMoveWatch_Caption=Включване на управлението от края на екрана
 LStartMove_Caption=Закъснение преди първата промяна:
 LStartStep_Caption=Едно действие на всеки:

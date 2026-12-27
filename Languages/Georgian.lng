@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=სიკაშკაშე
 CBEdgeLeft_Items[3]=ბალანსი
 CBEdgeLeft_Items[4]=ხმა (ალტერნატიული მოწყობილობა)
 CBEdgeLeft_Items[5]=ხმა (აპლიკაცია)
+CBEdgeLeft_Items[6]=დადუმება ჩართ./გამორთ.
 CBUseMoveWatch_Caption=ეკრანის კიდიდან მართვის ჩართვა
 LStartMove_Caption=დაყოვნება პირველ ცვლილებამდე:
 LStartStep_Caption=ერთი მოქმედება ყოველ:

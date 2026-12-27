@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Яркость
 CBEdgeLeft_Items[3]=Баланс
 CBEdgeLeft_Items[4]=Громкость (альтернативное устройство)
 CBEdgeLeft_Items[5]=Громкость (приложение)
+CBEdgeLeft_Items[6]=Вкл./Выкл. звук
 CBUseMoveWatch_Caption=Включить управление у края экрана
 LStartMove_Caption=Задержка перед первым изменением:
 LStartStep_Caption=Одно действие каждые

@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Luminosità
 CBEdgeLeft_Items[3]=Bilanciamento
 CBEdgeLeft_Items[4]=Volume (dispositivo alternativo)
 CBEdgeLeft_Items[5]=Volume (applicazione)
+CBEdgeLeft_Items[6]=Muto on/off
 CBUseMoveWatch_Caption=Abilita il controllo dal bordo dello schermo
 LStartMove_Caption=Ritardo prima della prima modifica:
 LStartStep_Caption=Un'azione ogni:

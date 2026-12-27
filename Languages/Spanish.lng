@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Brillo
 CBEdgeLeft_Items[3]=Balance
 CBEdgeLeft_Items[4]=Volumen (dispositivo alternativo)
 CBEdgeLeft_Items[5]=Volumen (aplicación)
+CBEdgeLeft_Items[6]=Silencio On/Off
 CBUseMoveWatch_Caption=Activar el control en el borde de la pantalla
 LStartMove_Caption=Retardo antes del primer cambio:
 LStartStep_Caption=Un nivel cada:

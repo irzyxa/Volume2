@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=روشنایی
 CBEdgeLeft_Items[3]=بالانس
 CBEdgeLeft_Items[4]=ولوم (دستگاه جایگزین)
 CBEdgeLeft_Items[5]=ولوم (برنامه)
+CBEdgeLeft_Items[6]=بیصدا روشن/خاموش
 CBUseMoveWatch_Caption=فعال کردن کنترل از کناره صفحه نمایش
 LStartMove_Caption=تاخیر قبل از اولین تغییر:
 LStartStep_Caption=یک اقدام در هر:

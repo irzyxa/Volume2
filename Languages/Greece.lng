@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Φωτεινότητα
 CBEdgeLeft_Items[3]=Μπάλανς
 CBEdgeLeft_Items[4]=Ένταση (εναλλακτική συσκευή)
 CBEdgeLeft_Items[5]=Ένταση (εφαρμογή)
+CBEdgeLeft_Items[6]=Σίγαση On/Off
 CBUseMoveWatch_Caption=Ενεργοποίηση ελέγχου από τα άκρα της οθόνης
 LStartMove_Caption=Καθυστέρηση πριν την πρώτη αλλαγή:
 LStartStep_Caption=Ένα βήμα κάθε

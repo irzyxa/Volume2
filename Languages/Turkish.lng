@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Parlaklık
 CBEdgeLeft_Items[3]=Denge
 CBEdgeLeft_Items[4]=Ses (alternatif aygıt)
 CBEdgeLeft_Items[5]=Ses (uygulama)
+CBEdgeLeft_Items[6]=Sessiz açık/kapalı
 CBUseMoveWatch_Caption=Ekran kenarı denetimini etkinleştir
 LStartMove_Caption=İlk değişiklikten önceki gecikme:
 LStartStep_Caption=Her ...da bir kez:

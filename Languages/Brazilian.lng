@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=Brilho
 CBEdgeLeft_Items[3]=Balanço
 CBEdgeLeft_Items[4]=Volume (dispositivo alternativo)
 CBEdgeLeft_Items[5]=Volume (aplicativo)
+CBEdgeLeft_Items[6]=Mudo Ligado/Desligado
 CBUseMoveWatch_Caption=Ativar o controle pela borda da tela
 LStartMove_Caption=Atraso antes da primeira alteração:
 LStartStep_Caption=Um a ​​cada ação:

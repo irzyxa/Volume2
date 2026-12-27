@@ -116,6 +116,7 @@ CBEdgeLeft_Items[2]=উজ্জ্বলতা
 CBEdgeLeft_Items[3]=ভারসাম্য
 CBEdgeLeft_Items[4]=ভলিউম (বিকল্প ডিভাইস)
 CBEdgeLeft_Items[5]=ভলিউম (অ্যাপ্লিকেশন)
+CBEdgeLeft_Items[6]=মিউট চালু/বন্ধ
 CBUseMoveWatch_Caption=স্ক্রিনের প্রান্ত থেকে নিয়ন্ত্রণ চালু করুন
 LStartMove_Caption=প্রথম পরিবর্তনের আগের বিরতি:
 LStartStep_Caption=প্রতি ধাপে সময়:
