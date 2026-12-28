@@ -1,0 +1,1123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="768" height="2652" viewBox="0 0 768 2652">
+  <style>@media (prefers-color-scheme: light){.ink{fill:#1C1C1E}.inks{stroke:#1C1C1E}.bar{fill:#636366}.drop{fill-opacity:0.2}.hairline{stroke-opacity:0.1}.body0{stop-color:#FFFFFF;stop-opacity:0.16}.body1{stop-color:#FFFFFF;stop-opacity:0.18}.hover0{stop-color:#000000;stop-opacity:0.08}.hover1{stop-color:#000000;stop-opacity:0.06}.pressed0{stop-color:#000000;stop-opacity:0.15}.pressed1{stop-color:#000000;stop-opacity:0.12}}@media (prefers-color-scheme: dark){.ink{fill:#FFFFFF}.inks{stroke:#FFFFFF}.bar{fill:#FFFFFF}.drop{fill-opacity:0.2}.hairline{stroke-opacity:0}.body0{stop-color:#1C1C1E;stop-opacity:0.16}.body1{stop-color:#1C1C1E;stop-opacity:0.18}.hover0{stop-color:#FFFFFF;stop-opacity:0.2}.hover1{stop-color:#FFFFFF;stop-opacity:0.14}.pressed0{stop-color:#FFFFFF;stop-opacity:0.32}.pressed1{stop-color:#FFFFFF;stop-opacity:0.26}}</style>
+  <svg id="Back" x="0" y="0" width="384" height="98" viewBox="0 0 384 98">
+    <defs>
+      <filter id="Back_shadow" x="-20%" y="-40%" width="140%" height="190%">
+        <feGaussianBlur stdDeviation="5" />
+      </filter>
+      <filter id="Back_glow" x="-10%" y="-20%" width="120%" height="140%">
+        <feGaussianBlur stdDeviation="2" />
+      </filter>
+      <mask id="Back_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+        <rect width="384" height="100" fill="#FFFFFF" />
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+      </mask>
+      <clipPath id="Back_clip">
+        <rect x="12" y="10" width="360" height="72" rx="27" />
+      </clipPath>
+      <linearGradient id="Back_body" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="body0" />
+        <stop offset="1" class="body1" />
+      </linearGradient>
+      <radialGradient id="Back_sheen" cx="0.18" cy="0" r="0.85">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="Back_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+        <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+        <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+      </linearGradient>
+    </defs>
+    <g class="shadow" mask="url(#Back_out)">
+      <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Back_shadow)" />
+    </g>
+    <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Back_body)" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Back_sheen)" />
+    <g clip-path="url(#Back_clip)">
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Back_glow)" />
+    </g>
+    <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Back_rim)" stroke-width="1" />
+  </svg>
+  <svg id="Media" x="0" y="110" width="768" height="186" viewBox="0 0 768 186">
+    <g>
+      <defs>
+        <filter id="Media0_shadow" x="-20%" y="-40%" width="140%" height="190%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <filter id="Media0_glow" x="-10%" y="-20%" width="120%" height="140%">
+          <feGaussianBlur stdDeviation="2" />
+        </filter>
+        <mask id="Media0_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="188">
+          <rect width="384" height="188" fill="#FFFFFF" />
+          <rect x="12" y="10" width="360" height="160" rx="27" fill="#000000" />
+        </mask>
+        <clipPath id="Media0_clip">
+          <rect x="12" y="10" width="360" height="160" rx="27" />
+        </clipPath>
+        <linearGradient id="Media0_body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" class="body0" />
+          <stop offset="1" class="body1" />
+        </linearGradient>
+        <radialGradient id="Media0_sheen" cx="0.18" cy="0" r="0.85">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="Media0_rim" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+          <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+          <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+        </linearGradient>
+      </defs>
+      <g class="shadow" mask="url(#Media0_out)">
+        <rect x="12" y="14" width="360" height="160" rx="27" fill="#000000" class="drop" filter="url(#Media0_shadow)" />
+      </g>
+      <rect x="11.5" y="9.5" width="361" height="161" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+      <rect x="12" y="10" width="360" height="160" rx="27" fill="url(#Media0_body)" />
+      <rect x="12" y="10" width="360" height="160" rx="27" fill="url(#Media0_sheen)" />
+      <g clip-path="url(#Media0_clip)">
+        <rect x="12" y="10" width="360" height="160" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Media0_glow)" />
+      </g>
+      <rect x="12.5" y="10.5" width="359" height="159" rx="26.5" fill="none" stroke="url(#Media0_rim)" stroke-width="1" />
+    </g>
+    <g transform="translate(384,0)">
+      <defs>
+        <filter id="Media1_shadow" x="-20%" y="-40%" width="140%" height="190%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <filter id="Media1_glow" x="-10%" y="-20%" width="120%" height="140%">
+          <feGaussianBlur stdDeviation="2" />
+        </filter>
+        <mask id="Media1_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="188">
+          <rect width="384" height="188" fill="#FFFFFF" />
+          <rect x="12" y="10" width="360" height="160" rx="27" fill="#000000" />
+        </mask>
+        <clipPath id="Media1_clip">
+          <rect x="12" y="10" width="360" height="160" rx="27" />
+        </clipPath>
+        <linearGradient id="Media1_body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" class="body0" />
+          <stop offset="1" class="body1" />
+        </linearGradient>
+        <radialGradient id="Media1_sheen" cx="0.18" cy="0" r="0.85">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="Media1_rim" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+          <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+          <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+        </linearGradient>
+      </defs>
+      <g class="shadow" mask="url(#Media1_out)">
+        <rect x="12" y="14" width="360" height="160" rx="27" fill="#000000" class="drop" filter="url(#Media1_shadow)" />
+      </g>
+      <rect x="11.5" y="9.5" width="361" height="161" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+      <rect x="12" y="10" width="360" height="160" rx="27" fill="url(#Media1_body)" />
+      <rect x="12" y="10" width="360" height="160" rx="27" fill="url(#Media1_sheen)" />
+      <g clip-path="url(#Media1_clip)">
+        <rect x="12" y="10" width="360" height="160" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Media1_glow)" />
+      </g>
+      <rect x="12.5" y="10.5" width="359" height="159" rx="26.5" fill="none" stroke="url(#Media1_rim)" stroke-width="1" />
+    </g>
+  </svg>
+  <svg id="Media_Next" x="0" y="308" width="36" height="24" viewBox="0 0 36 24">
+    <path d="M3.5,4.5L16,12L3.5,19.5Z" class="ink inks" stroke-width="2" stroke-linejoin="round" />
+    <path d="M18.5,4.5L31,12L18.5,19.5Z" class="ink inks" stroke-width="2" stroke-linejoin="round" />
+  </svg>
+  <svg id="Media_PlayPause" x="0" y="344" width="72" height="36" viewBox="0 0 72 36">
+    <g>
+      <path d="M11,6.5L29.5,18L11,29.5Z" class="ink inks" stroke-width="3" stroke-linejoin="round" />
+    </g>
+    <g transform="translate(36,0)">
+      <rect x="8.5" y="5" width="7.5" height="26" rx="2" class="ink" />
+      <rect x="20" y="5" width="7.5" height="26" rx="2" class="ink" />
+    </g>
+  </svg>
+  <svg id="Media_Previous" x="0" y="392" width="36" height="24" viewBox="0 0 36 24">
+    <path d="M32.5,4.5L20,12L32.5,19.5Z" class="ink inks" stroke-width="2" stroke-linejoin="round" />
+    <path d="M17.5,4.5L5,12L17.5,19.5Z" class="ink inks" stroke-width="2" stroke-linejoin="round" />
+  </svg>
+  <svg id="Media_Thumb" x="0" y="428" width="16" height="8" viewBox="0 0 16 8">
+    <rect width="16" height="8" rx="4" class="ink" />
+  </svg>
+  <svg id="Media_Thumb_Hover" x="0" y="448" width="24" height="12" viewBox="0 0 24 12">
+    <rect width="24" height="12" rx="6" class="ink" />
+  </svg>
+  <svg id="Meter" x="0" y="472" width="332" height="606" viewBox="0 0 332 606">
+    <g>
+    </g>
+    <g transform="translate(0,6)">
+      <rect y="1" width="6" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,12)">
+      <rect y="1" width="6.64" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,18)">
+      <rect y="1" width="9.96" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,24)">
+      <rect y="1" width="13.28" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,30)">
+      <rect y="1" width="16.6" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,36)">
+      <rect y="1" width="19.92" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,42)">
+      <rect y="1" width="23.24" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,48)">
+      <rect y="1" width="26.56" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,54)">
+      <rect y="1" width="29.88" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,60)">
+      <rect y="1" width="33.2" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,66)">
+      <rect y="1" width="36.52" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,72)">
+      <rect y="1" width="39.84" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,78)">
+      <rect y="1" width="43.16" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,84)">
+      <rect y="1" width="46.48" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,90)">
+      <rect y="1" width="49.8" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,96)">
+      <rect y="1" width="53.12" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,102)">
+      <rect y="1" width="56.44" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,108)">
+      <rect y="1" width="59.76" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,114)">
+      <rect y="1" width="63.08" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,120)">
+      <rect y="1" width="66.4" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,126)">
+      <rect y="1" width="69.72" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,132)">
+      <rect y="1" width="73.04" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,138)">
+      <rect y="1" width="76.36" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,144)">
+      <rect y="1" width="79.68" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,150)">
+      <rect y="1" width="83.0" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,156)">
+      <rect y="1" width="86.32" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,162)">
+      <rect y="1" width="89.64" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,168)">
+      <rect y="1" width="92.96" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,174)">
+      <rect y="1" width="96.28" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,180)">
+      <rect y="1" width="99.6" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,186)">
+      <rect y="1" width="102.92" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,192)">
+      <rect y="1" width="106.24" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,198)">
+      <rect y="1" width="109.56" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,204)">
+      <rect y="1" width="112.88" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,210)">
+      <rect y="1" width="116.2" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,216)">
+      <rect y="1" width="119.52" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,222)">
+      <rect y="1" width="122.84" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,228)">
+      <rect y="1" width="126.16" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,234)">
+      <rect y="1" width="129.48" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,240)">
+      <rect y="1" width="132.8" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,246)">
+      <rect y="1" width="136.12" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,252)">
+      <rect y="1" width="139.44" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,258)">
+      <rect y="1" width="142.76" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,264)">
+      <rect y="1" width="146.08" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,270)">
+      <rect y="1" width="149.4" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,276)">
+      <rect y="1" width="152.72" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,282)">
+      <rect y="1" width="156.04" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,288)">
+      <rect y="1" width="159.36" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,294)">
+      <rect y="1" width="162.68" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,300)">
+      <rect y="1" width="166.0" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,306)">
+      <rect y="1" width="169.32" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,312)">
+      <rect y="1" width="172.64" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,318)">
+      <rect y="1" width="175.96" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,324)">
+      <rect y="1" width="179.28" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,330)">
+      <rect y="1" width="182.6" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,336)">
+      <rect y="1" width="185.92" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,342)">
+      <rect y="1" width="189.24" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,348)">
+      <rect y="1" width="192.56" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,354)">
+      <rect y="1" width="195.88" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,360)">
+      <rect y="1" width="199.2" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,366)">
+      <rect y="1" width="202.52" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,372)">
+      <rect y="1" width="205.84" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,378)">
+      <rect y="1" width="209.16" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,384)">
+      <rect y="1" width="212.48" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,390)">
+      <rect y="1" width="215.8" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,396)">
+      <rect y="1" width="219.12" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,402)">
+      <rect y="1" width="222.44" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,408)">
+      <rect y="1" width="225.76" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,414)">
+      <rect y="1" width="229.08" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,420)">
+      <rect y="1" width="232.4" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,426)">
+      <rect y="1" width="235.72" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,432)">
+      <rect y="1" width="239.04" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,438)">
+      <rect y="1" width="242.36" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,444)">
+      <rect y="1" width="245.68" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,450)">
+      <rect y="1" width="249.0" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,456)">
+      <rect y="1" width="252.32" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,462)">
+      <rect y="1" width="255.64" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,468)">
+      <rect y="1" width="258.96" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,474)">
+      <rect y="1" width="262.28" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,480)">
+      <rect y="1" width="265.6" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,486)">
+      <rect y="1" width="268.92" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,492)">
+      <rect y="1" width="272.24" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,498)">
+      <rect y="1" width="275.56" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,504)">
+      <rect y="1" width="278.88" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,510)">
+      <rect y="1" width="282.2" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,516)">
+      <rect y="1" width="285.52" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,522)">
+      <rect y="1" width="288.84" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,528)">
+      <rect y="1" width="292.16" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,534)">
+      <rect y="1" width="295.48" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,540)">
+      <rect y="1" width="298.8" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,546)">
+      <rect y="1" width="302.12" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,552)">
+      <rect y="1" width="305.44" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,558)">
+      <rect y="1" width="308.76" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,564)">
+      <rect y="1" width="312.08" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,570)">
+      <rect y="1" width="315.4" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,576)">
+      <rect y="1" width="318.72" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,582)">
+      <rect y="1" width="322.04" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,588)">
+      <rect y="1" width="325.36" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,594)">
+      <rect y="1" width="328.68" height="4" rx="2" class="bar" />
+    </g>
+    <g transform="translate(0,600)">
+      <rect y="1" width="332.0" height="4" rx="2" class="bar" />
+    </g>
+  </svg>
+  <svg id="Meter_Mute" x="0" y="1090" width="332" height="606" viewBox="0 0 332 606">
+    <g>
+    </g>
+    <g transform="translate(0,6)">
+      <rect y="1" width="6" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,12)">
+      <rect y="1" width="6.64" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,18)">
+      <rect y="1" width="9.96" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,24)">
+      <rect y="1" width="13.28" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,30)">
+      <rect y="1" width="16.6" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,36)">
+      <rect y="1" width="19.92" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,42)">
+      <rect y="1" width="23.24" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,48)">
+      <rect y="1" width="26.56" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,54)">
+      <rect y="1" width="29.88" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,60)">
+      <rect y="1" width="33.2" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,66)">
+      <rect y="1" width="36.52" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,72)">
+      <rect y="1" width="39.84" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,78)">
+      <rect y="1" width="43.16" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,84)">
+      <rect y="1" width="46.48" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,90)">
+      <rect y="1" width="49.8" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,96)">
+      <rect y="1" width="53.12" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,102)">
+      <rect y="1" width="56.44" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,108)">
+      <rect y="1" width="59.76" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,114)">
+      <rect y="1" width="63.08" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,120)">
+      <rect y="1" width="66.4" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,126)">
+      <rect y="1" width="69.72" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,132)">
+      <rect y="1" width="73.04" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,138)">
+      <rect y="1" width="76.36" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,144)">
+      <rect y="1" width="79.68" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,150)">
+      <rect y="1" width="83.0" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,156)">
+      <rect y="1" width="86.32" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,162)">
+      <rect y="1" width="89.64" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,168)">
+      <rect y="1" width="92.96" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,174)">
+      <rect y="1" width="96.28" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,180)">
+      <rect y="1" width="99.6" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,186)">
+      <rect y="1" width="102.92" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,192)">
+      <rect y="1" width="106.24" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,198)">
+      <rect y="1" width="109.56" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,204)">
+      <rect y="1" width="112.88" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,210)">
+      <rect y="1" width="116.2" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,216)">
+      <rect y="1" width="119.52" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,222)">
+      <rect y="1" width="122.84" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,228)">
+      <rect y="1" width="126.16" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,234)">
+      <rect y="1" width="129.48" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,240)">
+      <rect y="1" width="132.8" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,246)">
+      <rect y="1" width="136.12" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,252)">
+      <rect y="1" width="139.44" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,258)">
+      <rect y="1" width="142.76" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,264)">
+      <rect y="1" width="146.08" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,270)">
+      <rect y="1" width="149.4" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,276)">
+      <rect y="1" width="152.72" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,282)">
+      <rect y="1" width="156.04" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,288)">
+      <rect y="1" width="159.36" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,294)">
+      <rect y="1" width="162.68" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,300)">
+      <rect y="1" width="166.0" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,306)">
+      <rect y="1" width="169.32" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,312)">
+      <rect y="1" width="172.64" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,318)">
+      <rect y="1" width="175.96" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,324)">
+      <rect y="1" width="179.28" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,330)">
+      <rect y="1" width="182.6" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,336)">
+      <rect y="1" width="185.92" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,342)">
+      <rect y="1" width="189.24" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,348)">
+      <rect y="1" width="192.56" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,354)">
+      <rect y="1" width="195.88" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,360)">
+      <rect y="1" width="199.2" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,366)">
+      <rect y="1" width="202.52" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,372)">
+      <rect y="1" width="205.84" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,378)">
+      <rect y="1" width="209.16" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,384)">
+      <rect y="1" width="212.48" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,390)">
+      <rect y="1" width="215.8" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,396)">
+      <rect y="1" width="219.12" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,402)">
+      <rect y="1" width="222.44" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,408)">
+      <rect y="1" width="225.76" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,414)">
+      <rect y="1" width="229.08" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,420)">
+      <rect y="1" width="232.4" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,426)">
+      <rect y="1" width="235.72" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,432)">
+      <rect y="1" width="239.04" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,438)">
+      <rect y="1" width="242.36" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,444)">
+      <rect y="1" width="245.68" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,450)">
+      <rect y="1" width="249.0" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,456)">
+      <rect y="1" width="252.32" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,462)">
+      <rect y="1" width="255.64" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,468)">
+      <rect y="1" width="258.96" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,474)">
+      <rect y="1" width="262.28" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,480)">
+      <rect y="1" width="265.6" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,486)">
+      <rect y="1" width="268.92" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,492)">
+      <rect y="1" width="272.24" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,498)">
+      <rect y="1" width="275.56" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,504)">
+      <rect y="1" width="278.88" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,510)">
+      <rect y="1" width="282.2" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,516)">
+      <rect y="1" width="285.52" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,522)">
+      <rect y="1" width="288.84" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,528)">
+      <rect y="1" width="292.16" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,534)">
+      <rect y="1" width="295.48" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,540)">
+      <rect y="1" width="298.8" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,546)">
+      <rect y="1" width="302.12" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,552)">
+      <rect y="1" width="305.44" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,558)">
+      <rect y="1" width="308.76" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,564)">
+      <rect y="1" width="312.08" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,570)">
+      <rect y="1" width="315.4" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,576)">
+      <rect y="1" width="318.72" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,582)">
+      <rect y="1" width="322.04" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,588)">
+      <rect y="1" width="325.36" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,594)">
+      <rect y="1" width="328.68" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+    <g transform="translate(0,600)">
+      <rect y="1" width="332.0" height="4" rx="2" class="bar" fill-opacity="0.45" />
+    </g>
+  </svg>
+  <svg id="Meter_Track" x="0" y="1708" width="332" height="6" viewBox="0 0 332 6">
+    <rect x="0" y="1" width="332" height="4" rx="2" class="ink" fill-opacity="0.24" />
+  </svg>
+  <svg id="Meter_Effect" x="0" y="1726" width="28" height="112" viewBox="0 0 28 112">
+    <g>
+      <path class="ink" d="M4.6,10.4H8L13,6.1C13.7,5.5,14.6,5.9,14.6,6.8V21.2C14.6,22.1,13.7,22.5,13,21.9L8,17.6H4.6C3.7,17.6,3,16.9,3,16V12C3,11.1,3.7,10.4,4.6,10.4Z" />
+      <path d="M17.97,11.03A4.2,4.2 0 0 1 17.97,16.97" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+      <path d="M20.37,8.63A7.6,7.6 0 0 1 20.37,19.37" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+      <path d="M22.78,6.22A11,11 0 0 1 22.78,21.78" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+    </g>
+    <g transform="translate(0,28)">
+      <path class="ink" d="M4.6,10.4H8L13,6.1C13.7,5.5,14.6,5.9,14.6,6.8V21.2C14.6,22.1,13.7,22.5,13,21.9L8,17.6H4.6C3.7,17.6,3,16.9,3,16V12C3,11.1,3.7,10.4,4.6,10.4Z" />
+      <path d="M17.97,11.03A4.2,4.2 0 0 1 17.97,16.97" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+      <path d="M20.37,8.63A7.6,7.6 0 0 1 20.37,19.37" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+      <path d="M22.78,6.22A11,11 0 0 1 22.78,21.78" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+    </g>
+    <g transform="translate(0,56)">
+      <path class="ink" d="M4.6,10.4H8L13,6.1C13.7,5.5,14.6,5.9,14.6,6.8V21.2C14.6,22.1,13.7,22.5,13,21.9L8,17.6H4.6C3.7,17.6,3,16.9,3,16V12C3,11.1,3.7,10.4,4.6,10.4Z" />
+      <path d="M17.97,11.03A4.2,4.2 0 0 1 17.97,16.97" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+      <path d="M20.37,8.63A7.6,7.6 0 0 1 20.37,19.37" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+      <path d="M22.78,6.22A11,11 0 0 1 22.78,21.78" fill="none" class="inks" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+    </g>
+    <g transform="translate(0,84)">
+      <path class="ink" d="M4.6,10.4H8L13,6.1C13.7,5.5,14.6,5.9,14.6,6.8V21.2C14.6,22.1,13.7,22.5,13,21.9L8,17.6H4.6C3.7,17.6,3,16.9,3,16V12C3,11.1,3.7,10.4,4.6,10.4Z" />
+      <path d="M17.97,11.03A4.2,4.2 0 0 1 17.97,16.97" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+      <path d="M20.37,8.63A7.6,7.6 0 0 1 20.37,19.37" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+      <path d="M22.78,6.22A11,11 0 0 1 22.78,21.78" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+    </g>
+  </svg>
+  <svg id="Mute_Effect" x="0" y="1850" width="28" height="28" viewBox="0 0 28 28">
+    <path class="ink" fill-opacity="0.7" fill-rule="evenodd" d="M14.56,6.49L14.45,6.23L14.18,5.95L13.81,5.82L13.41,5.86L13.13,6.00L13.00,6.10L11.38,7.49L14.60,10.71L14.60,6.80ZM17.92,12.70L18.04,13.01L18.16,13.50L18.20,13.83L18.19,14.30L19.83,15.94L20.08,15.11L20.19,14.25L20.19,13.75L20.14,13.21L19.95,12.42L19.76,11.91L19.52,11.42L19.02,10.71L18.55,10.21L18.29,10.08L18.00,10.03L17.61,10.10L17.28,10.30L17.06,10.62L16.97,11.00L16.98,11.20L17.08,11.48L17.18,11.64L17.59,12.12ZM21.03,11.32L21.28,11.96L21.46,12.63L21.56,13.31L21.60,14.00L21.56,14.69L21.46,15.37L21.28,16.04L20.88,16.99L22.35,18.46L22.67,17.88L23.04,17.06L23.30,16.25L23.49,15.37L23.56,14.87L23.60,13.97L23.55,13.08L23.42,12.24L23.19,11.37L22.87,10.53L22.46,9.72L21.97,8.97L21.41,8.27L20.95,7.81L20.69,7.68L20.50,7.63L20.11,7.66L19.76,7.84L19.50,8.13L19.38,8.50L19.41,8.89L19.58,9.24L20.13,9.85L20.53,10.41ZM23.91,9.46L24.34,10.42L24.51,10.91L24.78,11.92L24.88,12.44L24.99,13.48L24.99,14.52L24.88,15.56L24.78,16.08L24.51,17.09L24.34,17.58L23.91,18.54L23.37,19.48L24.80,20.91L25.41,19.98L25.97,18.86L26.40,17.73L26.73,16.52L26.86,15.85L26.98,14.60L26.98,13.40L26.86,12.15L26.60,10.92L26.21,9.72L25.70,8.58L25.08,7.49L24.31,6.43L23.43,5.47L23.18,5.31L23.00,5.25L22.71,5.22L22.42,5.29L22.09,5.50L21.86,5.82L21.78,6.20L21.84,6.58L21.99,6.84L22.43,7.31L23.09,8.12L23.66,9.00ZM23.03,24.38L23.30,24.48L23.70,24.48L23.97,24.38L24.27,24.13L24.46,23.79L24.50,23.50L24.42,23.12L24.21,22.79L5.21,3.79L4.88,3.58L4.50,3.50L4.12,3.58L3.79,3.79L3.58,4.12L3.50,4.50L3.58,4.88L3.79,5.21L22.79,24.21ZM3.70,10.67L3.36,10.98L3.19,11.23L3.03,11.67L3.00,12.00L3.01,16.17L3.12,16.63L3.27,16.90L3.46,17.14L3.70,17.33L3.97,17.48L4.43,17.59L8.00,17.60L13.13,22.00L13.41,22.14L13.68,22.18L13.94,22.16L14.28,21.98L14.45,21.77L14.51,21.65L14.59,21.36L14.60,18.49L6.51,10.40L4.43,10.41L4.12,10.47Z" />
+  </svg>
+  <svg id="Button_Hover" x="0" y="1890" width="48" height="48" viewBox="0 0 48 48">
+    <defs>
+      <radialGradient id="Button_Hover_fill" cx="0.5" cy="0.35" r="0.65">
+        <stop offset="0" class="hover0" />
+        <stop offset="1" class="hover1" />
+      </radialGradient>
+      <linearGradient id="Button_Hover_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.8" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.1" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.6" />
+      </linearGradient>
+    </defs>
+    <circle cx="24.0" cy="24.0" r="23.5" fill="url(#Button_Hover_fill)" stroke="url(#Button_Hover_rim)" />
+  </svg>
+  <svg id="Button_Pressed" x="0" y="1950" width="48" height="48" viewBox="0 0 48 48">
+    <defs>
+      <radialGradient id="Button_Pressed_fill" cx="0.5" cy="0.35" r="0.65">
+        <stop offset="0" class="pressed0" />
+        <stop offset="1" class="pressed1" />
+      </radialGradient>
+      <linearGradient id="Button_Pressed_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.8" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.1" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.6" />
+      </linearGradient>
+    </defs>
+    <circle cx="24.0" cy="24.0" r="23.5" fill="url(#Button_Pressed_fill)" stroke="url(#Button_Pressed_rim)" />
+  </svg>
+  <svg id="Icon_Hover" x="0" y="2010" width="40" height="40" viewBox="0 0 40 40">
+    <defs>
+      <radialGradient id="Icon_Hover_fill" cx="0.5" cy="0.35" r="0.65">
+        <stop offset="0" class="hover0" />
+        <stop offset="1" class="hover1" />
+      </radialGradient>
+      <linearGradient id="Icon_Hover_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.8" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.1" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.6" />
+      </linearGradient>
+    </defs>
+    <circle cx="20.0" cy="20.0" r="19.5" fill="url(#Icon_Hover_fill)" stroke="url(#Icon_Hover_rim)" />
+  </svg>
+  <svg id="Icon_Pressed" x="0" y="2062" width="40" height="40" viewBox="0 0 40 40">
+    <defs>
+      <radialGradient id="Icon_Pressed_fill" cx="0.5" cy="0.35" r="0.65">
+        <stop offset="0" class="pressed0" />
+        <stop offset="1" class="pressed1" />
+      </radialGradient>
+      <linearGradient id="Icon_Pressed_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.8" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.1" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.6" />
+      </linearGradient>
+    </defs>
+    <circle cx="20.0" cy="20.0" r="19.5" fill="url(#Icon_Pressed_fill)" stroke="url(#Icon_Pressed_rim)" />
+  </svg>
+  <svg id="Bright" x="0" y="2114" width="384" height="98" viewBox="0 0 384 98">
+    <defs>
+      <filter id="Bright_shadow" x="-20%" y="-40%" width="140%" height="190%">
+        <feGaussianBlur stdDeviation="5" />
+      </filter>
+      <filter id="Bright_glow" x="-10%" y="-20%" width="120%" height="140%">
+        <feGaussianBlur stdDeviation="2" />
+      </filter>
+      <mask id="Bright_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+        <rect width="384" height="100" fill="#FFFFFF" />
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+      </mask>
+      <clipPath id="Bright_clip">
+        <rect x="12" y="10" width="360" height="72" rx="27" />
+      </clipPath>
+      <linearGradient id="Bright_body" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="body0" />
+        <stop offset="1" class="body1" />
+      </linearGradient>
+      <radialGradient id="Bright_sheen" cx="0.18" cy="0" r="0.85">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="Bright_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+        <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+        <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+      </linearGradient>
+    </defs>
+    <g class="shadow" mask="url(#Bright_out)">
+      <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Bright_shadow)" />
+    </g>
+    <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Bright_body)" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Bright_sheen)" />
+    <g clip-path="url(#Bright_clip)">
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Bright_glow)" />
+    </g>
+    <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Bright_rim)" stroke-width="1" />
+    <g transform="translate(24,17)">
+      <circle cx="14" cy="14" r="4.8" class="ink" />
+      <path d="M21.40,14.00L24.00,14.00M19.23,19.23L21.07,21.07M14.00,21.40L14.00,24.00M8.77,19.23L6.93,21.07M6.60,14.00L4.00,14.00M8.77,8.77L6.93,6.93M14.00,6.60L14.00,4.00M19.23,8.77L21.07,6.93" fill="none" class="inks" stroke-width="2" stroke-linecap="round" />
+    </g>
+    <path class="ink" d="M59.3 36.3V25.8H62.63Q64.15 25.8 65.04 26.46Q65.93 27.13 65.93 28.2Q65.93 29.09 65.43 29.75Q64.92 30.41 64.03 30.69V30.72Q65.11 30.84 65.76 31.52Q66.41 32.2 66.41 33.28Q66.41 34.63 65.35 35.47Q64.28 36.3 62.67 36.3ZM61.03 27.2V30.18H62.16Q63.07 30.18 63.58 29.76Q64.1 29.33 64.1 28.54Q64.1 27.2 62.3 27.2ZM61.03 31.58V34.91H62.52Q63.49 34.91 64.02 34.46Q64.56 34.01 64.56 33.22Q64.56 31.58 62.29 31.58ZM72.52 30.42Q72.21 30.18 71.63 30.18Q70.88 30.18 70.37 30.86Q69.87 31.54 69.87 32.71V36.3H68.17V28.8H69.87V30.35H69.89Q70.14 29.55 70.66 29.11Q71.18 28.67 71.81 28.67Q72.27 28.67 72.52 28.81ZM74.57 27.23Q74.16 27.23 73.86 26.95Q73.56 26.68 73.56 26.27Q73.56 25.85 73.86 25.57Q74.16 25.29 74.57 25.29Q75.01 25.29 75.31 25.57Q75.61 25.85 75.61 26.27Q75.61 26.66 75.31 26.94Q75.01 27.23 74.57 27.23ZM75.42 36.3H73.72V28.8H75.42ZM84.46 35.7Q84.46 39.83 80.31 39.83Q78.84 39.83 77.75 39.34V37.79Q78.98 38.49 80.09 38.49Q82.76 38.49 82.76 35.86V35.04H82.73Q81.89 36.48 80.2 36.48Q78.83 36.48 77.99 35.48Q77.15 34.48 77.15 32.79Q77.15 30.88 78.05 29.75Q78.95 28.62 80.53 28.62Q82.02 28.62 82.73 29.84H82.76V28.8H84.46ZM82.78 32.86V31.89Q82.78 31.1 82.25 30.54Q81.73 29.98 80.95 29.98Q79.98 29.98 79.43 30.69Q78.89 31.41 78.89 32.69Q78.89 33.8 79.41 34.46Q79.94 35.12 80.8 35.12Q81.68 35.12 82.23 34.49Q82.78 33.85 82.78 32.86ZM93.34 36.3H91.64V32.2Q91.64 29.97 90.15 29.97Q89.41 29.97 88.89 30.62Q88.38 31.26 88.38 32.26V36.3H86.67V25.2H88.38V30.05H88.41Q89.26 28.62 90.84 28.62Q93.34 28.62 93.34 31.68ZM99.36 36.22Q98.86 36.47 98.05 36.47Q95.87 36.47 95.87 34.37V30.13H94.61V28.8H95.87V27.06L97.57 26.58V28.8H99.36V30.13H97.57V33.88Q97.57 34.55 97.81 34.84Q98.05 35.12 98.61 35.12Q99.04 35.12 99.36 34.87ZM107.5 36.3H105.81V32.07Q105.81 29.97 104.32 29.97Q103.54 29.97 103.04 30.55Q102.53 31.14 102.53 32.02V36.3H100.82V28.8H102.53V30.05H102.56Q103.4 28.62 104.99 28.62Q106.22 28.62 106.86 29.42Q107.5 30.21 107.5 31.72ZM115.93 33.01H110.81Q110.84 34.05 111.46 34.62Q112.07 35.18 113.14 35.18Q114.34 35.18 115.34 34.46V35.83Q114.32 36.48 112.63 36.48Q110.98 36.48 110.03 35.45Q109.09 34.43 109.09 32.58Q109.09 30.83 110.13 29.73Q111.17 28.62 112.7 28.62Q114.24 28.62 115.08 29.61Q115.93 30.6 115.93 32.36ZM114.29 31.81Q114.28 30.89 113.85 30.39Q113.43 29.88 112.68 29.88Q111.95 29.88 111.44 30.41Q110.93 30.95 110.81 31.81ZM117.08 36.07V34.49Q118.03 35.22 119.18 35.22Q120.72 35.22 120.72 34.31Q120.72 34.05 120.59 33.87Q120.45 33.69 120.23 33.55Q120.01 33.41 119.7 33.3Q119.4 33.19 119.03 33.06Q118.56 32.87 118.19 32.67Q117.82 32.46 117.58 32.2Q117.33 31.94 117.21 31.61Q117.08 31.28 117.08 30.84Q117.08 30.3 117.34 29.89Q117.6 29.47 118.03 29.19Q118.46 28.91 119.01 28.77Q119.56 28.62 120.15 28.62Q121.19 28.62 122.01 28.94V30.43Q121.22 29.88 120.19 29.88Q119.87 29.88 119.61 29.95Q119.35 30.02 119.16 30.13Q118.98 30.25 118.88 30.41Q118.78 30.58 118.78 30.78Q118.78 31.02 118.88 31.19Q118.98 31.36 119.18 31.48Q119.38 31.61 119.67 31.72Q119.95 31.82 120.31 31.95Q120.8 32.15 121.18 32.35Q121.57 32.56 121.84 32.82Q122.11 33.08 122.26 33.42Q122.4 33.76 122.4 34.23Q122.4 34.8 122.14 35.22Q121.87 35.65 121.44 35.93Q121 36.2 120.42 36.34Q119.85 36.48 119.21 36.48Q117.98 36.48 117.08 36.07ZM123.54 36.07V34.49Q124.5 35.22 125.65 35.22Q127.18 35.22 127.18 34.31Q127.18 34.05 127.05 33.87Q126.92 33.69 126.7 33.55Q126.47 33.41 126.17 33.3Q125.87 33.19 125.49 33.06Q125.03 32.87 124.66 32.67Q124.29 32.46 124.05 32.2Q123.8 31.94 123.68 31.61Q123.55 31.28 123.55 30.84Q123.55 30.3 123.81 29.89Q124.06 29.47 124.5 29.19Q124.93 28.91 125.48 28.77Q126.03 28.62 126.61 28.62Q127.65 28.62 128.47 28.94V30.43Q127.68 29.88 126.66 29.88Q126.33 29.88 126.07 29.95Q125.81 30.02 125.63 30.13Q125.45 30.25 125.35 30.41Q125.24 30.58 125.24 30.78Q125.24 31.02 125.35 31.19Q125.45 31.36 125.65 31.48Q125.85 31.61 126.13 31.72Q126.42 31.82 126.78 31.95Q127.27 32.15 127.65 32.35Q128.03 32.56 128.31 32.82Q128.58 33.08 128.72 33.42Q128.87 33.76 128.87 34.23Q128.87 34.8 128.61 35.22Q128.34 35.65 127.9 35.93Q127.46 36.2 126.89 36.34Q126.31 36.48 125.68 36.48Q124.45 36.48 123.54 36.07Z" />
+    <rect x="26" y="56" width="332" height="4" rx="2" class="ink" fill-opacity="0.24" />
+  </svg>
+  <svg id="Battery" x="0" y="2224" width="384" height="98" viewBox="0 0 384 98">
+    <defs>
+      <filter id="Battery_shadow" x="-20%" y="-40%" width="140%" height="190%">
+        <feGaussianBlur stdDeviation="5" />
+      </filter>
+      <filter id="Battery_glow" x="-10%" y="-20%" width="120%" height="140%">
+        <feGaussianBlur stdDeviation="2" />
+      </filter>
+      <mask id="Battery_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+        <rect width="384" height="100" fill="#FFFFFF" />
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+      </mask>
+      <clipPath id="Battery_clip">
+        <rect x="12" y="10" width="360" height="72" rx="27" />
+      </clipPath>
+      <linearGradient id="Battery_body" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="body0" />
+        <stop offset="1" class="body1" />
+      </linearGradient>
+      <radialGradient id="Battery_sheen" cx="0.18" cy="0" r="0.85">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="Battery_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+        <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+        <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+      </linearGradient>
+    </defs>
+    <g class="shadow" mask="url(#Battery_out)">
+      <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Battery_shadow)" />
+    </g>
+    <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Battery_body)" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Battery_sheen)" />
+    <g clip-path="url(#Battery_clip)">
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Battery_glow)" />
+    </g>
+    <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Battery_rim)" stroke-width="1" />
+    <g transform="translate(24,17)">
+      <rect x="2.8" y="8.8" width="20.4" height="10.4" rx="3.2" fill="none" class="inks" stroke-width="1.6" />
+      <rect x="24.6" y="12" width="1.8" height="4" rx="0.9" class="ink" fill-opacity="0.5" />
+      <rect x="5" y="11" width="11" height="6" rx="1.4" class="ink" />
+    </g>
+    <path class="ink" d="M59.3 36.3V25.8H62.63Q64.15 25.8 65.04 26.46Q65.93 27.13 65.93 28.2Q65.93 29.09 65.43 29.75Q64.92 30.41 64.03 30.69V30.72Q65.11 30.84 65.76 31.52Q66.41 32.2 66.41 33.28Q66.41 34.63 65.35 35.47Q64.28 36.3 62.67 36.3ZM61.03 27.2V30.18H62.16Q63.07 30.18 63.58 29.76Q64.1 29.33 64.1 28.54Q64.1 27.2 62.3 27.2ZM61.03 31.58V34.91H62.52Q63.49 34.91 64.02 34.46Q64.56 34.01 64.56 33.22Q64.56 31.58 62.29 31.58ZM73.92 36.3H72.27V35.13H72.25Q71.47 36.48 69.97 36.48Q68.86 36.48 68.24 35.88Q67.61 35.27 67.61 34.29Q67.61 32.16 70.06 31.81L72.28 31.5Q72.28 29.89 70.76 29.89Q69.42 29.89 68.34 30.81V29.33Q69.53 28.62 71.08 28.62Q73.92 28.62 73.92 31.42ZM72.28 32.62 70.71 32.84Q69.98 32.93 69.61 33.19Q69.24 33.45 69.24 34.1Q69.24 34.58 69.58 34.88Q69.92 35.19 70.49 35.19Q71.26 35.19 71.77 34.64Q72.28 34.1 72.28 33.27ZM79.95 36.22Q79.45 36.47 78.64 36.47Q76.46 36.47 76.46 34.37V30.13H75.2V28.8H76.46V27.06L78.16 26.58V28.8H79.95V30.13H78.16V33.88Q78.16 34.55 78.4 34.84Q78.64 35.12 79.2 35.12Q79.64 35.12 79.95 34.87ZM85.37 36.22Q84.87 36.47 84.06 36.47Q81.88 36.47 81.88 34.37V30.13H80.62V28.8H81.88V27.06L83.58 26.58V28.8H85.37V30.13H83.58V33.88Q83.58 34.55 83.82 34.84Q84.06 35.12 84.62 35.12Q85.06 35.12 85.37 34.87ZM93.19 33.01H88.07Q88.1 34.05 88.71 34.62Q89.33 35.18 90.4 35.18Q91.6 35.18 92.6 34.46V35.83Q91.57 36.48 89.89 36.48Q88.23 36.48 87.29 35.45Q86.35 34.43 86.35 32.58Q86.35 30.83 87.39 29.73Q88.42 28.62 89.96 28.62Q91.5 28.62 92.34 29.61Q93.19 30.6 93.19 32.36ZM91.54 31.81Q91.54 30.89 91.11 30.39Q90.69 29.88 89.94 29.88Q89.21 29.88 88.7 30.41Q88.19 30.95 88.07 31.81ZM99.15 30.42Q98.85 30.18 98.27 30.18Q97.51 30.18 97.01 30.86Q96.5 31.54 96.5 32.71V36.3H94.8V28.8H96.5V30.35H96.53Q96.78 29.55 97.3 29.11Q97.81 28.67 98.45 28.67Q98.91 28.67 99.15 28.81ZM106.85 28.8 103.47 37.5Q102.41 39.83 100.51 39.83Q99.98 39.83 99.62 39.74V38.32Q100.02 38.45 100.35 38.45Q101.3 38.45 101.77 37.52L102.27 36.29L99.29 28.8H101.18L102.96 34.25Q102.99 34.35 103.1 34.79H103.13Q103.17 34.62 103.26 34.26L105.14 28.8Z" />
+    <rect x="26" y="56" width="332" height="4" rx="2" class="ink" fill-opacity="0.24" />
+  </svg>
+  <svg id="Eject" x="0" y="2334" width="384" height="98" viewBox="0 0 384 98">
+    <defs>
+      <filter id="Eject_shadow" x="-20%" y="-40%" width="140%" height="190%">
+        <feGaussianBlur stdDeviation="5" />
+      </filter>
+      <filter id="Eject_glow" x="-10%" y="-20%" width="120%" height="140%">
+        <feGaussianBlur stdDeviation="2" />
+      </filter>
+      <mask id="Eject_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+        <rect width="384" height="100" fill="#FFFFFF" />
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+      </mask>
+      <clipPath id="Eject_clip">
+        <rect x="12" y="10" width="360" height="72" rx="27" />
+      </clipPath>
+      <linearGradient id="Eject_body" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" class="body0" />
+        <stop offset="1" class="body1" />
+      </linearGradient>
+      <radialGradient id="Eject_sheen" cx="0.18" cy="0" r="0.85">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="Eject_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+        <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+        <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+      </linearGradient>
+    </defs>
+    <g class="shadow" mask="url(#Eject_out)">
+      <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Eject_shadow)" />
+    </g>
+    <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Eject_body)" />
+    <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Eject_sheen)" />
+    <g clip-path="url(#Eject_clip)">
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Eject_glow)" />
+    </g>
+    <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Eject_rim)" stroke-width="1" />
+    <path class="ink" d="M71.3 41.3V30.8H74.33Q80.14 30.8 80.14 35.92Q80.14 38.35 78.53 39.82Q76.91 41.3 74.2 41.3ZM73.03 32.28V39.83H74.42Q76.26 39.83 77.28 38.82Q78.31 37.81 78.31 35.96Q78.31 32.28 74.49 32.28ZM82.72 32.23Q82.3 32.23 82.01 31.95Q81.71 31.68 81.71 31.27Q81.71 30.85 82.01 30.57Q82.3 30.29 82.72 30.29Q83.15 30.29 83.45 30.57Q83.75 30.85 83.75 31.27Q83.75 31.66 83.45 31.94Q83.15 32.23 82.72 32.23ZM83.56 41.3H81.87V33.8H83.56ZM85.31 41.07V39.49Q86.27 40.22 87.42 40.22Q88.96 40.22 88.96 39.31Q88.96 39.05 88.82 38.87Q88.69 38.69 88.47 38.55Q88.24 38.41 87.94 38.3Q87.64 38.19 87.26 38.06Q86.8 37.87 86.43 37.67Q86.06 37.46 85.82 37.2Q85.57 36.94 85.45 36.61Q85.32 36.28 85.32 35.84Q85.32 35.3 85.58 34.89Q85.83 34.47 86.27 34.19Q86.7 33.91 87.25 33.77Q87.8 33.62 88.38 33.62Q89.42 33.62 90.24 33.94V35.43Q89.45 34.88 88.43 34.88Q88.11 34.88 87.85 34.95Q87.59 35.02 87.4 35.13Q87.22 35.25 87.12 35.41Q87.01 35.58 87.01 35.78Q87.01 36.02 87.12 36.19Q87.22 36.36 87.42 36.48Q87.62 36.61 87.9 36.72Q88.19 36.82 88.55 36.95Q89.04 37.15 89.42 37.35Q89.8 37.56 90.08 37.82Q90.35 38.08 90.49 38.42Q90.64 38.76 90.64 39.23Q90.64 39.8 90.38 40.22Q90.11 40.65 89.67 40.93Q89.23 41.2 88.66 41.34Q88.08 41.48 87.45 41.48Q86.22 41.48 85.31 41.07ZM97.62 40.96Q96.72 41.48 95.49 41.48Q93.82 41.48 92.79 40.43Q91.77 39.39 91.77 37.73Q91.77 35.87 92.87 34.75Q93.97 33.62 95.82 33.62Q96.84 33.62 97.63 33.98V35.57Q96.84 34.98 95.96 34.98Q94.88 34.98 94.19 35.71Q93.5 36.44 93.5 37.62Q93.5 38.78 94.15 39.45Q94.8 40.13 95.89 40.13Q96.81 40.13 97.62 39.48ZM110.25 41.3H108.55V40.03H108.52Q107.7 41.48 105.99 41.48Q104.61 41.48 103.78 40.47Q102.94 39.46 102.94 37.73Q102.94 35.87 103.86 34.74Q104.78 33.62 106.31 33.62Q107.83 33.62 108.52 34.84H108.55V30.2H110.25ZM108.57 37.87V36.89Q108.57 36.09 108.05 35.54Q107.53 34.98 106.72 34.98Q105.77 34.98 105.23 35.69Q104.68 36.4 104.68 37.66Q104.68 38.8 105.2 39.47Q105.73 40.13 106.61 40.13Q107.49 40.13 108.03 39.49Q108.57 38.85 108.57 37.87ZM116.82 35.42Q116.51 35.18 115.93 35.18Q115.18 35.18 114.67 35.86Q114.17 36.54 114.17 37.71V41.3H112.47V33.8H114.17V35.35H114.19Q114.44 34.55 114.96 34.11Q115.48 33.67 116.11 33.67Q116.57 33.67 116.82 33.81ZM118.87 32.23Q118.46 32.23 118.16 31.95Q117.86 31.68 117.86 31.27Q117.86 30.85 118.16 30.57Q118.46 30.29 118.87 30.29Q119.31 30.29 119.61 30.57Q119.91 30.85 119.91 31.27Q119.91 31.66 119.61 31.94Q119.31 32.23 118.87 32.23ZM119.72 41.3H118.02V33.8H119.72ZM128.4 33.8 125.5 41.3H123.66L120.9 33.8H122.74L124.4 39.04Q124.59 39.62 124.64 40.05H124.66Q124.73 39.51 124.87 39.07L126.61 33.8ZM135.9 38.01H130.78Q130.81 39.05 131.42 39.62Q132.04 40.18 133.11 40.18Q134.31 40.18 135.31 39.46V40.83Q134.28 41.48 132.6 41.48Q130.94 41.48 130 40.45Q129.06 39.43 129.06 37.58Q129.06 35.83 130.1 34.73Q131.14 33.62 132.67 33.62Q134.21 33.62 135.05 34.61Q135.9 35.6 135.9 37.36ZM134.26 36.81Q134.25 35.89 133.82 35.39Q133.4 34.88 132.65 34.88Q131.92 34.88 131.41 35.41Q130.9 35.95 130.78 36.81Z" />
+    <g transform="translate(24,28)">
+      <path d="M18,7L29,20.5H7Z" class="ink inks" stroke-width="3" stroke-linejoin="round" />
+      <rect x="5.5" y="25.5" width="25" height="4.5" rx="2.25" class="ink" />
+    </g>
+  </svg>
+  <svg id="Usb" x="0" y="2444" width="768" height="98" viewBox="0 0 768 98">
+    <g>
+      <defs>
+        <filter id="Usb0_shadow" x="-20%" y="-40%" width="140%" height="190%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <filter id="Usb0_glow" x="-10%" y="-20%" width="120%" height="140%">
+          <feGaussianBlur stdDeviation="2" />
+        </filter>
+        <mask id="Usb0_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+          <rect width="384" height="100" fill="#FFFFFF" />
+          <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+        </mask>
+        <clipPath id="Usb0_clip">
+          <rect x="12" y="10" width="360" height="72" rx="27" />
+        </clipPath>
+        <linearGradient id="Usb0_body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" class="body0" />
+          <stop offset="1" class="body1" />
+        </linearGradient>
+        <radialGradient id="Usb0_sheen" cx="0.18" cy="0" r="0.85">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="Usb0_rim" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+          <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+          <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+        </linearGradient>
+      </defs>
+      <g class="shadow" mask="url(#Usb0_out)">
+        <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Usb0_shadow)" />
+      </g>
+      <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Usb0_body)" />
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Usb0_sheen)" />
+      <g clip-path="url(#Usb0_clip)">
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Usb0_glow)" />
+      </g>
+      <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Usb0_rim)" stroke-width="1" />
+      <path class="ink" d="M71.3 41.3V30.8H74.33Q80.14 30.8 80.14 35.92Q80.14 38.35 78.53 39.82Q76.91 41.3 74.2 41.3ZM73.03 32.28V39.83H74.42Q76.26 39.83 77.28 38.82Q78.31 37.81 78.31 35.96Q78.31 32.28 74.49 32.28ZM86.22 35.42Q85.91 35.18 85.33 35.18Q84.58 35.18 84.07 35.86Q83.56 36.54 83.56 37.71V41.3H81.87V33.8H83.56V35.35H83.59Q83.84 34.55 84.36 34.11Q84.88 33.67 85.51 33.67Q85.97 33.67 86.22 33.81ZM88.27 32.23Q87.86 32.23 87.56 31.95Q87.26 31.68 87.26 31.27Q87.26 30.85 87.56 30.57Q87.86 30.29 88.27 30.29Q88.71 30.29 89.01 30.57Q89.31 30.85 89.31 31.27Q89.31 31.66 89.01 31.94Q88.71 32.23 88.27 32.23ZM89.12 41.3H87.42V33.8H89.12ZM97.8 33.8 94.9 41.3H93.06L90.3 33.8H92.14L93.8 39.04Q93.99 39.62 94.04 40.05H94.06Q94.13 39.51 94.27 39.07L96.01 33.8ZM105.3 38.01H100.18Q100.21 39.05 100.82 39.62Q101.44 40.18 102.5 40.18Q103.71 40.18 104.71 39.46V40.83Q103.68 41.48 102 41.48Q100.34 41.48 99.4 40.45Q98.46 39.43 98.46 37.58Q98.46 35.83 99.5 34.73Q100.53 33.62 102.07 33.62Q103.61 33.62 104.45 34.61Q105.3 35.6 105.3 37.36ZM103.65 36.81Q103.65 35.89 103.22 35.39Q102.8 34.88 102.05 34.88Q101.32 34.88 100.81 35.41Q100.3 35.95 100.18 36.81ZM116.41 40.96Q115.51 41.48 114.27 41.48Q112.6 41.48 111.58 40.43Q110.55 39.39 110.55 37.73Q110.55 35.87 111.66 34.75Q112.76 33.62 114.6 33.62Q115.63 33.62 116.41 33.98V35.57Q115.63 34.98 114.74 34.98Q113.67 34.98 112.98 35.71Q112.29 36.44 112.29 37.62Q112.29 38.78 112.94 39.45Q113.59 40.13 114.68 40.13Q115.59 40.13 116.41 39.48ZM121.42 41.48Q119.68 41.48 118.64 40.42Q117.61 39.37 117.61 37.64Q117.61 35.75 118.69 34.69Q119.77 33.62 121.6 33.62Q123.36 33.62 124.34 34.66Q125.32 35.69 125.32 37.52Q125.32 39.32 124.26 40.4Q123.2 41.48 121.42 41.48ZM121.5 34.98Q120.5 34.98 119.92 35.67Q119.34 36.37 119.34 37.59Q119.34 38.77 119.93 39.45Q120.52 40.13 121.5 40.13Q122.5 40.13 123.04 39.46Q123.58 38.8 123.58 37.56Q123.58 36.33 123.04 35.65Q122.5 34.98 121.5 34.98ZM133.73 41.3H132.03V37.07Q132.03 34.97 130.54 34.97Q129.77 34.97 129.26 35.55Q128.75 36.14 128.75 37.02V41.3H127.05V33.8H128.75V35.05H128.78Q129.63 33.62 131.22 33.62Q132.44 33.62 133.08 34.42Q133.73 35.21 133.73 36.72ZM142.48 41.3H140.78V37.07Q140.78 34.97 139.29 34.97Q138.52 34.97 138.01 35.55Q137.51 36.14 137.51 37.02V41.3H135.8V33.8H137.51V35.05H137.54Q138.38 33.62 139.97 33.62Q141.19 33.62 141.84 34.42Q142.48 35.21 142.48 36.72ZM150.9 38.01H145.79Q145.82 39.05 146.43 39.62Q147.04 40.18 148.11 40.18Q149.31 40.18 150.32 39.46V40.83Q149.29 41.48 147.61 41.48Q145.95 41.48 145.01 40.45Q144.07 39.43 144.07 37.58Q144.07 35.83 145.11 34.73Q146.14 33.62 147.68 33.62Q149.22 33.62 150.06 34.61Q150.9 35.6 150.9 37.36ZM149.26 36.81Q149.26 35.89 148.83 35.39Q148.41 34.88 147.66 34.88Q146.93 34.88 146.42 35.41Q145.91 35.95 145.79 36.81ZM157.89 40.96Q156.99 41.48 155.76 41.48Q154.09 41.48 153.06 40.43Q152.04 39.39 152.04 37.73Q152.04 35.87 153.14 34.75Q154.24 33.62 156.09 33.62Q157.11 33.62 157.9 33.98V35.57Q157.11 34.98 156.23 34.98Q155.15 34.98 154.46 35.71Q153.77 36.44 153.77 37.62Q153.77 38.78 154.42 39.45Q155.07 40.13 156.16 40.13Q157.08 40.13 157.89 39.48ZM163.53 41.22Q163.03 41.47 162.22 41.47Q160.04 41.47 160.04 39.37V35.13H158.78V33.8H160.04V32.06L161.74 31.58V33.8H163.53V35.13H161.74V38.88Q161.74 39.55 161.98 39.84Q162.22 40.12 162.78 40.12Q163.22 40.12 163.53 39.87ZM171.35 38.01H166.23Q166.26 39.05 166.87 39.62Q167.49 40.18 168.55 40.18Q169.76 40.18 170.76 39.46V40.83Q169.73 41.48 168.05 41.48Q166.39 41.48 165.45 40.45Q164.51 39.43 164.51 37.58Q164.51 35.83 165.55 34.73Q166.58 33.62 168.12 33.62Q169.66 33.62 170.5 34.61Q171.35 35.6 171.35 37.36ZM169.7 36.81Q169.7 35.89 169.27 35.39Q168.85 34.88 168.1 34.88Q167.37 34.88 166.86 35.41Q166.35 35.95 166.23 36.81ZM179.78 41.3H178.08V40.03H178.05Q177.23 41.48 175.53 41.48Q174.14 41.48 173.31 40.47Q172.48 39.46 172.48 37.73Q172.48 35.87 173.4 34.74Q174.32 33.62 175.85 33.62Q177.37 33.62 178.05 34.84H178.08V30.2H179.78ZM178.11 37.87V36.89Q178.11 36.09 177.59 35.54Q177.07 34.98 176.26 34.98Q175.31 34.98 174.76 35.69Q174.22 36.4 174.22 37.66Q174.22 38.8 174.74 39.47Q175.26 40.13 176.15 40.13Q177.02 40.13 177.56 39.49Q178.11 38.85 178.11 37.87Z" />
+      <g transform="translate(22,26)">
+        <path class="ink" fill-rule="evenodd" d="M24.59,6.68L24.25,6.61L23.72,6.64L23.22,6.82L22.93,7.01L18.41,11.51L25.49,18.59L29.99,14.07L30.18,13.78L30.32,13.45L30.39,13.11L30.39,12.75L30.32,12.41L30.18,12.08L29.87,11.66L25.34,7.13L25.07,6.91ZM24.49,10.59L24.50,10.78L24.42,10.96L22.98,12.40L22.77,12.51L22.58,12.50L22.44,12.42L21.49,11.48L21.38,11.27L21.39,11.08L21.49,10.91L22.90,9.50L23.11,9.39L23.30,9.40L23.44,9.47L24.39,10.42ZM27.59,13.66L27.61,13.89L27.53,14.07L26.09,15.51L25.88,15.62L25.69,15.61L25.55,15.54L24.60,14.59L24.49,14.39L24.50,14.19L24.60,14.02L26.02,12.61L26.22,12.50L26.41,12.51L26.55,12.58L27.50,13.53ZM17.71,13.20L17.31,13.01L16.89,12.87L16.46,12.76L16.03,12.69L15.59,12.67L15.14,12.69L14.71,12.76L14.28,12.87L13.86,13.01L13.46,13.20L13.09,13.43L12.73,13.69L12.40,13.99L5.33,21.06L5.04,21.39L4.77,21.74L4.55,22.12L4.36,22.52L4.21,22.94L4.10,23.36L4.04,23.80L4.01,24.24L4.04,24.68L4.10,25.12L4.21,25.55L4.36,25.96L4.55,26.36L4.77,26.74L5.04,27.10L5.33,27.42L9.58,31.67L9.90,31.96L10.26,32.23L10.64,32.45L11.04,32.64L11.45,32.79L11.88,32.90L12.32,32.96L12.76,32.99L13.20,32.96L13.64,32.90L14.06,32.79L14.48,32.64L14.88,32.45L15.26,32.23L15.61,31.96L15.94,31.67L19.55,28.05L19.68,27.15L19.82,26.54L20.00,25.95L20.22,25.36L20.48,24.80L20.77,24.25L21.10,23.72L21.46,23.22L21.86,22.74L22.28,22.28L22.74,21.86L23.22,21.46L23.72,21.10L24.28,20.76L24.13,20.11L23.99,19.69L23.80,19.29L23.57,18.91L23.31,18.56L23.01,18.23L18.77,13.99L18.44,13.69L18.09,13.43ZM36.36,27.54L36.10,26.59L35.93,26.13L35.73,25.68L35.24,24.83L34.64,24.05L34.30,23.70L33.95,23.36L33.17,22.76L32.32,22.27L31.87,22.07L31.41,21.90L30.46,21.64L29.98,21.56L29.00,21.50L28.51,21.52L27.54,21.64L27.06,21.76L26.13,22.07L25.68,22.27L24.83,22.76L24.43,23.05L23.70,23.70L23.05,24.43L22.76,24.83L22.50,25.25L22.07,26.13L21.90,26.59L21.64,27.54L21.56,28.02L21.50,29.00L21.52,29.49L21.64,30.46L21.76,30.94L22.07,31.87L22.27,32.32L22.76,33.17L23.05,33.57L23.70,34.30L24.05,34.64L24.83,35.24L25.68,35.73L26.13,35.93L26.59,36.10L27.54,36.36L28.02,36.44L29.00,36.50L29.49,36.48L30.46,36.36L30.94,36.24L31.87,35.93L32.32,35.73L33.17,35.24L33.57,34.95L34.30,34.30L34.95,33.57L35.24,33.17L35.50,32.75L35.93,31.87L36.10,31.41L36.36,30.46L36.44,29.98L36.50,29.00L36.48,28.51ZM24.73,29.70L24.63,29.46L24.61,29.07L24.68,28.82L24.81,28.59L24.99,28.41L25.22,28.28L25.47,28.21L25.73,28.21L25.98,28.28L26.21,28.41L28.06,30.25L31.76,26.13L31.95,25.96L32.19,25.85L32.45,25.80L32.83,25.86L33.17,26.06L33.34,26.25L33.45,26.49L33.50,26.75L33.48,27.01L33.39,27.25L33.24,27.47L28.84,32.37L28.64,32.54L28.39,32.66L28.13,32.70L27.86,32.67L27.49,32.50L24.89,29.91Z" />
+      </g>
+    </g>
+    <g transform="translate(384,0)">
+      <defs>
+        <filter id="Usb1_shadow" x="-20%" y="-40%" width="140%" height="190%">
+          <feGaussianBlur stdDeviation="5" />
+        </filter>
+        <filter id="Usb1_glow" x="-10%" y="-20%" width="120%" height="140%">
+          <feGaussianBlur stdDeviation="2" />
+        </filter>
+        <mask id="Usb1_out" maskUnits="userSpaceOnUse" x="0" y="0" width="384" height="100">
+          <rect width="384" height="100" fill="#FFFFFF" />
+          <rect x="12" y="10" width="360" height="72" rx="27" fill="#000000" />
+        </mask>
+        <clipPath id="Usb1_clip">
+          <rect x="12" y="10" width="360" height="72" rx="27" />
+        </clipPath>
+        <linearGradient id="Usb1_body" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" class="body0" />
+          <stop offset="1" class="body1" />
+        </linearGradient>
+        <radialGradient id="Usb1_sheen" cx="0.18" cy="0" r="0.85">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.15" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="Usb1_rim" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.55" />
+          <stop offset="0.2" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.28" />
+          <stop offset="0.8" stop-color="#FFFFFF" stop-opacity="0.33" />
+          <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.47" />
+        </linearGradient>
+      </defs>
+      <g class="shadow" mask="url(#Usb1_out)">
+        <rect x="12" y="14" width="360" height="72" rx="27" fill="#000000" class="drop" filter="url(#Usb1_shadow)" />
+      </g>
+      <rect x="11.5" y="9.5" width="361" height="73" rx="27.5" fill="none" stroke="#000000" class="hairline" />
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Usb1_body)" />
+      <rect x="12" y="10" width="360" height="72" rx="27" fill="url(#Usb1_sheen)" />
+      <g clip-path="url(#Usb1_clip)">
+        <rect x="12" y="10" width="360" height="72" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="6" filter="url(#Usb1_glow)" />
+      </g>
+      <rect x="12.5" y="10.5" width="359" height="71" rx="26.5" fill="none" stroke="url(#Usb1_rim)" stroke-width="1" />
+      <path class="ink" d="M71.3 41.3V30.8H74.33Q80.14 30.8 80.14 35.92Q80.14 38.35 78.53 39.82Q76.91 41.3 74.2 41.3ZM73.03 32.28V39.83H74.42Q76.26 39.83 77.28 38.82Q78.31 37.81 78.31 35.96Q78.31 32.28 74.49 32.28ZM86.22 35.42Q85.91 35.18 85.33 35.18Q84.58 35.18 84.07 35.86Q83.56 36.54 83.56 37.71V41.3H81.87V33.8H83.56V35.35H83.59Q83.84 34.55 84.36 34.11Q84.88 33.67 85.51 33.67Q85.97 33.67 86.22 33.81ZM88.27 32.23Q87.86 32.23 87.56 31.95Q87.26 31.68 87.26 31.27Q87.26 30.85 87.56 30.57Q87.86 30.29 88.27 30.29Q88.71 30.29 89.01 30.57Q89.31 30.85 89.31 31.27Q89.31 31.66 89.01 31.94Q88.71 32.23 88.27 32.23ZM89.12 41.3H87.42V33.8H89.12ZM97.8 33.8 94.9 41.3H93.06L90.3 33.8H92.14L93.8 39.04Q93.99 39.62 94.04 40.05H94.06Q94.13 39.51 94.27 39.07L96.01 33.8ZM105.3 38.01H100.18Q100.21 39.05 100.82 39.62Q101.44 40.18 102.5 40.18Q103.71 40.18 104.71 39.46V40.83Q103.68 41.48 102 41.48Q100.34 41.48 99.4 40.45Q98.46 39.43 98.46 37.58Q98.46 35.83 99.5 34.73Q100.53 33.62 102.07 33.62Q103.61 33.62 104.45 34.61Q105.3 35.6 105.3 37.36ZM103.65 36.81Q103.65 35.89 103.22 35.39Q102.8 34.88 102.05 34.88Q101.32 34.88 100.81 35.41Q100.3 35.95 100.18 36.81ZM117.86 41.3H116.16V40.03H116.13Q115.31 41.48 113.6 41.48Q112.22 41.48 111.39 40.47Q110.55 39.46 110.55 37.73Q110.55 35.87 111.47 34.74Q112.39 33.62 113.92 33.62Q115.44 33.62 116.13 34.84H116.16V30.2H117.86ZM116.18 37.87V36.89Q116.18 36.09 115.66 35.54Q115.14 34.98 114.33 34.98Q113.38 34.98 112.84 35.69Q112.29 36.4 112.29 37.66Q112.29 38.8 112.81 39.47Q113.34 40.13 114.22 40.13Q115.1 40.13 115.64 39.49Q116.18 38.85 116.18 37.87ZM120.93 32.23Q120.52 32.23 120.22 31.95Q119.92 31.68 119.92 31.27Q119.92 30.85 120.22 30.57Q120.52 30.29 120.93 30.29Q121.36 30.29 121.67 30.57Q121.97 30.85 121.97 31.27Q121.97 31.66 121.67 31.94Q121.36 32.23 120.93 32.23ZM121.77 41.3H120.08V33.8H121.77ZM123.53 41.07V39.49Q124.48 40.22 125.63 40.22Q127.17 40.22 127.17 39.31Q127.17 39.05 127.03 38.87Q126.9 38.69 126.68 38.55Q126.46 38.41 126.15 38.3Q125.85 38.19 125.47 38.06Q125.01 37.87 124.64 37.67Q124.27 37.46 124.03 37.2Q123.78 36.94 123.66 36.61Q123.53 36.28 123.53 35.84Q123.53 35.3 123.79 34.89Q124.05 34.47 124.48 34.19Q124.91 33.91 125.46 33.77Q126.01 33.62 126.59 33.62Q127.63 33.62 128.45 33.94V35.43Q127.66 34.88 126.64 34.88Q126.32 34.88 126.06 34.95Q125.8 35.02 125.61 35.13Q125.43 35.25 125.33 35.41Q125.22 35.58 125.22 35.78Q125.22 36.02 125.33 36.19Q125.43 36.36 125.63 36.48Q125.83 36.61 126.11 36.72Q126.4 36.82 126.76 36.95Q127.25 37.15 127.63 37.35Q128.02 37.56 128.29 37.82Q128.56 38.08 128.7 38.42Q128.85 38.76 128.85 39.23Q128.85 39.8 128.59 40.22Q128.32 40.65 127.88 40.93Q127.44 41.2 126.87 41.34Q126.29 41.48 125.66 41.48Q124.43 41.48 123.53 41.07ZM135.83 40.96Q134.93 41.48 133.7 41.48Q132.03 41.48 131 40.43Q129.98 39.39 129.98 37.73Q129.98 35.87 131.08 34.75Q132.18 33.62 134.03 33.62Q135.05 33.62 135.84 33.98V35.57Q135.05 34.98 134.17 34.98Q133.09 34.98 132.4 35.71Q131.71 36.44 131.71 37.62Q131.71 38.78 132.36 39.45Q133.01 40.13 134.1 40.13Q135.02 40.13 135.83 39.48ZM140.84 41.48Q139.1 41.48 138.07 40.42Q137.03 39.37 137.03 37.64Q137.03 35.75 138.11 34.69Q139.19 33.62 141.02 33.62Q142.78 33.62 143.76 34.66Q144.74 35.69 144.74 37.52Q144.74 39.32 143.69 40.4Q142.63 41.48 140.84 41.48ZM140.92 34.98Q139.92 34.98 139.35 35.67Q138.77 36.37 138.77 37.59Q138.77 38.77 139.35 39.45Q139.94 40.13 140.92 40.13Q141.92 40.13 142.46 39.46Q143 38.8 143 37.56Q143 36.33 142.46 35.65Q141.92 34.98 140.92 34.98ZM153.15 41.3H151.45V37.07Q151.45 34.97 149.97 34.97Q149.19 34.97 148.68 35.55Q148.18 36.14 148.18 37.02V41.3H146.47V33.8H148.18V35.05H148.21Q149.05 33.62 150.64 33.62Q151.86 33.62 152.51 34.42Q153.15 35.21 153.15 36.72ZM161.9 41.3H160.21V37.07Q160.21 34.97 158.72 34.97Q157.94 34.97 157.44 35.55Q156.93 36.14 156.93 37.02V41.3H155.22V33.8H156.93V35.05H156.96Q157.8 33.62 159.39 33.62Q160.62 33.62 161.26 34.42Q161.9 35.21 161.9 36.72ZM170.33 38.01H165.21Q165.24 39.05 165.86 39.62Q166.47 40.18 167.54 40.18Q168.74 40.18 169.74 39.46V40.83Q168.72 41.48 167.03 41.48Q165.38 41.48 164.43 40.45Q163.49 39.43 163.49 37.58Q163.49 35.83 164.53 34.73Q165.57 33.62 167.1 33.62Q168.64 33.62 169.48 34.61Q170.33 35.6 170.33 37.36ZM168.69 36.81Q168.68 35.89 168.25 35.39Q167.83 34.88 167.08 34.88Q166.35 34.88 165.84 35.41Q165.33 35.95 165.21 36.81ZM177.31 40.96Q176.41 41.48 175.18 41.48Q173.51 41.48 172.49 40.43Q171.46 39.39 171.46 37.73Q171.46 35.87 172.56 34.75Q173.67 33.62 175.51 33.62Q176.54 33.62 177.32 33.98V35.57Q176.54 34.98 175.65 34.98Q174.58 34.98 173.89 35.71Q173.2 36.44 173.2 37.62Q173.2 38.78 173.85 39.45Q174.49 40.13 175.59 40.13Q176.5 40.13 177.31 39.48ZM182.95 41.22Q182.46 41.47 181.64 41.47Q179.46 41.47 179.46 39.37V35.13H178.21V33.8H179.46V32.06L181.16 31.58V33.8H182.95V35.13H181.16V38.88Q181.16 39.55 181.4 39.84Q181.64 40.12 182.21 40.12Q182.64 40.12 182.95 39.87ZM190.77 38.01H185.66Q185.69 39.05 186.3 39.62Q186.91 40.18 187.98 40.18Q189.18 40.18 190.18 39.46V40.83Q189.16 41.48 187.47 41.48Q185.82 41.48 184.88 40.45Q183.94 39.43 183.94 37.58Q183.94 35.83 184.97 34.73Q186.01 33.62 187.55 33.62Q189.08 33.62 189.93 34.61Q190.77 35.6 190.77 37.36ZM189.13 36.81Q189.12 35.89 188.7 35.39Q188.27 34.88 187.52 34.88Q186.79 34.88 186.28 35.41Q185.77 35.95 185.66 36.81ZM199.21 41.3H197.51V40.03H197.48Q196.66 41.48 194.95 41.48Q193.57 41.48 192.74 40.47Q191.9 39.46 191.9 37.73Q191.9 35.87 192.82 34.74Q193.74 33.62 195.27 33.62Q196.79 33.62 197.48 34.84H197.51V30.2H199.21ZM197.53 37.87V36.89Q197.53 36.09 197.01 35.54Q196.49 34.98 195.68 34.98Q194.73 34.98 194.19 35.69Q193.64 36.4 193.64 37.66Q193.64 38.8 194.16 39.47Q194.69 40.13 195.57 40.13Q196.45 40.13 196.99 39.49Q197.53 38.85 197.53 37.87Z" />
+      <g transform="translate(22,26)">
+        <path class="ink" fill-rule="evenodd" d="M24.59,6.68L24.25,6.61L23.72,6.64L23.22,6.82L22.93,7.01L18.41,11.51L25.49,18.59L29.99,14.07L30.18,13.78L30.32,13.45L30.39,13.11L30.39,12.75L30.32,12.41L30.18,12.08L29.87,11.66L25.34,7.13L25.07,6.91ZM24.49,10.59L24.50,10.78L24.42,10.96L22.98,12.40L22.77,12.51L22.58,12.50L22.44,12.42L21.49,11.48L21.38,11.27L21.39,11.08L21.49,10.91L22.90,9.50L23.11,9.39L23.30,9.40L23.44,9.47L24.39,10.42ZM27.59,13.66L27.61,13.89L27.53,14.07L26.09,15.51L25.88,15.62L25.69,15.61L25.55,15.54L24.60,14.59L24.49,14.39L24.50,14.19L24.60,14.02L26.02,12.61L26.22,12.50L26.41,12.51L26.55,12.58L27.50,13.53ZM17.71,13.20L17.31,13.01L16.89,12.87L16.46,12.76L16.03,12.69L15.59,12.67L15.14,12.69L14.71,12.76L14.28,12.87L13.86,13.01L13.46,13.20L13.09,13.43L12.73,13.69L12.40,13.99L5.33,21.06L5.04,21.39L4.77,21.74L4.55,22.12L4.36,22.52L4.21,22.94L4.10,23.36L4.04,23.80L4.01,24.24L4.04,24.68L4.10,25.12L4.21,25.55L4.36,25.96L4.55,26.36L4.77,26.74L5.04,27.10L5.33,27.42L9.58,31.67L9.90,31.96L10.26,32.23L10.64,32.45L11.04,32.64L11.45,32.79L11.88,32.90L12.32,32.96L12.76,32.99L13.20,32.96L13.64,32.90L14.06,32.79L14.48,32.64L14.88,32.45L15.26,32.23L15.61,31.96L15.94,31.67L19.55,28.05L19.68,27.15L19.82,26.54L20.00,25.95L20.22,25.36L20.48,24.80L20.77,24.25L21.10,23.72L21.46,23.22L21.86,22.74L22.28,22.28L22.74,21.86L23.22,21.46L23.72,21.10L24.28,20.76L24.13,20.11L23.99,19.69L23.80,19.29L23.57,18.91L23.31,18.56L23.01,18.23L18.77,13.99L18.44,13.69L18.09,13.43ZM36.36,27.54L36.10,26.59L35.93,26.13L35.73,25.68L35.24,24.83L34.64,24.05L34.30,23.70L33.95,23.36L33.17,22.76L32.32,22.27L31.87,22.07L31.41,21.90L30.46,21.64L29.98,21.56L29.00,21.50L28.51,21.52L27.54,21.64L27.06,21.76L26.13,22.07L25.68,22.27L24.83,22.76L24.43,23.05L23.70,23.70L23.05,24.43L22.76,24.83L22.50,25.25L22.07,26.13L21.90,26.59L21.64,27.54L21.56,28.02L21.50,29.00L21.52,29.49L21.64,30.46L21.76,30.94L22.07,31.87L22.27,32.32L22.76,33.17L23.05,33.57L23.70,34.30L24.05,34.64L24.83,35.24L25.68,35.73L26.13,35.93L26.59,36.10L27.54,36.36L28.02,36.44L29.00,36.50L29.49,36.48L30.46,36.36L30.94,36.24L31.87,35.93L32.32,35.73L33.17,35.24L33.57,34.95L34.30,34.30L34.95,33.57L35.24,33.17L35.50,32.75L35.93,31.87L36.10,31.41L36.36,30.46L36.44,29.98L36.50,29.00L36.48,28.51ZM27.01,32.41L26.80,32.57L26.56,32.67L26.30,32.70L26.04,32.67L25.80,32.57L25.59,32.41L25.43,32.20L25.33,31.96L25.30,31.70L25.33,31.44L25.51,31.09L27.59,29.00L25.59,27.01L25.43,26.80L25.33,26.56L25.31,26.17L25.38,25.92L25.51,25.69L25.69,25.51L26.04,25.33L26.43,25.31L26.80,25.43L27.01,25.59L29.00,27.59L30.99,25.59L31.20,25.43L31.44,25.33L31.83,25.31L32.08,25.38L32.31,25.51L32.49,25.69L32.67,26.04L32.69,26.43L32.57,26.80L32.41,27.01L30.41,29.00L32.41,30.99L32.57,31.20L32.67,31.44L32.70,31.70L32.62,32.08L32.49,32.31L32.31,32.49L31.96,32.67L31.57,32.69L31.20,32.57L30.99,32.41L29.00,30.41Z" />
+      </g>
+    </g>
+  </svg>
+  <svg id="Preview" x="0" y="2554" width="94" height="54" viewBox="0 0 94 54">
+    <defs>
+      <linearGradient id="Preview_wall" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#2B2668" />
+        <stop offset="0.55" stop-color="#6A55B0" />
+        <stop offset="1" stop-color="#211C4E" />
+      </linearGradient>
+      <radialGradient id="Preview_blob" cx="0.25" cy="0.95" r="0.6">
+        <stop offset="0" stop-color="#3D4A9E" />
+        <stop offset="1" stop-color="#3D4A9E" stop-opacity="0" />
+      </radialGradient>
+      <linearGradient id="Preview_rim" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#FFFFFF" stop-opacity="1" />
+        <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.12" />
+        <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.8" />
+      </linearGradient>
+    </defs>
+    <rect width="94" height="54" rx="8" fill="url(#Preview_wall)" />
+    <rect width="94" height="54" rx="8" fill="url(#Preview_blob)" />
+    <rect x="6" y="13" width="82" height="28" rx="10" fill="#5E5E62" fill-opacity="0.5" />
+    <rect x="6.5" y="13.5" width="81" height="27" rx="9.5" fill="none" stroke="url(#Preview_rim)" />
+    <g transform="translate(11,15.5) scale(0.42)">
+      <path fill="#FFFFFF" d="M4.6,10.4H8L13,6.1C13.7,5.5,14.6,5.9,14.6,6.8V21.2C14.6,22.1,13.7,22.5,13,21.9L8,17.6H4.6C3.7,17.6,3,16.9,3,16V12C3,11.1,3.7,10.4,4.6,10.4Z" />
+      <path d="M17.97,11.03A4.2,4.2 0 0 1 17.97,16.97" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+      <path d="M20.37,8.63A7.6,7.6 0 0 1 20.37,19.37" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" />
+      <path d="M22.78,6.22A11,11 0 0 1 22.78,21.78" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-opacity="0.3" />
+    </g>
+    <rect x="25" y="19" width="30" height="3" rx="1.5" fill="#FFFFFF" />
+    <rect x="12" y="31" width="70" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.24" />
+    <rect x="12" y="31" width="44" height="3" rx="1.5" fill="#FFFFFF" />
+    <rect x="73" y="19" width="9" height="3" rx="1.5" fill="#FFFFFF" fill-opacity="0.7" />
+  </svg>
+  <svg id="Notification_Logo" x="0" y="2620" width="18" height="10" viewBox="0 0 18 10"><defs><linearGradient id="tg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#0672DC"/><stop offset="1" stop-color="#0069D2"/></linearGradient></defs><path d="M3 97H182V3Z" transform="scale(0.09730,0.10000)" fill="url(#tg)" stroke="#054189" stroke-width="11.31" stroke-linejoin="round"/></svg>
+  <svg id="Notification_Close" x="0" y="2642" width="10" height="10" viewBox="0 0 10 10"><style>@media (prefers-color-scheme: dark){.ncross{stroke:#FFFFFF;stroke-opacity:0.70}}</style><path class="ncross" d="M1 1L9 9M9 1L1 9" fill="none" stroke="#1C1C1E" stroke-opacity="0.60" stroke-width="1.3" stroke-linecap="round"/></svg>
+</svg>
