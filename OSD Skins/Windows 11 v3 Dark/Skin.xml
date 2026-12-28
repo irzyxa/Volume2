@@ -39,7 +39,7 @@
     <USBDriveLetter Enable="true" X="55" Y="36" Alignment="0" LayerIndex="-1">
       <Font Size="14" Color="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
     </USBDriveLetter>
-    <USBFriendlyName Enable="true" X="79" Y="36" Alignment="0" LayerIndex="-1">
+    <USBFriendlyName Enable="true" X="79" Y="36" Alignment="0" MaxWidth="184" LayerIndex="-1">
       <Font Size="12" Color="#C5FFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
     </USBFriendlyName>
   </OSD>
