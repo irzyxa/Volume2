@@ -1,4 +1,70 @@
-﻿#RU Версия 26.3.0.480 (12.12.2026)
+﻿#RU Версия 26.4.0.484 (29.12.2026)
++У каждого края экрана свое действие: громкость, громкость альтернативного устройства или приложения, баланс, яркость или включение/выключение звука (#198, #107)
++Полоса у края экрана: цвета индикатора и фона с прозрачностью, новый вид по умолчанию, плавное появление из-за края и кнопка просмотра в настройках
++Микшер, Диспетчер аудио устройств и регулятор громкости в трее можно перетащить, они открываются там, где их оставили (#467)
++Цвет фона для экранного индикатора со стилем Текст, шрифт выбирается в окне выбора шрифта Windows (#23)
++Командная строка: /app меняет громкость выбранных приложений, например Volume2.exe /vol 30 /app "chrome.exe;vlc.exe" (#501)
++Громкость и отключение звука входов Voicemeeter меняют их звук, изменения в Voicemeeter видны в Volume² (#55)
++Задачи "Каждые" могут не запускаться при старте Volume² (#495)
++Новый скин экранного индикатора Liquid Glass, его цвета подстраиваются под фон за ним
++Еще восемь скинов экранного индикатора входят в программу: Ignition, Caynax Circle, Manilla Skin, kRiMMeHs volume, Lense Volume Control, Notes, GoldSpeaker и Windows 11 dark (#496)
+*Уведомления показываются столько же, сколько уведомления Windows, вмещают весь текст, имеют кнопку закрытия и снова проигрывают звук уведомления Windows (#80, #497)
+*Клавиши и колесо мыши в микшере и регуляторе громкости меняют громкость на шаг из настроек (#10)
+*Баланс в задачах Расписания задается с шагом 1, значение баланса видно над ползунком (#499)
+*Одно действие "Установить громкость в процентах" заменяет действия Громкость 10%..100%, сохраненные горячие клавиши продолжают работать
+*Одиночный клик по иконке в трее срабатывает вдвое быстрее, медленные клики больше не теряются, долгий правый клик снова работает в Windows 11
+*Индикаторы яркости, батареи, USB и извлечения диска окрашиваются так же, как индикатор громкости
+*Для новых пользователей: клик по иконке в трее открывает микшер, скин экранного индикатора выбирается по версии Windows, индикатор показывается 0,7 с
+*Исправлено: горячие клавиши не работали после запуска, если первой в списке была горячая клавиша яркости (#500)
+*Исправлено: громкость активного приложения меняется на любом устройстве, на котором оно играет (#498)
+*Исправлено: экранный индикатор больше не оставляет невидимую область, которая блокирует клики (#504)
+*Исправлено: прокрутка над панелью задач работает после выхода компьютера из сна (#134)
+*Исправлено: окно под курсором не прокручивается, когда колесо мыши меняет громкость у края экрана или горячей клавишей (#143, #503)
+*Исправлено: колесо мыши над окном, закрывающим панель задач, больше не меняет громкость (#486)
+*Исправлено: задачи Расписания не останавливаются и не пропускают запуск после сна, в списке показан верный следующий запуск (#502, #495)
+*Исправлено: иконка в трее возвращается при следующем изменении громкости, если панель задач ее потеряла (#15)
+*Исправлено: цвет в трее меняется при подключении и отключении наушников (#494)
+*Исправлено: Bluetooth наушники с отключенным звуком остаются отключенными при изменении громкости (#359)
+*Исправлено: всплывающие окна открываются на том мониторе, где нажали на иконку в трее, и не добавляют кнопку на панель задач (#493, #488)
+*Исправлено: экранный индикатор следует режиму приложений Windows, без окрашивания скин рисуется в своих цветах (#489)
+*Исправлено: экранный индикатор со стилем Текст или Полоса не мигает под курсором мыши
+*Исправлено: индикатор USB диска снова показывает букву диска
+*Исправлены скины Rings Green 2, Rings Blue 2, Windows 10, Windows 10 v2 и Volume Win8, при обновлении удаляются старые картинки скинов (#487, #492)
+
+#US Version 26.4.0.484 (29.12.2026)
++Each screen edge has its own action: volume, volume of the alternate device or of an application, balance, brightness or Mute On/Off (#198, #107)
++Screen edge bar: progress and background colors with opacity, a new default look, it slides out of the edge, a Preview button in the settings
++The mixer, the Audio device manager and the volume popup can be dragged and open where they were dropped (#467)
++Background color for the Text style OSD, the font is chosen in the Windows font dialog (#23)
++Command line: /app changes the volume of chosen applications, for example Volume2.exe /vol 30 /app "chrome.exe;vlc.exe" (#501)
++Volume and mute of Voicemeeter inputs change their sound, changes made in Voicemeeter show in Volume² (#55)
++"Every" tasks can skip the run at Volume² start (#495)
++New OSD skin Liquid Glass, its colors adapt to what is behind it
++Eight more OSD skins come with the program: Ignition, Caynax Circle, Manilla Skin, kRiMMeHs volume, Lense Volume Control, Notes, GoldSpeaker and Windows 11 dark (#496)
+*Notifications stay as long as Windows' own, fit their whole text, have a close button and play the Windows notification sound again (#80, #497)
+*Keys and wheel in the mixer and the volume popup move by the volume step from the settings (#10)
+*Set balance tasks move in steps of 1, the balance value shows above the thumb (#499)
+*One Set volume percent action replaces Volume 10%..100%, saved hotkeys keep working
+*A single click on the tray icon acts twice as fast, slow clicks are no longer lost, a long right click works on Windows 11 again
+*The brightness, battery, USB and eject OSDs are colorized like the volume OSD
+*For new users: a click on the tray icon opens the mixer, the OSD skin is chosen by Windows version, the OSD shows for 0.7 s
+*Fixed: hotkeys did not work after start when the first one in the list was a brightness hotkey (#500)
+*Fixed: the active application's volume changes on whichever output device it plays (#498)
+*Fixed: the OSD no longer leaves an invisible area that blocks clicks (#504)
+*Fixed: scrolling over the taskbar keeps working after the PC wakes from sleep (#134)
+*Fixed: the window under the cursor no longer scrolls while the wheel changes the volume at a screen edge or with a hotkey (#143, #503)
+*Fixed: the wheel over a window covering the taskbar no longer changes the volume (#486)
+*Fixed: scheduled tasks no longer stop or miss a run after sleep, the task list shows the right next run (#502, #495)
+*Fixed: the tray icon comes back at the next volume change when the taskbar lost it (#15)
+*Fixed: the tray color changes when headphones are connected or disconnected (#494)
+*Fixed: muted Bluetooth headphones stay muted when their volume changes (#359)
+*Fixed: flyouts open on the display whose tray icon was clicked and add no button to the taskbar (#493, #488)
+*Fixed: the OSD follows the Windows app mode, with Colorization off a skin is drawn in its own colors (#489)
+*Fixed: the Text and Trackbar style OSDs no longer blink under the mouse
+*Fixed: the USB drive OSD shows the drive letter again
+*Fixed skins Rings Green 2, Rings Blue 2, Windows 10, Windows 10 v2 and Volume Win8, upgrades remove old skin pictures (#487, #492)
+
+#RU Версия 26.3.0.480 (12.12.2026)
 +Экранный индикатор яркости появляется при любом изменении яркости, в том числе клавишами Fn ноутбука, клик по его полосе или колесо мыши над ним меняют яркость, горячие клавиши яркости меняют подсветку ноутбука напрямую (#390)
 +Горячие клавиши и задачи "Установить яркость" выбирают монитор: активный, все мониторы, основной или выбранный (#425)
 +Индикаторы громкости и яркости Windows скрыты, пока включен экранный индикатор Volume² (Пользовательские переменные - HideWindowsOSD) (#296)
