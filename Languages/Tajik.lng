@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Тугмаи рост
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Тугмаи миёна
 CBUseEnableSound_Caption=Ҳангоми тағйир додани баландии овозро фаъол кунед
-LShortKeyName_Caption=Комбинатсияи клавиш:
 LBEventShortKey_Caption=Чорабини:
 XiShortKeys_Caption=Интихоби калидҳои клавиш
 XiToolTip_Caption=Таъкиди маслиҳат
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Илова
 actnDelHotKey_Caption=Тоза кардан
 SBAddHotKey_Caption=Илова
 SBDelHotKey_Caption=Тоза кардан
-LAction_Caption=Амалиёт:
 actnVolume10_Caption=Баландии овоз 10%
 actnVolume20_Caption=Баландии овоз 20%
 actnVolume30_Caption=Баландии овоз 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Нишондиҳандаи экран
 actnSetDefaultDevice_Caption=Дастгоҳи аслӣ
 actnDisableVolume2_Caption=Volume²-ро хомӯш кунед
 actnSetVolumePercent_Caption=Танзими % ҳаҷми садо
-LShortKeyParameter_Caption=Параметр:
 SBCopyEmail_Hint=Нусхабардорӣ
 btnCopySite_Hint=Нусхабардорӣ
 LEMail_Caption=Почтаи электронӣ:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Вақти боқимонда
 actnCodePosition_Caption=%p - Мавқеъ бо фоиз
 actnCodePercent_Caption=%% - Аломати фоиз
 actnCodesClear_Caption=Тоза
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Тағйир додани калиди фаврӣ
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Комбинатсияи клавиш:
+LAction_Caption=Амалиёт:
+LShortKeyParameter_Caption=Параметр:
+LUsedBy_Caption=Аллакай истифода мешавад:
+actnOk_Caption=Татбиқ кардан
+actnClose_Caption=Пӯшед
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Кӯмаки лоиҳа

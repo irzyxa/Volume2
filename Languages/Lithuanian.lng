@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Dešinysis mygtukas
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Vidurinis pelės mygtukas
 CBUseEnableSound_Caption=Išjungti nutildymą keičiant garsumą
-LShortKeyName_Caption=Klavišų kombinacija:
 LBEventShortKey_Caption=Veiksmas:
 XiShortKeys_Caption=Klaviatūra
 XiToolTip_Caption=Patarimas
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Pridėti
 actnDelHotKey_Caption=Naikinti
 SBAddHotKey_Caption=Pridėti
 SBDelHotKey_Caption=Naikinti
-LAction_Caption=Veiksmas:
 actnVolume10_Caption=Garsumas 10 %
 actnVolume20_Caption=Garsumas 20 %
 actnVolume30_Caption=Garsumas 30 %
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD langas
 actnSetDefaultDevice_Caption=Nustatyti numatytąjį įrenginį
 actnDisableVolume2_Caption=Išjungti Volume²
 actnSetVolumePercent_Caption=Nustatyti garsumo procentą
-LShortKeyParameter_Caption=Parametras:
 SBCopyEmail_Hint=Kopijuoti
 btnCopySite_Hint=Kopijuoti
 LEMail_Caption=El. paštas:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Likęs laikas
 actnCodePosition_Caption=%p - Padėtis procentais
 actnCodePercent_Caption=%% - Procento ženklas
 actnCodesClear_Caption=Išvalyti
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Redaguoti spartųjį klavišą
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Klavišų kombinacija:
+LAction_Caption=Veiksmas:
+LShortKeyParameter_Caption=Parametras:
+LUsedBy_Caption=Jau naudoja:
+actnOk_Caption=Taikyti
+actnClose_Caption=Uždaryti
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Aukos

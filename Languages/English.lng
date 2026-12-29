@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Right button
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Middle mouse button
 CBUseEnableSound_Caption=Off mute at changing volume
-LShortKeyName_Caption=Keys combination:
 LBEventShortKey_Caption=Action:
 XiShortKeys_Caption=Keyboard
 XiToolTip_Caption=Tooltip
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Add
 actnDelHotKey_Caption=Delete
 SBAddHotKey_Caption=Add
 SBDelHotKey_Caption=Delete
-LAction_Caption=Action:
 actnVolume10_Caption=Volume 10%
 actnVolume20_Caption=Volume 20%
 actnVolume30_Caption=Volume 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD Window
 actnSetDefaultDevice_Caption=Set Default Device
 actnDisableVolume2_Caption=Disable Volume²
 actnSetVolumePercent_Caption=Set volume percent
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Copy
 btnCopySite_Hint=Copy
 LEMail_Caption=EMail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Remaining time
 actnCodePosition_Caption=%p - Position in percent
 actnCodePercent_Caption=%% - Percent sign
 actnCodesClear_Caption=Clear
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Edit shortcut
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Keys combination:
+LAction_Caption=Action:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Already used by:
+actnOk_Caption=Apply
+actnClose_Caption=Close
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donations

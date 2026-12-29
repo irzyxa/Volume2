@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Jobb egérgomb
 CBScrollKey_Items[8]=Windows billentyű
 CBScrollKey_Items[9]=Középső egérgomb
 CBUseEnableSound_Caption=Némítás kikapcsolása a hangerő változtatásakor
-LShortKeyName_Caption=Billentyű kombináció:
 LBEventShortKey_Caption=Művelet:
 XiShortKeys_Caption=Billentyűzet
 XiToolTip_Caption=Eszköztippek
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Hozzáad
 actnDelHotKey_Caption=Töröl
 SBAddHotKey_Caption=Hozzáad
 SBDelHotKey_Caption=Töröl
-LAction_Caption=Művelet:
 actnVolume10_Caption=Hangerő 10%
 actnVolume20_Caption=Hangerő 20%
 actnVolume30_Caption=Hangerő 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD ablak
 actnSetDefaultDevice_Caption=Alapértelmezett eszköz beállítása
 actnDisableVolume2_Caption=Volume² letiltása
 actnSetVolumePercent_Caption=Hangerő beállítása százalékban
-LShortKeyParameter_Caption=Paraméter:
 SBCopyEmail_Hint=Másolás
 btnCopySite_Hint=Másolás
 LEMail_Caption=E-mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Hátralévő idő
 actnCodePosition_Caption=%p - Pozíció százalékban
 actnCodePercent_Caption=%% - Százalékjel
 actnCodesClear_Caption=Töröl
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Gyorsbillentyű szerkesztése
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Billentyű kombináció:
+LAction_Caption=Művelet:
+LShortKeyParameter_Caption=Paraméter:
+LUsedBy_Caption=Már használja:
+actnOk_Caption=Alkalmaz
+actnClose_Caption=Bezár
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Adományozás

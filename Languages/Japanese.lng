@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=右ボタン
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=中マウスボタン
 CBUseEnableSound_Caption=音量変更時はミュートを無効
-LShortKeyName_Caption=キーの組み合わせ:
 LBEventShortKey_Caption=動作:
 XiShortKeys_Caption=キーボード
 XiToolTip_Caption=ツールヒント
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=追加
 actnDelHotKey_Caption=削除
 SBAddHotKey_Caption=追加
 SBDelHotKey_Caption=削除
-LAction_Caption=動作:
 actnVolume10_Caption=音量 10%
 actnVolume20_Caption=音量 20%
 actnVolume30_Caption=音量 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD ウィンドウ
 actnSetDefaultDevice_Caption=デフォルトデバイス
 actnDisableVolume2_Caption=Volume² を無効化
 actnSetVolumePercent_Caption=音量設定(パーセント)
-LShortKeyParameter_Caption=パラメータ:
 SBCopyEmail_Hint=コピー
 btnCopySite_Hint=コピー
 LEMail_Caption=E-メール:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - 残り時間
 actnCodePosition_Caption=%p - 位置 (パーセント)
 actnCodePercent_Caption=%% - パーセント記号
 actnCodesClear_Caption=クリア
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=ショートカットの編集
+FmShortcutEdit_FontName=Meiryo UI
+FmShortcutEdit_FontSize=9
+LShortKeyName_Caption=キーの組み合わせ:
+LAction_Caption=動作:
+LShortKeyParameter_Caption=パラメータ:
+LUsedBy_Caption=すでに使用中:
+actnOk_Caption=適用
+actnClose_Caption=閉じる
 
 [FmProjectHelp]
 FmProjectHelp_Caption=寄付

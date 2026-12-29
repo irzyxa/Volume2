@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Pravé tlačítko
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Střední tlačítko myši 
 CBUseEnableSound_Caption=Vypnout zvuk při změně hlasitosti
-LShortKeyName_Caption=Kombinace kláves:
 LBEventShortKey_Caption=Akce:
 XiShortKeys_Caption=Klávesnice
 XiToolTip_Caption=Popisek
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Přidat
 actnDelHotKey_Caption=Odstranit
 SBAddHotKey_Caption=Přidat
 SBDelHotKey_Caption=Odstranit
-LAction_Caption=Akce:
 actnVolume10_Caption=Hlasitost 10%
 actnVolume20_Caption=Hlasitost 20%
 actnVolume30_Caption=Hlasitost 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Okno OSD
 actnSetDefaultDevice_Caption=Nastavit výchozí zařízení
 actnDisableVolume2_Caption=Zakázat Volume²
 actnSetVolumePercent_Caption=Nastavit hlasitost v procentech
-LShortKeyParameter_Caption=Parametr:
 SBCopyEmail_Hint=Kopírovat
 btnCopySite_Hint=Kopírovat
 LEMail_Caption=E-mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Zbývající čas
 actnCodePosition_Caption=%p - Pozice v procentech
 actnCodePercent_Caption=%% - Znak procenta
 actnCodesClear_Caption=Vymazat
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Upravit klávesovou zkratku
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Kombinace kláves:
+LAction_Caption=Akce:
+LShortKeyParameter_Caption=Parametr:
+LUsedBy_Caption=Již používá:
+actnOk_Caption=Použit
+actnClose_Caption=Zavřít
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Darovat 

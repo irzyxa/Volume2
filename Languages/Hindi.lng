@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=माउस का दायाँ बटन
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=माउस का बीच वाला बटन
 CBUseEnableSound_Caption=वॉल्यूम बदलने पर म्यूट बंद करें
-LShortKeyName_Caption=कीज़ का कॉम्बीनेशन:
 LBEventShortKey_Caption=कार्य:
 XiShortKeys_Caption=की-बोर्ड
 XiToolTip_Caption=टूलटिप
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=जोड़ें
 actnDelHotKey_Caption=डिलीट करें
 SBAddHotKey_Caption=जोड़ें
 SBDelHotKey_Caption=डिलीट करें
-LAction_Caption=कार्य:
 actnVolume10_Caption=वॉल्यूम 10 %
 actnVolume20_Caption=वॉल्यूम 20 %
 actnVolume30_Caption=वॉल्यूम 30 %
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD  विंडो
 actnSetDefaultDevice_Caption=डिफ़ॉल्ट उपकरण
 actnDisableVolume2_Caption=Volume² अक्षम करें
 actnSetVolumePercent_Caption=वॉल्यूम प्रतिशत सेट करें
-LShortKeyParameter_Caption=पैरामीटर:
 SBCopyEmail_Hint=कॉपी करें
 btnCopySite_Hint=कॉपी करें
 LEMail_Caption=EMail :
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - शेष समय
 actnCodePosition_Caption=%p - प्रतिशत में स्थिति
 actnCodePercent_Caption=%% - प्रतिशत चिह्न
 actnCodesClear_Caption=साफ़ करें
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=शॉर्टकट एडिट करें
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=कीज़ का कॉम्बीनेशन:
+LAction_Caption=कार्य:
+LShortKeyParameter_Caption=पैरामीटर:
+LUsedBy_Caption=पहले से उपयोग में:
+actnOk_Caption=लागू करें 
+actnClose_Caption=बंद करें
 
 [FmProjectHelp]
 FmProjectHelp_Caption=दान

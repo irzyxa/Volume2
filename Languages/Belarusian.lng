@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Правая кнопка
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Сярэдняя кнопка
 CBUseEnableSound_Caption=Улучаць гук пры зьмене гучнасьці
-LShortKeyName_Caption=Скарот:
 LBEventShortKey_Caption=Падзея:
 XiShortKeys_Caption=Выбар скаротаў
 XiToolTip_Caption=Усплывальная падказка
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Дадаць
 actnDelHotKey_Caption=Выдаліць
 SBAddHotKey_Caption=Дадаць
 SBDelHotKey_Caption=Выдаліць
-LAction_Caption=Нозьбіт/Каманда:
 actnVolume10_Caption=Гучнасьць 10%
 actnVolume20_Caption=Гучнасьць 20%
 actnVolume30_Caption=Гучнасьць 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD Вакном
 actnSetDefaultDevice_Caption=Дапомная прылада
 actnDisableVolume2_Caption=Адлучэньне Volume²
 actnSetVolumePercent_Caption=Гучнасьць у адсотках
-LShortKeyParameter_Caption=Парамэтры:
 SBCopyEmail_Hint=Зкапіяываць
 btnCopySite_Hint=Зкапіяываць
 LEMail_Caption=Пошта:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Засталося часу
 actnCodePosition_Caption=%p - Пазіцыя ў працэнтах
 actnCodePercent_Caption=%% - Знак працэнта
 actnCodesClear_Caption=Вычысьціць
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Зьмяніць скарот
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Скарот:
+LAction_Caption=Нозьбіт/Каманда:
+LShortKeyParameter_Caption=Парамэтры:
+LUsedBy_Caption=Ужо выкарыстоўваецца:
+actnOk_Caption=Ужыць
+actnClose_Caption=Зачыніць
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Дапамога праекту

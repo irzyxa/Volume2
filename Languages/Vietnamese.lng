@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Nút chuột phải
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Nút chuột giữa
 CBUseEnableSound_Caption=Làm câm khi thay đổi âm lượng
-LShortKeyName_Caption=Các nút kết hợp:
 LBEventShortKey_Caption=Hành động:
 XiShortKeys_Caption=Phím tắt
 XiToolTip_Caption=Thông báo
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Thêm
 actnDelHotKey_Caption=Xóa
 SBAddHotKey_Caption=Thêm
 SBDelHotKey_Caption=Xóa
-LAction_Caption=Hành động:
 actnVolume10_Caption=Âm lượng 10%
 actnVolume20_Caption=Âm lượng 20%
 actnVolume30_Caption=Âm lượng 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Cửa sổ OSD
 actnSetDefaultDevice_Caption=Thiết lập thiết bị âm thanh mặc định
 actnDisableVolume2_Caption=Vô hiệu Volume²
 actnSetVolumePercent_Caption=Thiết lập phần trăm âm lượng
-LShortKeyParameter_Caption=Tham số:
 SBCopyEmail_Hint=Sao chép
 btnCopySite_Hint=Sao chép
 LEMail_Caption=Thư điện tử:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Thời gian còn lại
 actnCodePosition_Caption=%p - Vị trí theo phần trăm
 actnCodePercent_Caption=%% - Dấu phần trăm
 actnCodesClear_Caption=Làm sạch
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Chỉnh sửa phím tắt
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Các nút kết hợp:
+LAction_Caption=Hành động:
+LShortKeyParameter_Caption=Tham số:
+LUsedBy_Caption=Đã được dùng bởi:
+actnOk_Caption=Áp dụng
+actnClose_Caption=Đóng
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Đóng góp

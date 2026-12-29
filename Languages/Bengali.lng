@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=ডান বোতাম
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=মাউসের মাঝের বোতাম
 CBUseEnableSound_Caption=ভলিউম পরিবর্তনের সময় মিউট বন্ধ করুন
-LShortKeyName_Caption=কী-সমন্বয়:
 LBEventShortKey_Caption=কাজ:
 XiShortKeys_Caption=কীবোর্ড
 XiToolTip_Caption=টুলটিপ
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=যোগ করুন
 actnDelHotKey_Caption=মুছুন
 SBAddHotKey_Caption=যোগ করুন
 SBDelHotKey_Caption=মুছুন
-LAction_Caption=কাজ:
 actnVolume10_Caption=ভলিউম ১০%
 actnVolume20_Caption=ভলিউম ২০%
 actnVolume30_Caption=ভলিউম ৩০%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD উইন্ডো
 actnSetDefaultDevice_Caption=ডিফল্ট ডিভাইস নির্ধারণ করুন
 actnDisableVolume2_Caption=Volume² নিষ্ক্রিয় করুন
 actnSetVolumePercent_Caption=ভলিউমের শতাংশ নির্ধারণ করুন
-LShortKeyParameter_Caption=প্যারামিটার:
 SBCopyEmail_Hint=কপি
 btnCopySite_Hint=কপি
 LEMail_Caption=ইমেইল:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - অবশিষ্ট সময়
 actnCodePosition_Caption=%p - শতাংশে অবস্থান
 actnCodePercent_Caption=%% - শতাংশ চিহ্ন
 actnCodesClear_Caption=মুছে ফেলুন
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=শর্টকাট সম্পাদনা করুন
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=কী-সমন্বয়:
+LAction_Caption=কাজ:
+LShortKeyParameter_Caption=প্যারামিটার:
+LUsedBy_Caption=ইতিমধ্যে ব্যবহৃত:
+actnOk_Caption=প্রয়োগ
+actnClose_Caption=বন্ধ
 
 [FmProjectHelp]
 FmProjectHelp_Caption=অনুদান

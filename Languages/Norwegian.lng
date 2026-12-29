@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Høyre knapp
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Midtknapp
 CBUseEnableSound_Caption=Slå av demping ved volumendring
-LShortKeyName_Caption=Tastekombinasjon:
 LBEventShortKey_Caption=Handling:
 XiShortKeys_Caption=Tastatur
 XiToolTip_Caption=Verktøytips
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Legg til
 actnDelHotKey_Caption=Slett
 SBAddHotKey_Caption=Legg til
 SBDelHotKey_Caption=Slett
-LAction_Caption=Handling:
 actnVolume10_Caption=Volum 10 %
 actnVolume20_Caption=Volum 20 %
 actnVolume30_Caption=Volum 30 %
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD-vindu
 actnSetDefaultDevice_Caption=Angi standardenhet
 actnDisableVolume2_Caption=Deaktiver Volume²
 actnSetVolumePercent_Caption=Angi volumprosent
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Kopier
 btnCopySite_Hint=Kopier
 LEMail_Caption=E-post:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Gjenstående tid
 actnCodePosition_Caption=%p - Posisjon i prosent
 actnCodePercent_Caption=%% - Prosenttegn
 actnCodesClear_Caption=Tøm
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Rediger snarvei
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Tastekombinasjon:
+LAction_Caption=Handling:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Brukes allerede av:
+actnOk_Caption=Bruk
+actnClose_Caption=Lukk
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donasjoner

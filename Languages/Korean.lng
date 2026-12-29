@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=오른쪽 버튼
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=가운데 마우스 버튼
 CBUseEnableSound_Caption=볼륨 변경 시 음소거 끄기
-LShortKeyName_Caption=키 조합:
 LBEventShortKey_Caption=동작:
 XiShortKeys_Caption=키보드
 XiToolTip_Caption=도구 설명
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=추가
 actnDelHotKey_Caption=삭제
 SBAddHotKey_Caption=추가
 SBDelHotKey_Caption=삭제
-LAction_Caption=동작:
 actnVolume10_Caption=볼륨 10%
 actnVolume20_Caption=볼륨 20%
 actnVolume30_Caption=볼륨 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD 창
 actnSetDefaultDevice_Caption=기본 장치 설정
 actnDisableVolume2_Caption=Volume² 사용 안 함
 actnSetVolumePercent_Caption=볼륨 비율 설정
-LShortKeyParameter_Caption=매개변수:
 SBCopyEmail_Hint=복사
 btnCopySite_Hint=복사
 LEMail_Caption=이메일:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - 남은 시간
 actnCodePosition_Caption=%p - 위치 (퍼센트)
 actnCodePercent_Caption=%% - 퍼센트 기호
 actnCodesClear_Caption=지우기
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=단축키 편집
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=키 조합:
+LAction_Caption=동작:
+LShortKeyParameter_Caption=매개변수:
+LUsedBy_Caption=이미 사용 중:
+actnOk_Caption=적용
+actnClose_Caption=닫기
 
 [FmProjectHelp]
 FmProjectHelp_Caption=기부

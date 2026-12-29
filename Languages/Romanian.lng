@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Buton dreapta
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Butonul mijlociu al mouse-ului (Rotița)
 CBUseEnableSound_Caption=Mute oprit la schimbarea volumului
-LShortKeyName_Caption=Combinație taste:
 LBEventShortKey_Caption=Acțiune:
 XiShortKeys_Caption=Tastatură
 XiToolTip_Caption=Notificare
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Adaugă
 actnDelHotKey_Caption=Șterge
 SBAddHotKey_Caption=Adaugă
 SBDelHotKey_Caption=Șterge
-LAction_Caption=Acțiune:
 actnVolume10_Caption=Volum 10%
 actnVolume20_Caption=Volum 20%
 actnVolume30_Caption=Volum 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Fereastra OSD
 actnSetDefaultDevice_Caption=Setează dispozitiv implicit
 actnDisableVolume2_Caption=Dezactivează Volume²
 actnSetVolumePercent_Caption=Setează procentul volumului
-LShortKeyParameter_Caption=Parametru:
 SBCopyEmail_Hint=Copiază
 btnCopySite_Hint=Copiază
 LEMail_Caption=E-Mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Timp rămas
 actnCodePosition_Caption=%p - Poziția în procente
 actnCodePercent_Caption=%% - Semnul procent
 actnCodesClear_Caption=Curăță
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Editează scurtătura
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Combinație taste:
+LAction_Caption=Acțiune:
+LShortKeyParameter_Caption=Parametru:
+LUsedBy_Caption=Deja folosită de:
+actnOk_Caption=Aplică
+actnClose_Caption=Închide
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donații

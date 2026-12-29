@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Højre knap
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Midterste museknap
 CBUseEnableSound_Caption=Slå ikke lyden fra ved lydstyrkeændring
-LShortKeyName_Caption=Tastekombination:
 LBEventShortKey_Caption=Handling:
 XiShortKeys_Caption=Tastatur
 XiToolTip_Caption=Værktøjstip
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Tilføj
 actnDelHotKey_Caption=Slet
 SBAddHotKey_Caption=Tilføj
 SBDelHotKey_Caption=Slet
-LAction_Caption=Handling:
 actnVolume10_Caption=Lydstyrke 10%
 actnVolume20_Caption=Lydstyrke 20%
 actnVolume30_Caption=Lydstyrke 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD-vindue
 actnSetDefaultDevice_Caption=Angiv standardenhed
 actnDisableVolume2_Caption=Deaktiver Volume²
 actnSetVolumePercent_Caption=Angiv lydstyrke i procent
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Kopiér
 btnCopySite_Hint=Kopiér
 LEMail_Caption=E-mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Resterende tid
 actnCodePosition_Caption=%p - Position i procent
 actnCodePercent_Caption=%% - Procenttegn
 actnCodesClear_Caption=Ryd
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Rediger genvej
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Tastekombination:
+LAction_Caption=Handling:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Bruges allerede af:
+actnOk_Caption=Anvend
+actnClose_Caption=Luk
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donationer

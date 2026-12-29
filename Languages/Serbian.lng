@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Desno dugme
 CBScrollKey_Items[8]=Win taster
 CBScrollKey_Items[9]=Strednji taster miša
 CBUseEnableSound_Caption=Uključivanje zvuka pri promeni
-LShortKeyName_Caption=Kombinacija tastera:
 LBEventShortKey_Caption=Akcija:
 XiShortKeys_Caption=Tastatura
 XiToolTip_Caption=Balončić statusnog prostora
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Dodaj
 actnDelHotKey_Caption=Izbriši
 SBAddHotKey_Caption=Dodaj
 SBDelHotKey_Caption=Izbriši
-LAction_Caption=Akcija:
 actnVolume10_Caption=Zvuk 10%
 actnVolume20_Caption=Zvuk 20%
 actnVolume30_Caption=Zvuk 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Prozor OSD-a
 actnSetDefaultDevice_Caption=Postavi podrazumevani uređaj
 actnDisableVolume2_Caption=Onemogući Volume²
 actnSetVolumePercent_Caption=Postavi procenat jačine zvuka
-LShortKeyParameter_Caption=Parametar:
 SBCopyEmail_Hint=Kopiraj
 btnCopySite_Hint=Kopiraj
 LEMail_Caption=E-pošta:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Preostalo vreme
 actnCodePosition_Caption=%p - Položaj u procentima
 actnCodePercent_Caption=%% - Znak procenta
 actnCodesClear_Caption=Očisti
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Izmeni prečicu
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Kombinacija tastera:
+LAction_Caption=Akcija:
+LShortKeyParameter_Caption=Parametar:
+LUsedBy_Caption=Već koristi:
+actnOk_Caption=Primeni
+actnClose_Caption=Zatvori
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donacije

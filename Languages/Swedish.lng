@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Högerknapp
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Mitten musknapp
 CBUseEnableSound_Caption=Tystläge av vid ändrad volym
-LShortKeyName_Caption=Tangentkombination:
 LBEventShortKey_Caption=Åtgärd:
 XiShortKeys_Caption=Tangentbord
 XiToolTip_Caption=Verktygstips
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Lägg till
 actnDelHotKey_Caption=Ta bort
 SBAddHotKey_Caption=Lägg till
 SBDelHotKey_Caption=Ta bort
-LAction_Caption=Åtgärd:
 actnVolume10_Caption=Volym 10%
 actnVolume20_Caption=Volym 20%
 actnVolume30_Caption=Volym 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD-fönster
 actnSetDefaultDevice_Caption=Ange standardenhet
 actnDisableVolume2_Caption=Inaktivera Volume²
 actnSetVolumePercent_Caption=Ställ in volym i procent
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Kopiera
 btnCopySite_Hint=Kopiera
 LEMail_Caption=E-post:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Återstående tid
 actnCodePosition_Caption=%p - Position i procent
 actnCodePercent_Caption=%% - Procenttecken
 actnCodesClear_Caption=Rensa
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Redigera kortkommando
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Tangentkombination:
+LAction_Caption=Åtgärd:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Används redan av:
+actnOk_Caption=Verkställ
+actnClose_Caption=Stäng
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donationer

@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=მარჯვენა ღილაკი
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=თაგვის შუა ღილაკი
 CBUseEnableSound_Caption=დადუმების მოხსნა ხმის შეცვლისას
-LShortKeyName_Caption=კლავიშების კომბინაცია:
 LBEventShortKey_Caption=მოქმედება:
 XiShortKeys_Caption=კლავიატურა
 XiToolTip_Caption=მინიშნება
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=დამატება
 actnDelHotKey_Caption=წაშლა
 SBAddHotKey_Caption=დამატება
 SBDelHotKey_Caption=წაშლა
-LAction_Caption=მოქმედება:
 actnVolume10_Caption=ხმა 10%
 actnVolume20_Caption=ხმა 20%
 actnVolume30_Caption=ხმა 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD ფანჯარა
 actnSetDefaultDevice_Caption=ნაგულისხმევი მოწყობილობის დაყენება
 actnDisableVolume2_Caption=Volume²-ის გამორთვა
 actnSetVolumePercent_Caption=ხმის პროცენტის დაყენება
-LShortKeyParameter_Caption=პარამეტრი:
 SBCopyEmail_Hint=კოპირება
 btnCopySite_Hint=კოპირება
 LEMail_Caption=ელფოსტა:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - დარჩენილი დრო
 actnCodePosition_Caption=%p - პოზიცია პროცენტებში
 actnCodePercent_Caption=%% - პროცენტის ნიშანი
 actnCodesClear_Caption=გასუფთავება
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=მალსახმობის რედაქტირება
+FmShortcutEdit_FontName=Segoe UI
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=კლავიშების კომბინაცია:
+LAction_Caption=მოქმედება:
+LShortKeyParameter_Caption=პარამეტრი:
+LUsedBy_Caption=უკვე იყენებს:
+actnOk_Caption=გამოყენება
+actnClose_Caption=დახურვა
 
 [FmProjectHelp]
 FmProjectHelp_Caption=შემოწირულობები

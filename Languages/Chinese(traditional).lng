@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=滑鼠右鍵
 CBScrollKey_Items[8]=Windows鍵
 CBScrollKey_Items[9]=滑鼠中鍵
 CBUseEnableSound_Caption=改變音量時離開靜音狀態
-LShortKeyName_Caption=按鍵組合：
 LBEventShortKey_Caption=行為：
 XiShortKeys_Caption=鍵盤快速鍵
 XiToolTip_Caption=提示通知
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=增加
 actnDelHotKey_Caption=刪除
 SBAddHotKey_Caption=增加
 SBDelHotKey_Caption=刪除
-LAction_Caption=行為：
 actnVolume10_Caption=音量10％
 actnVolume20_Caption=音量20％
 actnVolume30_Caption=音量30％
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD視窗
 actnSetDefaultDevice_Caption=設置為預設裝置
 actnDisableVolume2_Caption=禁用Volume²
 actnSetVolumePercent_Caption=設置音量百分比
-LShortKeyParameter_Caption=參數:
 SBCopyEmail_Hint=複製
 btnCopySite_Hint=複製
 LEMail_Caption=E-mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - 剩餘時間
 actnCodePosition_Caption=%p - 位置百分比
 actnCodePercent_Caption=%% - 百分號
 actnCodesClear_Caption=清除
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=編輯快速鍵
+FmShortcutEdit_FontName=新細明體
+FmShortcutEdit_FontSize=10
+LShortKeyName_Caption=按鍵組合：
+LAction_Caption=行為：
+LShortKeyParameter_Caption=參數:
+LUsedBy_Caption=已被使用：
+actnOk_Caption=套用
+actnClose_Caption=關閉
 
 [FmProjectHelp]
 FmProjectHelp_Caption=贊助

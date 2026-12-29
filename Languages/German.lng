@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Rechte Taste
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Mittlere Maustaste
 CBUseEnableSound_Caption=Stumm bei Lautstärkeänderung
-LShortKeyName_Caption=Tastenkombinationen:
 LBEventShortKey_Caption=Aktion:
 XiShortKeys_Caption=Tastatur
 XiToolTip_Caption=System Tray Tooltip
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Hinzu.
 actnDelHotKey_Caption=Löschen
 SBAddHotKey_Caption=Hinzu.
 SBDelHotKey_Caption=Löschen
-LAction_Caption=Aktion:
 actnVolume10_Caption=Lautstärke 10%
 actnVolume20_Caption=Lautstärke 20%
 actnVolume30_Caption=Lautstärke 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD Fenster
 actnSetDefaultDevice_Caption=Setze Standard Gerät
 actnDisableVolume2_Caption=Deaktiviere Volume²
 actnSetVolumePercent_Caption=Setze Lautstärke (Prozent)
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Kopie
 btnCopySite_Hint=Kopie
 LEMail_Caption=E-Mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Verbleibende Zeit
 actnCodePosition_Caption=%p - Position in Prozent
 actnCodePercent_Caption=%% - Prozentzeichen
 actnCodesClear_Caption=Leeren
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Tastenkombination bearbeiten
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Tastenkombinationen:
+LAction_Caption=Aktion:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Bereits verwendet von:
+actnOk_Caption=Anwenden
+actnClose_Caption=Schliessen
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Spenden

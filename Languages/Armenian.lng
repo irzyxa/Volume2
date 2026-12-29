@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Աջ կոճակ
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Միջին կոճակ
 CBUseEnableSound_Caption=Միացնել ձայնը բարձրությունը կարգավորելու ժամանակ
-LShortKeyName_Caption=Ստեղների համակցություն
 LBEventShortKey_Caption=Իրադարձություններ
 XiShortKeys_Caption=Ստեղների համակցության ընտրություն
 XiToolTip_Caption=Հայտնվող պատուհան
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Ավելացնել
 actnDelHotKey_Caption=Ջնջել
 SBAddHotKey_Caption=Ավելացնել
 SBDelHotKey_Caption=Ջնջել
-LAction_Caption=Գործողություն
 actnVolume10_Caption=Ձայնի մակարդակը 10%
 actnVolume20_Caption=Ձայնի մակարդակը 20%
 actnVolume30_Caption=Ձայնի մակարդակը 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD պատուհան
 actnSetDefaultDevice_Caption=Սահմանել լռելյայն սարքը
 actnDisableVolume2_Caption=Անջատել Volume²-ը
 actnSetVolumePercent_Caption=Սահմանել ձայնի բարձրության տոկոսը
-LShortKeyParameter_Caption=Պարամետր՝
 SBCopyEmail_Hint=Պատճենել
 btnCopySite_Hint=Պատճենել
 LEMail_Caption=Էլփոստ՝
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Մնացած ժամանակ
 actnCodePosition_Caption=%p - Դիրքը տոկոսով
 actnCodePercent_Caption=%% - Տոկոսի նշան
 actnCodesClear_Caption=Մաքրել
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Փոփոխել ստեղների համակցությունը
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Ստեղների համակցություն
+LAction_Caption=Գործողություն
+LShortKeyParameter_Caption=Պարամետր՝
+LUsedBy_Caption=Արդեն օգտագործվում է՝
+actnOk_Caption=Կիրառել
+actnClose_Caption=Փակել
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Օգնել նախագծին

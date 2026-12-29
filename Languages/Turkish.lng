@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Sağ tuş
 CBScrollKey_Items[8]=Başlat
 CBScrollKey_Items[9]=Orta tuş
 CBUseEnableSound_Caption=Sessizdeyken ses değişiminde sesi aç
-LShortKeyName_Caption=Tuş kombinasyonları:
 LBEventShortKey_Caption=İşlev:
 XiShortKeys_Caption=Klavye
 XiToolTip_Caption=Fare ile üzerine gelince
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Ekle
 actnDelHotKey_Caption=Sil
 SBAddHotKey_Caption=Ekle
 SBDelHotKey_Caption=Sil
-LAction_Caption=İşlev:
 actnVolume10_Caption=Ses 10%
 actnVolume20_Caption=Ses 20%
 actnVolume30_Caption=Ses 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD Penceresi
 actnSetDefaultDevice_Caption=Varsayılan aygıtı seç
 actnDisableVolume2_Caption=Volume²'yi devre dışı bırak
 actnSetVolumePercent_Caption=Ses yüzdesini ayarla
-LShortKeyParameter_Caption=Değer:
 SBCopyEmail_Hint=Kopyala
 btnCopySite_Hint=Kopyala
 LEMail_Caption=EPosta:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Kalan süre
 actnCodePosition_Caption=%p - Yüzde olarak konum
 actnCodePercent_Caption=%% - Yüzde işareti
 actnCodesClear_Caption=Temizle
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Kısayolu düzenle
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Tuş kombinasyonları:
+LAction_Caption=İşlev:
+LShortKeyParameter_Caption=Değer:
+LUsedBy_Caption=Zaten kullanan:
+actnOk_Caption=Uygula
+actnClose_Caption=Kapat
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Destekler

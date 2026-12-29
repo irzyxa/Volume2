@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Oikea painike
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Hiiren keskipainike
 CBUseEnableSound_Caption=Poista mykistys äänenvoimakkuutta muutettaessa
-LShortKeyName_Caption=Näppäinyhdistelmä:
 LBEventShortKey_Caption=Toiminto:
 XiShortKeys_Caption=Näppäimistö
 XiToolTip_Caption=Vihje
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Lisää
 actnDelHotKey_Caption=Poista
 SBAddHotKey_Caption=Lisää
 SBDelHotKey_Caption=Poista
-LAction_Caption=Toiminto:
 actnVolume10_Caption=Äänenvoimakkuus 10 %
 actnVolume20_Caption=Äänenvoimakkuus 20 %
 actnVolume30_Caption=Äänenvoimakkuus 30 %
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD-ikkuna
 actnSetDefaultDevice_Caption=Aseta oletuslaite
 actnDisableVolume2_Caption=Poista Volume² käytöstä
 actnSetVolumePercent_Caption=Aseta äänenvoimakkuus prosentteina
-LShortKeyParameter_Caption=Parametri:
 SBCopyEmail_Hint=Kopioi
 btnCopySite_Hint=Kopioi
 LEMail_Caption=Sähköposti:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Jäljellä oleva aika
 actnCodePosition_Caption=%p - Sijainti prosentteina
 actnCodePercent_Caption=%% - Prosenttimerkki
 actnCodesClear_Caption=Tyhjennä
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Muokkaa pikanäppäintä
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Näppäinyhdistelmä:
+LAction_Caption=Toiminto:
+LShortKeyParameter_Caption=Parametri:
+LUsedBy_Caption=Jo käytössä:
+actnOk_Caption=Käytä
+actnClose_Caption=Sulje
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Lahjoitukset

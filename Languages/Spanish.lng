@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Boton derecho
 CBScrollKey_Items[8]=Tecla de windows
 CBScrollKey_Items[9]=Botón central
 CBUseEnableSound_Caption=Desactivar silencio cuando se cambie el volumen
-LShortKeyName_Caption=Combinacion de teclas:
 LBEventShortKey_Caption=Accion:
 XiShortKeys_Caption=Teclado
 XiToolTip_Caption=Dialogo emergente (tooltip)
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Añadir
 actnDelHotKey_Caption=Borrar
 SBAddHotKey_Caption=Añadir
 SBDelHotKey_Caption=Borrar
-LAction_Caption=Accion:
 actnVolume10_Caption=Volumen 10%
 actnVolume20_Caption=Volumen 20%
 actnVolume30_Caption=Volumen 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Ventana OSD
 actnSetDefaultDevice_Caption=Establecer dispositivo predeterminado
 actnDisableVolume2_Caption=Desactivar Volume²
 actnSetVolumePercent_Caption=Establecer porcentaje de volumen
-LShortKeyParameter_Caption=Parámetro:
 SBCopyEmail_Hint=Copiar
 btnCopySite_Hint=Copiar
 LEMail_Caption=Correo electrónico:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Tiempo restante
 actnCodePosition_Caption=%p - Posición en porcentaje
 actnCodePercent_Caption=%% - Signo de porcentaje
 actnCodesClear_Caption=Borrar
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Editar atajo
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Combinacion de teclas:
+LAction_Caption=Accion:
+LShortKeyParameter_Caption=Parámetro:
+LUsedBy_Caption=Ya lo usa:
+actnOk_Caption=Aplicar
+actnClose_Caption=Cerrar
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donaciones

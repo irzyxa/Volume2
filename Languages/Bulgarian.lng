@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Десен бутон
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Среден бутон на мишката
 CBUseEnableSound_Caption=Включване на звука при промяна на нивото
-LShortKeyName_Caption=Клавишна комбинация:
 LBEventShortKey_Caption=Действие:
 XiShortKeys_Caption=Клавиатура
 XiToolTip_Caption=Подсказка
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Добавяне
 actnDelHotKey_Caption=Премахване
 SBAddHotKey_Caption=Добавяне
 SBDelHotKey_Caption=Премахване
-LAction_Caption=Действие:
 actnVolume10_Caption=Сила на звука: 10%
 actnVolume20_Caption=Сила на звука: 20%
 actnVolume30_Caption=Сила на звука: 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Прозорец на OSD
 actnSetDefaultDevice_Caption=Задаване на устройство по подразбиране
 actnDisableVolume2_Caption=Деактивиране на Volume²
 actnSetVolumePercent_Caption=Задаване на сила на звука в проценти
-LShortKeyParameter_Caption=Параметър:
 SBCopyEmail_Hint=Копиране
 btnCopySite_Hint=Копиране
 LEMail_Caption=Имейл:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Оставащо време
 actnCodePosition_Caption=%p - Позиция в проценти
 actnCodePercent_Caption=%% - Знак за процент
 actnCodesClear_Caption=Изчистване
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Редактиране на клавишна комбинация
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Клавишна комбинация:
+LAction_Caption=Действие:
+LShortKeyParameter_Caption=Параметър:
+LUsedBy_Caption=Вече се използва от:
+actnOk_Caption=Прилагане
+actnClose_Caption=Затваряне
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Дарения

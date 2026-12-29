@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Tombol Kanan
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Tombol tengah mouse
 CBUseEnableSound_Caption=Menonaktifkan bisu saat perubahan suara
-LShortKeyName_Caption=Kombinasi Tombol:
 LBEventShortKey_Caption=Tindakan:
 XiShortKeys_Caption=Keyboard
 XiToolTip_Caption=Tooltip
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Tambah
 actnDelHotKey_Caption=Hapus
 SBAddHotKey_Caption=Tambah
 SBDelHotKey_Caption=Hapus
-LAction_Caption=Tindakan:
 actnVolume10_Caption=Volume 10%
 actnVolume20_Caption=Volume 20%
 actnVolume30_Caption=Volume 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Jendela OSD
 actnSetDefaultDevice_Caption=Mengatur Default Device
 actnDisableVolume2_Caption=Nonaktifkan Volume²
 actnSetVolumePercent_Caption=Mengatur persentase volume
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Salin
 btnCopySite_Hint=Salin
 LEMail_Caption=Email:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Sisa waktu
 actnCodePosition_Caption=%p - Posisi dalam persen
 actnCodePercent_Caption=%% - Tanda persen
 actnCodesClear_Caption=Bersihkan
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Ubah pintasan
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Kombinasi Tombol:
+LAction_Caption=Tindakan:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Sudah digunakan oleh:
+actnOk_Caption=Terapkan
+actnClose_Caption=Tutup
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donasi

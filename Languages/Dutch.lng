@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Rechtsklikken
 CBScrollKey_Items[8]=Start knop
 CBScrollKey_Items[9]=Middelste muisknop
 CBUseEnableSound_Caption=Dempen uitzetten bij veranderen van het volume
-LShortKeyName_Caption=Toets combinatie:
 LBEventShortKey_Caption=Actie:
 XiShortKeys_Caption=Toetsenbord
 XiToolTip_Caption=Knopinfo
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Toevoegen
 actnDelHotKey_Caption=Verwijderen
 SBAddHotKey_Caption=Toevoegen
 SBDelHotKey_Caption=Verwijderen
-LAction_Caption=Actie:
 actnVolume10_Caption=Volume 10%
 actnVolume20_Caption=Volume 20%
 actnVolume30_Caption=Volume 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD-venster
 actnSetDefaultDevice_Caption=Instellen standaard apparaat
 actnDisableVolume2_Caption=Uitzetten Volume²
 actnSetVolumePercent_Caption=Volume instellen procent
-LShortKeyParameter_Caption=Parameter:
 SBCopyEmail_Hint=Kopieer
 btnCopySite_Hint=Kopieer
 LEMail_Caption=E-mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Resterende tijd
 actnCodePosition_Caption=%p - Positie in procenten
 actnCodePercent_Caption=%% - Procentteken
 actnCodesClear_Caption=Wis
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Sneltoets bewerken
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Toets combinatie:
+LAction_Caption=Actie:
+LShortKeyParameter_Caption=Parameter:
+LUsedBy_Caption=Al in gebruik door:
+actnOk_Caption=Toepassen
+actnClose_Caption=Sluiten
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Donaties

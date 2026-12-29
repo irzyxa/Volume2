@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=ปุ่มขวา
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=ปุ่มกลางของเมาส์
 CBUseEnableSound_Caption=ยกเลิกปิดเสียงเมื่อปรับระดับเสียง
-LShortKeyName_Caption=คีย์ลัด:
 LBEventShortKey_Caption=การทำงาน:
 XiShortKeys_Caption=แป้นพิมพ์
 XiToolTip_Caption=คำแนะนำ
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=เพิ่ม
 actnDelHotKey_Caption=ลบ
 SBAddHotKey_Caption=เพิ่ม
 SBDelHotKey_Caption=ลบ
-LAction_Caption=การทำงาน:
 actnVolume10_Caption=ระดับเสียง 10%
 actnVolume20_Caption=ระดับเสียง 20%
 actnVolume30_Caption=ระดับเสียง 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=หน้าต่าง OSD
 actnSetDefaultDevice_Caption=ตั้งอุปกรณ์เริ่มต้น
 actnDisableVolume2_Caption=ปิดใช้งาน Volume²
 actnSetVolumePercent_Caption=ตั้งเปอร์เซ็นต์ระดับเสียง
-LShortKeyParameter_Caption=พารามิเตอร์:
 SBCopyEmail_Hint=คัดลอก
 btnCopySite_Hint=คัดลอก
 LEMail_Caption=อีเมล:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - เวลาที่เหลือ
 actnCodePosition_Caption=%p - ตำแหน่งเป็นเปอร์เซ็นต์
 actnCodePercent_Caption=%% - เครื่องหมายเปอร์เซ็นต์
 actnCodesClear_Caption=ล้าง
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=แก้ไขคีย์ลัด
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=10
+LShortKeyName_Caption=คีย์ลัด:
+LAction_Caption=การทำงาน:
+LShortKeyParameter_Caption=พารามิเตอร์:
+LUsedBy_Caption=ถูกใช้แล้วโดย:
+actnOk_Caption=นำไปใช้
+actnClose_Caption=ปิด
 
 [FmProjectHelp]
 FmProjectHelp_Caption=บริจาค

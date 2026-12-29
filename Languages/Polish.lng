@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Prawy przycisk
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Środkowy przycisk myszy
 CBUseEnableSound_Caption=Nie wyłączaj dźwięku przy zmianie głośności
-LShortKeyName_Caption=Kombinacja klawiszy:
 LBEventShortKey_Caption=Akcja:
 XiShortKeys_Caption=Klawiatura
 XiToolTip_Caption=Podpowiedź
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Dodaj
 actnDelHotKey_Caption=Usuń
 SBAddHotKey_Caption=Dodaj
 SBDelHotKey_Caption=Usuń
-LAction_Caption=Akcja:
 actnVolume10_Caption=Głośność 10%
 actnVolume20_Caption=Głośność 20%
 actnVolume30_Caption=Głośność 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Okno OSD
 actnSetDefaultDevice_Caption=Ustaw urządzenie domyślne
 actnDisableVolume2_Caption=Wyłącz Volume²
 actnSetVolumePercent_Caption=Ustaw głośność w procentach
-LShortKeyParameter_Caption=Parametr:
 SBCopyEmail_Hint=Kopiuj
 btnCopySite_Hint=Kopiuj
 LEMail_Caption=E mail:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Pozostały czas
 actnCodePosition_Caption=%p - Pozycja w procentach
 actnCodePercent_Caption=%% - Znak procenta
 actnCodesClear_Caption=Wyczyść
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Edycja skrótu
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Kombinacja klawiszy:
+LAction_Caption=Akcja:
+LShortKeyParameter_Caption=Parametr:
+LUsedBy_Caption=Już używany przez:
+actnOk_Caption=Zastosuj
+actnClose_Caption=Zamknij
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Darowizna

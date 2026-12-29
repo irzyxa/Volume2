@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Права кнопка
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Середня кнопка
 CBUseEnableSound_Caption=Включати звук при зміні гучності
-LShortKeyName_Caption=Комбінація клавіш:
 LBEventShortKey_Caption=Подія:
 XiShortKeys_Caption=Вибір гарячих клавіш
 XiToolTip_Caption=Спливаюча підказка
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Додати
 actnDelHotKey_Caption=Видалити
 SBAddHotKey_Caption=Додати
 SBDelHotKey_Caption=Видалити
-LAction_Caption=Дія:
 actnVolume10_Caption=Гучність 10%
 actnVolume20_Caption=Гучність 20%
 actnVolume30_Caption=Гучність 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Екраним  індикатором
 actnSetDefaultDevice_Caption=Пристрій за замовчуванням
 actnDisableVolume2_Caption=Вимкнути Volume²
 actnSetVolumePercent_Caption=Встановити % гучності
-LShortKeyParameter_Caption=Параметр:
 SBCopyEmail_Hint=Копіювати
 btnCopySite_Hint=Копіювати
 LEMail_Caption=Електронна пошта:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Залишок часу
 actnCodePosition_Caption=%p - Позиція у відсотках
 actnCodePercent_Caption=%% - Знак відсотка
 actnCodesClear_Caption=Очистити
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Змінити гарячу клавішу
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Комбінація клавіш:
+LAction_Caption=Дія:
+LShortKeyParameter_Caption=Параметр:
+LUsedBy_Caption=Вже використовується:
+actnOk_Caption=Застосувати
+actnClose_Caption=Закрити
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Допомога проекту

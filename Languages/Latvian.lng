@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Labā poga
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Vidējais taustiņš
 CBUseEnableSound_Caption=Ieslēgt skaņu mainoties skaļumam
-LShortKeyName_Caption=Taustiņu kombinācija:
 LBEventShortKey_Caption=Darbības:
 XiShortKeys_Caption=Karsto taustiņu izvēle
 XiToolTip_Caption=Iznirstošā palīdzība
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Pievienot
 actnDelHotKey_Caption=Aizvākt
 SBAddHotKey_Caption=Pievienot
 SBDelHotKey_Caption=Aizvākt
-LAction_Caption=Darbība:
 actnVolume10_Caption=Skaļums 10%
 actnVolume20_Caption=Skaļums 20%
 actnVolume30_Caption=Skaļums 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD logs
 actnSetDefaultDevice_Caption=Iestatīt noklusējuma iekārtu
 actnDisableVolume2_Caption=Atspējot Volume²
 actnSetVolumePercent_Caption=Iestatīt skaļuma procentus
-LShortKeyParameter_Caption=Parametrs:
 SBCopyEmail_Hint=Kopēt
 btnCopySite_Hint=Kopēt
 LEMail_Caption=E-pasts:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Atlikušais laiks
 actnCodePosition_Caption=%p - Pozīcija procentos
 actnCodePercent_Caption=%% - Procenta zīme
 actnCodesClear_Caption=Notīrīt
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Izmainīt karsto taustiņu
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Taustiņu kombinācija:
+LAction_Caption=Darbība:
+LShortKeyParameter_Caption=Parametrs:
+LUsedBy_Caption=Jau izmanto:
+actnOk_Caption=Lietot
+actnClose_Caption=Aizvērt
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Palīdzība projektam

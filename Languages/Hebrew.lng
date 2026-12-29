@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=לחצן ימני
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=לחצן העכבר האמצעי
 CBUseEnableSound_Caption=ביטול השתקה בעת שינוי עוצמת הקול
-LShortKeyName_Caption=צירוף מקשים:
 LBEventShortKey_Caption=פעולה:
 XiShortKeys_Caption=מקלדת
 XiToolTip_Caption=תיאור כלי
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=הוסף
 actnDelHotKey_Caption=מחק
 SBAddHotKey_Caption=הוסף
 SBDelHotKey_Caption=מחק
-LAction_Caption=פעולה:
 actnVolume10_Caption=עוצמת קול 10%
 actnVolume20_Caption=עוצמת קול 20%
 actnVolume30_Caption=עוצמת קול 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=חלון OSD
 actnSetDefaultDevice_Caption=הגדר התקן ברירת מחדל
 actnDisableVolume2_Caption=השבת את Volume²
 actnSetVolumePercent_Caption=הגדר אחוז עוצמת קול
-LShortKeyParameter_Caption=פרמטר:
 SBCopyEmail_Hint=העתק
 btnCopySite_Hint=העתק
 LEMail_Caption=דואר אלקטרוני:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - זמן שנותר
 actnCodePosition_Caption=%p - מיקום באחוזים
 actnCodePercent_Caption=%% - סימן אחוז
 actnCodesClear_Caption=נקה
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=ערוך קיצור מקשים
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=צירוף מקשים:
+LAction_Caption=פעולה:
+LShortKeyParameter_Caption=פרמטר:
+LUsedBy_Caption=כבר בשימוש על ידי:
+actnOk_Caption=החל
+actnClose_Caption=סגור
 
 [FmProjectHelp]
 FmProjectHelp_Caption=תרומות

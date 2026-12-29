@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=Δεξί πλήκτρο
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=Μεσαίο πλήκτρο ποντικιού
 CBUseEnableSound_Caption=Κατάργηση σίγασης κατά την αλλαγή του ήχου
-LShortKeyName_Caption=Συντόμευση πλήκτρων:
 LBEventShortKey_Caption=Ενέργεια:
 XiShortKeys_Caption=Επιλογή πλήκτρων συντόμευσης
 XiToolTip_Caption=Αναδυόμενες συμβουλές
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=Προσθήκη
 actnDelHotKey_Caption=Διαγραφή
 SBAddHotKey_Caption=Προσθήκη
 SBDelHotKey_Caption=Διαγραφή
-LAction_Caption=Ενέργεια:
 actnVolume10_Caption=Ένταση 10%
 actnVolume20_Caption=Ένταση 20%
 actnVolume30_Caption=Ένταση 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=Παράθυρο OSD
 actnSetDefaultDevice_Caption=Συσκευή αναπαραγωγής
 actnDisableVolume2_Caption=Απενεργοποίηση Volume²
 actnSetVolumePercent_Caption=Ορισμός ποσοστού έντασης
-LShortKeyParameter_Caption=Παράμετρος:
 SBCopyEmail_Hint=Αντιγραφή
 btnCopySite_Hint=Αντιγραφή
 LEMail_Caption=Email:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - Υπολειπόμενος χρόνος
 actnCodePosition_Caption=%p - Θέση σε ποσοστό
 actnCodePercent_Caption=%% - Σύμβολο ποσοστού
 actnCodesClear_Caption=Εκκαθάριση
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=Επεξεργασία συντόμευσης
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=Συντόμευση πλήκτρων:
+LAction_Caption=Ενέργεια:
+LShortKeyParameter_Caption=Παράμετρος:
+LUsedBy_Caption=Χρησιμοποιείται ήδη από:
+actnOk_Caption=Εφαρμογή
+actnClose_Caption=Κλείσιμο
 
 [FmProjectHelp]
 FmProjectHelp_Caption=Δωρεές

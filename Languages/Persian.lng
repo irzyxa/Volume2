@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=کلید راست
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=کلید وسط ماوس
 CBUseEnableSound_Caption=رفع حالت بیصدا با تغییر ولوم
-LShortKeyName_Caption=کلیدهای ترکیبی:
 LBEventShortKey_Caption=فعال:
 XiShortKeys_Caption=کیبرد
 XiToolTip_Caption=راهنمای ابزار
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=افزودن
 actnDelHotKey_Caption=حذف کردن
 SBAddHotKey_Caption=افزودن
 SBDelHotKey_Caption=حذف کردن
-LAction_Caption=اقدام:
 actnVolume10_Caption=10% ولوم
 actnVolume20_Caption=20% ولوم
 actnVolume30_Caption=30% ولوم
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=OSD پنجره
 actnSetDefaultDevice_Caption=تنظیم دستگاه پیش فرض
 actnDisableVolume2_Caption=Volumeغیر فعال کردن ²
 actnSetVolumePercent_Caption=تنظیم درصد ولوم
-LShortKeyParameter_Caption=مقادیر:
 SBCopyEmail_Hint=کپی
 btnCopySite_Hint=کپی
 LEMail_Caption=ایمیل:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - زمان باقی‌مانده
 actnCodePosition_Caption=%p - موقعیت به درصد
 actnCodePercent_Caption=%% - علامت درصد
 actnCodesClear_Caption=پاک کردن
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=ویرایش میانبر
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=کلیدهای ترکیبی:
+LAction_Caption=اقدام:
+LShortKeyParameter_Caption=مقادیر:
+LUsedBy_Caption=در حال استفاده توسط:
+actnOk_Caption=اعمال کردن
+actnClose_Caption=بستن
 
 [FmProjectHelp]
 FmProjectHelp_Caption=همیاری

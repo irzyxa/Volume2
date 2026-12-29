@@ -36,7 +36,6 @@ CBScrollKey_Items[7]=الزر الأيسر
 CBScrollKey_Items[8]=Win
 CBScrollKey_Items[9]=زر الفأرة الأوسط
 CBUseEnableSound_Caption=إيقاف الكتم عند تغيير الحجم
-LShortKeyName_Caption=تركيبة المفاتيح:
 LBEventShortKey_Caption=الإجراء:
 XiShortKeys_Caption=لوحة المفاتيح
 XiToolTip_Caption=تلميحات الأدوات
@@ -145,7 +144,6 @@ actnAddHotKey_Caption=إضافة
 actnDelHotKey_Caption=حذف
 SBAddHotKey_Caption=إضافة
 SBDelHotKey_Caption=حذف
-LAction_Caption=الإجراء:
 actnVolume10_Caption=حجم 10%
 actnVolume20_Caption=حجم 20%
 actnVolume30_Caption=حجم 30%
@@ -308,7 +306,6 @@ CBScrollObject_Items[6]=نافذة OSD
 actnSetDefaultDevice_Caption=تعيين الجهاز الافتراضي
 actnDisableVolume2_Caption=تعطيل Volume²
 actnSetVolumePercent_Caption=تعيين نسبة مستوى الصوت
-LShortKeyParameter_Caption=المعامل:
 SBCopyEmail_Hint=نسخ
 btnCopySite_Hint=نسخ
 LEMail_Caption=البريد الإلكتروني:
@@ -656,6 +653,17 @@ actnCodeRemaining_Caption=%r - الوقت المتبقي
 actnCodePosition_Caption=%p - الموضع بالنسبة المئوية
 actnCodePercent_Caption=%% - علامة النسبة المئوية
 actnCodesClear_Caption=مسح
+
+[FmShortcutEdit]
+FmShortcutEdit_Caption=تحرير الاختصار
+FmShortcutEdit_FontName=Tahoma
+FmShortcutEdit_FontSize=8
+LShortKeyName_Caption=تركيبة المفاتيح:
+LAction_Caption=الإجراء:
+LShortKeyParameter_Caption=المعامل:
+LUsedBy_Caption=مستخدم بالفعل من قبل:
+actnOk_Caption=تطبيق
+actnClose_Caption=إغلاق
 
 [FmProjectHelp]
 FmProjectHelp_Caption=التبرعات
