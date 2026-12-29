@@ -38,9 +38,9 @@
       <Units1 X="-1" Y="-1"/>
       <Units2 X="-1" Y="-1"/>
     </DigitalMeter>
-    <PeakMeter Enable="true" LayerIndex="0" Colorize="false" Style="MONO" Orientation="HORIZONTAL" Max="100">
+    <PeakMeter Enable="true" LayerIndex="0" Colorize="false" Style="STEREO" Orientation="HORIZONTAL" Max="100">
       <LeftChannel X="64" Y="53" Inverse="false"/>
-      <RightChannel X="0" Y="0" Inverse="false"/>
+      <RightChannel X="64" Y="54" Inverse="false"/>
     </PeakMeter>
     <Text Enable="true" X="10" Y="23" Format="%DF" FormatMute="%DF" Alignment="0" HideOnMute="false" LayerIndex="-1">
       <Font Size="16" Color="#FFFFFFFF" ColorMute="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>

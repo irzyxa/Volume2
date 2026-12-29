@@ -25,8 +25,8 @@
     <MeterMuteEffect Enable="false" LayerIndex="0" X="0" Y="0" Colorize="true"/>
     <AppIcon Enable="false" LayerIndex="0" X="0" Y="0" Size="0" HideOnMute="false"/>
     <PeakMeter Enable="true" LayerIndex="1" Colorize="false" Style="STEREO" Orientation="HORIZONTAL" Max="22">
-      <LeftChannel X="76" Y="23" Inverse="false"/>
-      <RightChannel X="76" Y="36" Inverse="false"/>
+      <LeftChannel X="76" Y="22" Inverse="false"/>
+      <RightChannel X="76" Y="37" Inverse="false"/>
     </PeakMeter>
     <Text Enable="false" X="0" Y="0" Format="%d%%" FormatMute="%d%%" Alignment="1" HideOnMute="false" LayerIndex="-1">
       <Font Size="0" Color="#FFFFFFFF" ColorMute="#FFFFFFFF" Name="" Bold="false" Italic="false"/>

@@ -19,7 +19,7 @@
     <!--Value format: #AARRGGBB. -1 - Use system color-->
     <ColorizationColor>-1</ColorizationColor>
     <Background Colorize="true"/>
-    <Meter X="63" Y="58" Orientation="BITMOVERIGHT" Min="0" Max="225" HideOnMute="false" Colorize="true">
+    <Meter X="63" Y="59" Orientation="BITMOVERIGHT" Min="0" Max="225" HideOnMute="false" Colorize="true">
       <Click Grow="2"/>
     </Meter>
     <MeterMute X="0" Y="0" Orientation="HORIZONTAL" Min="0" Max="0" Colorize="true"/>
@@ -40,7 +40,7 @@
     </DigitalMeter>
     <PeakMeter Enable="true" LayerIndex="0" Colorize="true" Style="STEREO" Orientation="HORIZONTAL" Max="100">
       <LeftChannel X="64" Y="69" Inverse="false"/>
-      <RightChannel X="64" Y="71" Inverse="false"/>
+      <RightChannel X="64" Y="70" Inverse="false"/>
     </PeakMeter>
     <Text Enable="true" X="10" Y="25" Format="%D" FormatMute="%D" Alignment="0" HideOnMute="false" LayerIndex="-1">
       <Font Size="16" Color="#FFFFFFFF" ColorMute="#FFFFFFFF" Name="Segoe UI" Bold="false" Italic="false"/>
