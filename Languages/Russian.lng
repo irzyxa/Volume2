@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Экранным индикатором
 actnSetDefaultDevice_Caption=Устройство по умолчанию
 actnDisableVolume2_Caption=Отключить Volume²
 actnSetVolumePercent_Caption=Установить % громкости
+actnSetAltVolumePercent_Caption=Установить % громкости (альтернативное устройство)
+actnSetAppVolumePercent_Caption=Установить % громкости (приложение)
 SBCopyEmail_Hint=Копировать
 btnCopySite_Hint=Копировать
 LEMail_Caption=Электронная почта:
@@ -492,6 +494,7 @@ Label_MainDisplay=Основной монитор
 Label_MixerOutputDevice=Устройство вывода
 Label_MixerResetPosition=Сбросить положение
 Label_MixerSnapToEdges=Прилипать к краям
+Label_FromControl=От регулятора
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Список приложений

@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD langas
 actnSetDefaultDevice_Caption=Nustatyti numatytąjį įrenginį
 actnDisableVolume2_Caption=Išjungti Volume²
 actnSetVolumePercent_Caption=Nustatyti garsumo procentą
+actnSetAltVolumePercent_Caption=Nustatyti garsumo procentą (alternatyvus įrenginys)
+actnSetAppVolumePercent_Caption=Nustatyti garsumo procentą (programa)
 SBCopyEmail_Hint=Kopijuoti
 btnCopySite_Hint=Kopijuoti
 LEMail_Caption=El. paštas:
@@ -492,6 +494,7 @@ Label_MainDisplay=Pagrindinis ekranas
 Label_MixerOutputDevice=Išvesties įrenginys
 Label_MixerResetPosition=Atstatyti padėtį
 Label_MixerSnapToEdges=Prilipti prie kraštų
+Label_FromControl=Iš valdiklio
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programų sąrašas

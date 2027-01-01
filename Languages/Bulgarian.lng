@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Прозорец на OSD
 actnSetDefaultDevice_Caption=Задаване на устройство по подразбиране
 actnDisableVolume2_Caption=Деактивиране на Volume²
 actnSetVolumePercent_Caption=Задаване на сила на звука в проценти
+actnSetAltVolumePercent_Caption=Задаване на сила на звука в проценти (алтернативно устройство)
+actnSetAppVolumePercent_Caption=Задаване на сила на звука в проценти (приложение)
 SBCopyEmail_Hint=Копиране
 btnCopySite_Hint=Копиране
 LEMail_Caption=Имейл:
@@ -492,6 +494,7 @@ Label_MainDisplay=Основен дисплей
 Label_MixerOutputDevice=Изходно устройство
 Label_MixerResetPosition=Нулиране на позицията
 Label_MixerSnapToEdges=Залепване към краищата
+Label_FromControl=От регулатора
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Списък с приложения

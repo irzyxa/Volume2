@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Finestra OSD
 actnSetDefaultDevice_Caption=Imposta dispositivo predefinito
 actnDisableVolume2_Caption=Disattiva Volume²
 actnSetVolumePercent_Caption=Imposta percentuale volume
+actnSetAltVolumePercent_Caption=Imposta percentuale volume (dispositivo alternativo)
+actnSetAppVolumePercent_Caption=Imposta percentuale volume (applicazione)
 SBCopyEmail_Hint=Copia
 btnCopySite_Hint=Copia
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Schermo principale
 Label_MixerOutputDevice=Dispositivo di output
 Label_MixerResetPosition=Reimposta posizione
 Label_MixerSnapToEdges=Aggancia ai bordi
+Label_FromControl=Dal controllo
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Elenco delle applicazioni

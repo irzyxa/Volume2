@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Fenêtre OSD
 actnSetDefaultDevice_Caption=Définir les périphériques par défaut
 actnDisableVolume2_Caption=Désactiver Volume²
 actnSetVolumePercent_Caption=Configurer le volume à
+actnSetAltVolumePercent_Caption=Configurer le volume à (alternatif)
+actnSetAppVolumePercent_Caption=Configurer le volume à (application)
 SBCopyEmail_Hint=Copier
 btnCopySite_Hint=Copier
 LEMail_Caption=EMail :
@@ -492,6 +494,7 @@ Label_MainDisplay=Moniteur principal
 Label_MixerOutputDevice=Périphérique de sortie
 Label_MixerResetPosition=Réinitialiser la position
 Label_MixerSnapToEdges=Aimanter aux bords
+Label_FromControl=Selon la commande
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste des exceptions

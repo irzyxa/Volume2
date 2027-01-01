@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Janela OSD
 actnSetDefaultDevice_Caption=Definir dispositivo predefinido
 actnDisableVolume2_Caption=Desativar o Volume²
 actnSetVolumePercent_Caption=Definir percentagem do volume
+actnSetAltVolumePercent_Caption=Definir percentagem do volume (dispositivo alternativo)
+actnSetAppVolumePercent_Caption=Definir percentagem do volume (aplicação)
 SBCopyEmail_Hint=Copiar
 btnCopySite_Hint=Copiar
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Ecrã principal
 Label_MixerOutputDevice=Dispositivo de saída
 Label_MixerResetPosition=Repor posição
 Label_MixerSnapToEdges=Ajustar às margens
+Label_FromControl=Do controlo
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=lista de apêndices

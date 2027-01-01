@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD-fönster
 actnSetDefaultDevice_Caption=Ange standardenhet
 actnDisableVolume2_Caption=Inaktivera Volume²
 actnSetVolumePercent_Caption=Ställ in volym i procent
+actnSetAltVolumePercent_Caption=Ställ in volym i procent (alternativ enhet)
+actnSetAppVolumePercent_Caption=Ställ in volym i procent (program)
 SBCopyEmail_Hint=Kopiera
 btnCopySite_Hint=Kopiera
 LEMail_Caption=E-post:
@@ -492,6 +494,7 @@ Label_MainDisplay=Huvudskärm
 Label_MixerOutputDevice=Utdataenhet
 Label_MixerResetPosition=Återställ position
 Label_MixerSnapToEdges=Fäst vid kanter
+Label_FromControl=Från reglaget
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista över applikationer

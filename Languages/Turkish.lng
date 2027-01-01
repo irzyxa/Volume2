@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD Penceresi
 actnSetDefaultDevice_Caption=Varsayılan aygıtı seç
 actnDisableVolume2_Caption=Volume²'yi devre dışı bırak
 actnSetVolumePercent_Caption=Ses yüzdesini ayarla
+actnSetAltVolumePercent_Caption=Ses yüzdesini ayarla (Alternatif aygıt)
+actnSetAppVolumePercent_Caption=Ses yüzdesini ayarla (uygulama)
 SBCopyEmail_Hint=Kopyala
 btnCopySite_Hint=Kopyala
 LEMail_Caption=EPosta:
@@ -492,6 +494,7 @@ Label_MainDisplay=Ana ekran
 Label_MixerOutputDevice=Çıkış aygıtı
 Label_MixerResetPosition=Konumu sıfırla
 Label_MixerSnapToEdges=Kenarlara yapış
+Label_FromControl=Denetimden
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Uygulama listesi

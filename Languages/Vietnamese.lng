@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Cửa sổ OSD
 actnSetDefaultDevice_Caption=Thiết lập thiết bị âm thanh mặc định
 actnDisableVolume2_Caption=Vô hiệu Volume²
 actnSetVolumePercent_Caption=Thiết lập phần trăm âm lượng
+actnSetAltVolumePercent_Caption=Thiết lập phần trăm âm lượng (thiết bị dự phòng)
+actnSetAppVolumePercent_Caption=Thiết lập phần trăm âm lượng (ứng dụng)
 SBCopyEmail_Hint=Sao chép
 btnCopySite_Hint=Sao chép
 LEMail_Caption=Thư điện tử:
@@ -492,6 +494,7 @@ Label_MainDisplay=Màn hình chính
 Label_MixerOutputDevice=Thiết bị đầu ra
 Label_MixerResetPosition=Đặt lại vị trí
 Label_MixerSnapToEdges=Bắt dính vào cạnh
+Label_FromControl=Từ bộ điều khiển
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Danh sách các ứng dụng

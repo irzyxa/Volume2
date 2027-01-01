@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Okno OSD
 actnSetDefaultDevice_Caption=Ustaw urządzenie domyślne
 actnDisableVolume2_Caption=Wyłącz Volume²
 actnSetVolumePercent_Caption=Ustaw głośność w procentach
+actnSetAltVolumePercent_Caption=Ustaw głośność w procentach (alternatywne urządzenie)
+actnSetAppVolumePercent_Caption=Ustaw głośność w procentach (aplikacja)
 SBCopyEmail_Hint=Kopiuj
 btnCopySite_Hint=Kopiuj
 LEMail_Caption=E mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Główny ekran
 Label_MixerOutputDevice=Urządzenie wyjściowe
 Label_MixerResetPosition=Zresetuj pozycję
 Label_MixerSnapToEdges=Przyciągaj do krawędzi
+Label_FromControl=Z regulatora
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacji

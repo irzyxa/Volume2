@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD پنجره
 actnSetDefaultDevice_Caption=تنظیم دستگاه پیش فرض
 actnDisableVolume2_Caption=Volumeغیر فعال کردن ²
 actnSetVolumePercent_Caption=تنظیم درصد ولوم
+actnSetAltVolumePercent_Caption=تنظیم درصد ولوم (دستگاه جایگزین)
+actnSetAppVolumePercent_Caption=تنظیم درصد ولوم (برنامه)
 SBCopyEmail_Hint=کپی
 btnCopySite_Hint=کپی
 LEMail_Caption=ایمیل:
@@ -492,6 +494,7 @@ Label_MainDisplay=نمایشگر اصلی
 Label_MixerOutputDevice=دستگاه خروجی
 Label_MixerResetPosition=بازنشانی موقعیت
 Label_MixerSnapToEdges=چسبیدن به لبه‌ها
+Label_FromControl=از کنترلر
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=فهرست برنامه ها

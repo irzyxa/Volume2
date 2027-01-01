@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Okno OSD
 actnSetDefaultDevice_Caption=Nastavi privzeto napravo
 actnDisableVolume2_Caption=Disable Volume2
 actnSetVolumePercent_Caption=Nastavi odstotek glasnosti
+actnSetAltVolumePercent_Caption=Nastavi odstotek glasnosti (alternativna naprava)
+actnSetAppVolumePercent_Caption=Nastavi odstotek glasnosti (aplikacija)
 SBCopyEmail_Hint=Kopiraj
 btnCopySite_Hint=Kopiraj
 LEMail_Caption=E-pošta:
@@ -492,6 +494,7 @@ Label_MainDisplay=Glavni zaslon
 Label_MixerOutputDevice=Izhodna naprava
 Label_MixerResetPosition=Ponastavi položaj
 Label_MixerSnapToEdges=Pripni na robove
+Label_FromControl=Z regulatorja
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacij

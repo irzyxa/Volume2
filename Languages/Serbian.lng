@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Prozor OSD-a
 actnSetDefaultDevice_Caption=Postavi podrazumevani uređaj
 actnDisableVolume2_Caption=Onemogući Volume²
 actnSetVolumePercent_Caption=Postavi procenat jačine zvuka
+actnSetAltVolumePercent_Caption=Postavi procenat jačine zvuka (alternativni uređaj)
+actnSetAppVolumePercent_Caption=Postavi procenat jačine zvuka (aplikacija)
 SBCopyEmail_Hint=Kopiraj
 btnCopySite_Hint=Kopiraj
 LEMail_Caption=E-pošta:
@@ -492,6 +494,7 @@ Label_MainDisplay=Glavni ekran
 Label_MixerOutputDevice=Izlazni uređaj
 Label_MixerResetPosition=Resetuj položaj
 Label_MixerSnapToEdges=Prilepi uz ivice
+Label_FromControl=Sa kontrole
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lista aplikacija

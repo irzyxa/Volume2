@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD-venster
 actnSetDefaultDevice_Caption=Instellen standaard apparaat
 actnDisableVolume2_Caption=Uitzetten Volume²
 actnSetVolumePercent_Caption=Volume instellen procent
+actnSetAltVolumePercent_Caption=Volume instellen procent (ander apparaat)
+actnSetAppVolumePercent_Caption=Volume instellen procent (toepassing)
 SBCopyEmail_Hint=Kopieer
 btnCopySite_Hint=Kopieer
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Hoofdscherm
 Label_MixerOutputDevice=Uitvoerapparaat
 Label_MixerResetPosition=Positie herstellen
 Label_MixerSnapToEdges=Uitlijnen op randen
+Label_FromControl=Van de regelaar
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Lijst van toepassingen

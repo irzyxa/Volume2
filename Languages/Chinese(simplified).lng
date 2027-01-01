@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD 窗口
 actnSetDefaultDevice_Caption=设置默认设备
 actnDisableVolume2_Caption=禁用 Volume²
 actnSetVolumePercent_Caption=一键音量（0-100）
+actnSetAltVolumePercent_Caption=一键音量（0-100）（非默认音频设备）
+actnSetAppVolumePercent_Caption=一键音量（0-100）（应用程序）
 SBCopyEmail_Hint=复制
 btnCopySite_Hint=复制
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=主显示器
 Label_MixerOutputDevice=输出设备
 Label_MixerResetPosition=重置位置
 Label_MixerSnapToEdges=吸附到边缘
+Label_FromControl=由控制器决定
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=应用程序列表

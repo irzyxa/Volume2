@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD-vindu
 actnSetDefaultDevice_Caption=Angi standardenhet
 actnDisableVolume2_Caption=Deaktiver Volume²
 actnSetVolumePercent_Caption=Angi volumprosent
+actnSetAltVolumePercent_Caption=Angi volumprosent (alternativ enhet)
+actnSetAppVolumePercent_Caption=Angi volumprosent (program)
 SBCopyEmail_Hint=Kopier
 btnCopySite_Hint=Kopier
 LEMail_Caption=E-post:
@@ -492,6 +494,7 @@ Label_MainDisplay=Hovedskjerm
 Label_MixerOutputDevice=Utgangsenhet
 Label_MixerResetPosition=Tilbakestill posisjon
 Label_MixerSnapToEdges=Fest til kantene
+Label_FromControl=Fra kontrollen
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste over programmer

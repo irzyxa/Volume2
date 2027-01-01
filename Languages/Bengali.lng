@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD উইন্ডো
 actnSetDefaultDevice_Caption=ডিফল্ট ডিভাইস নির্ধারণ করুন
 actnDisableVolume2_Caption=Volume² নিষ্ক্রিয় করুন
 actnSetVolumePercent_Caption=ভলিউমের শতাংশ নির্ধারণ করুন
+actnSetAltVolumePercent_Caption=ভলিউমের শতাংশ নির্ধারণ করুন (বিকল্প ডিভাইস)
+actnSetAppVolumePercent_Caption=ভলিউমের শতাংশ নির্ধারণ করুন (অ্যাপ্লিকেশন)
 SBCopyEmail_Hint=কপি
 btnCopySite_Hint=কপি
 LEMail_Caption=ইমেইল:
@@ -492,6 +494,7 @@ Label_MainDisplay=প্রধান ডিসপ্লে
 Label_MixerOutputDevice=আউটপুট ডিভাইস
 Label_MixerResetPosition=অবস্থান রিসেট করুন
 Label_MixerSnapToEdges=প্রান্তে স্ন্যাপ করুন
+Label_FromControl=নিয়ন্ত্রক থেকে
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=অ্যাপ্লিকেশনের তালিকা

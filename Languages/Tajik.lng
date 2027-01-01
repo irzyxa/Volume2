@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Нишондиҳандаи экран
 actnSetDefaultDevice_Caption=Дастгоҳи аслӣ
 actnDisableVolume2_Caption=Volume²-ро хомӯш кунед
 actnSetVolumePercent_Caption=Танзими % ҳаҷми садо
+actnSetAltVolumePercent_Caption=Танзими % ҳаҷми садо (дастгоҳи алтернативӣ)
+actnSetAppVolumePercent_Caption=Танзими % ҳаҷми садо (барнома)
 SBCopyEmail_Hint=Нусхабардорӣ
 btnCopySite_Hint=Нусхабардорӣ
 LEMail_Caption=Почтаи электронӣ:
@@ -492,6 +494,7 @@ Label_MainDisplay=Монитори асосӣ
 Label_MixerOutputDevice=Дастгоҳи баромад
 Label_MixerResetPosition=Барқарор кардани мавқеъ
 Label_MixerSnapToEdges=Часпидан ба кунҷҳо
+Label_FromControl=Аз танзимгар
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Рӯйхати барномаҳо

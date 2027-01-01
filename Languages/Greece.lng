@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Παράθυρο OSD
 actnSetDefaultDevice_Caption=Συσκευή αναπαραγωγής
 actnDisableVolume2_Caption=Απενεργοποίηση Volume²
 actnSetVolumePercent_Caption=Ορισμός ποσοστού έντασης
+actnSetAltVolumePercent_Caption=Ορισμός ποσοστού έντασης (εναλλακτική συσκευή)
+actnSetAppVolumePercent_Caption=Ορισμός ποσοστού έντασης (εφαρμογή)
 SBCopyEmail_Hint=Αντιγραφή
 btnCopySite_Hint=Αντιγραφή
 LEMail_Caption=Email:
@@ -492,6 +494,7 @@ Label_MainDisplay=Κύρια οθόνη
 Label_MixerOutputDevice=Συσκευή εξόδου
 Label_MixerResetPosition=Επαναφορά θέσης
 Label_MixerSnapToEdges=Προσκόλληση στις άκρες
+Label_FromControl=Από το χειριστήριο
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Κατάλογος των προσαρτημάτων

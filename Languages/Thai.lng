@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=หน้าต่าง OSD
 actnSetDefaultDevice_Caption=ตั้งอุปกรณ์เริ่มต้น
 actnDisableVolume2_Caption=ปิดใช้งาน Volume²
 actnSetVolumePercent_Caption=ตั้งเปอร์เซ็นต์ระดับเสียง
+actnSetAltVolumePercent_Caption=ตั้งเปอร์เซ็นต์ระดับเสียง (อุปกรณ์สำรอง)
+actnSetAppVolumePercent_Caption=ตั้งเปอร์เซ็นต์ระดับเสียง (แอปพลิเคชัน)
 SBCopyEmail_Hint=คัดลอก
 btnCopySite_Hint=คัดลอก
 LEMail_Caption=อีเมล:
@@ -492,6 +494,7 @@ Label_MainDisplay=หน้าจอหลัก
 Label_MixerOutputDevice=อุปกรณ์เอาต์พุต
 Label_MixerResetPosition=รีเซ็ตตำแหน่ง
 Label_MixerSnapToEdges=ยึดติดขอบ
+Label_FromControl=จากตัวควบคุม
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=รายการแอปพลิเคชัน

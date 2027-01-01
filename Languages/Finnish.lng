@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD-ikkuna
 actnSetDefaultDevice_Caption=Aseta oletuslaite
 actnDisableVolume2_Caption=Poista Volume² käytöstä
 actnSetVolumePercent_Caption=Aseta äänenvoimakkuus prosentteina
+actnSetAltVolumePercent_Caption=Aseta äänenvoimakkuus prosentteina (vaihtoehtoinen laite)
+actnSetAppVolumePercent_Caption=Aseta äänenvoimakkuus prosentteina (sovellus)
 SBCopyEmail_Hint=Kopioi
 btnCopySite_Hint=Kopioi
 LEMail_Caption=Sähköposti:
@@ -492,6 +494,7 @@ Label_MainDisplay=Ensisijainen näyttö
 Label_MixerOutputDevice=Lähtölaite
 Label_MixerResetPosition=Palauta sijainti
 Label_MixerSnapToEdges=Kiinnitä reunoihin
+Label_FromControl=Säätimestä
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Sovellusluettelo

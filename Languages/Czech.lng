@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Okno OSD
 actnSetDefaultDevice_Caption=Nastavit výchozí zařízení
 actnDisableVolume2_Caption=Zakázat Volume²
 actnSetVolumePercent_Caption=Nastavit hlasitost v procentech
+actnSetAltVolumePercent_Caption=Nastavit hlasitost v procentech (alternativní zařízení)
+actnSetAppVolumePercent_Caption=Nastavit hlasitost v procentech (aplikace)
 SBCopyEmail_Hint=Kopírovat
 btnCopySite_Hint=Kopírovat
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Hlavní obrazovka
 Label_MixerOutputDevice=Výstupní zařízení
 Label_MixerResetPosition=Obnovit pozici
 Label_MixerSnapToEdges=Přichytávat k okrajům
+Label_FromControl=Z ovladače
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Seznam aplikací

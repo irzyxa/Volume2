@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD  विंडो
 actnSetDefaultDevice_Caption=डिफ़ॉल्ट उपकरण
 actnDisableVolume2_Caption=Volume² अक्षम करें
 actnSetVolumePercent_Caption=वॉल्यूम प्रतिशत सेट करें
+actnSetAltVolumePercent_Caption=वॉल्यूम प्रतिशत सेट करें (वैकल्पिक डिवाइस)
+actnSetAppVolumePercent_Caption=वॉल्यूम प्रतिशत सेट करें (ऐप्लिकेशन)
 SBCopyEmail_Hint=कॉपी करें
 btnCopySite_Hint=कॉपी करें
 LEMail_Caption=EMail :
@@ -492,6 +494,7 @@ Label_MainDisplay=मुख्य डिस्प्ले
 Label_MixerOutputDevice=आउटपुट डिवाइस
 Label_MixerResetPosition=स्थिति रीसेट करें
 Label_MixerSnapToEdges=किनारों से जोड़ें
+Label_FromControl=कंट्रोलर से
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=ऐप्लिकेशन की लिस्ट

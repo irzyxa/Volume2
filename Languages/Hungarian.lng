@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD ablak
 actnSetDefaultDevice_Caption=Alapértelmezett eszköz beállítása
 actnDisableVolume2_Caption=Volume² letiltása
 actnSetVolumePercent_Caption=Hangerő beállítása százalékban
+actnSetAltVolumePercent_Caption=Hangerő beállítása százalékban (Alternatív eszköz)
+actnSetAppVolumePercent_Caption=Hangerő beállítása százalékban (alkalmazás)
 SBCopyEmail_Hint=Másolás
 btnCopySite_Hint=Másolás
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Fő monitor
 Label_MixerOutputDevice=Kimeneti eszköz
 Label_MixerResetPosition=Pozíció visszaállítása
 Label_MixerSnapToEdges=Illesztés a szélekhez
+Label_FromControl=A vezérlőről
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Alkalmazások listája

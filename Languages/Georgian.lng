@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD ფანჯარა
 actnSetDefaultDevice_Caption=ნაგულისხმევი მოწყობილობის დაყენება
 actnDisableVolume2_Caption=Volume²-ის გამორთვა
 actnSetVolumePercent_Caption=ხმის პროცენტის დაყენება
+actnSetAltVolumePercent_Caption=ხმის პროცენტის დაყენება (ალტერნატიული მოწყობილობა)
+actnSetAppVolumePercent_Caption=ხმის პროცენტის დაყენება (აპლიკაცია)
 SBCopyEmail_Hint=კოპირება
 btnCopySite_Hint=კოპირება
 LEMail_Caption=ელფოსტა:
@@ -492,6 +494,7 @@ Label_MainDisplay=ძირითადი ეკრანი
 Label_MixerOutputDevice=გამოტანის მოწყობილობა
 Label_MixerResetPosition=პოზიციის გადაყენება
 Label_MixerSnapToEdges=კიდეებზე მიმაგრება
+Label_FromControl=მარეგულირებლიდან
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=აპლიკაციების სია

@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=نافذة OSD
 actnSetDefaultDevice_Caption=تعيين الجهاز الافتراضي
 actnDisableVolume2_Caption=تعطيل Volume²
 actnSetVolumePercent_Caption=تعيين نسبة مستوى الصوت
+actnSetAltVolumePercent_Caption=تعيين نسبة مستوى الصوت (الجهاز البديل)
+actnSetAppVolumePercent_Caption=تعيين نسبة مستوى الصوت (التطبيق)
 SBCopyEmail_Hint=نسخ
 btnCopySite_Hint=نسخ
 LEMail_Caption=البريد الإلكتروني:
@@ -492,6 +494,7 @@ Label_MainDisplay=الشاشة الرئيسية
 Label_MixerOutputDevice=جهاز الإخراج
 Label_MixerResetPosition=إعادة تعيين الموضع
 Label_MixerSnapToEdges=الالتصاق بالحواف
+Label_FromControl=من أداة التحكم
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=قائمة التطبيقات

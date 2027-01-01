@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD視窗
 actnSetDefaultDevice_Caption=設置為預設裝置
 actnDisableVolume2_Caption=禁用Volume²
 actnSetVolumePercent_Caption=設置音量百分比
+actnSetAltVolumePercent_Caption=設置音量百分比（備選裝置）
+actnSetAppVolumePercent_Caption=設置音量百分比 (應用程式)
 SBCopyEmail_Hint=複製
 btnCopySite_Hint=複製
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=主螢幕
 Label_MixerOutputDevice=輸出裝置
 Label_MixerResetPosition=重設位置
 Label_MixerSnapToEdges=貼齊邊緣
+Label_FromControl=由控制器決定
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=新細明體

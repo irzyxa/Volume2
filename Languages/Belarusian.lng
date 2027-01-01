@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD Вакном
 actnSetDefaultDevice_Caption=Дапомная прылада
 actnDisableVolume2_Caption=Адлучэньне Volume²
 actnSetVolumePercent_Caption=Гучнасьць у адсотках
+actnSetAltVolumePercent_Caption=Гучнасьць у адсотках (альтэрнатыўная прылада)
+actnSetAppVolumePercent_Caption=Гучнасьць у адсотках (аплікацыя)
 SBCopyEmail_Hint=Зкапіяываць
 btnCopySite_Hint=Зкапіяываць
 LEMail_Caption=Пошта:
@@ -492,6 +494,7 @@ Label_MainDisplay=Асноўны дысплэй
 Label_MixerOutputDevice=Прылада вываду
 Label_MixerResetPosition=Скінуць пазіцыю
 Label_MixerSnapToEdges=Прыліпаць да краёў
+Label_FromControl=Ад рэгулятара
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Сьпіс аплікацыяў

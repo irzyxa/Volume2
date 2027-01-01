@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=חלון OSD
 actnSetDefaultDevice_Caption=הגדר התקן ברירת מחדל
 actnDisableVolume2_Caption=השבת את Volume²
 actnSetVolumePercent_Caption=הגדר אחוז עוצמת קול
+actnSetAltVolumePercent_Caption=הגדר אחוז עוצמת קול (התקן חלופי)
+actnSetAppVolumePercent_Caption=הגדר אחוז עוצמת קול (יישום)
 SBCopyEmail_Hint=העתק
 btnCopySite_Hint=העתק
 LEMail_Caption=דואר אלקטרוני:
@@ -492,6 +494,7 @@ Label_MainDisplay=הצג הראשי
 Label_MixerOutputDevice=התקן פלט
 Label_MixerResetPosition=אפס מיקום
 Label_MixerSnapToEdges=הצמדה לקצוות
+Label_FromControl=מהבקר
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=רשימת יישומים

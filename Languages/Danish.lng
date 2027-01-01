@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD-vindue
 actnSetDefaultDevice_Caption=Angiv standardenhed
 actnDisableVolume2_Caption=Deaktiver Volume²
 actnSetVolumePercent_Caption=Angiv lydstyrke i procent
+actnSetAltVolumePercent_Caption=Angiv lydstyrke i procent (alternativ enhed)
+actnSetAppVolumePercent_Caption=Angiv lydstyrke i procent (program)
 SBCopyEmail_Hint=Kopiér
 btnCopySite_Hint=Kopiér
 LEMail_Caption=E-mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Hovedskærm
 Label_MixerOutputDevice=Outputenhed
 Label_MixerResetPosition=Nulstil position
 Label_MixerSnapToEdges=Fastgør til kanter
+Label_FromControl=Fra kontrollen
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Liste over programmer

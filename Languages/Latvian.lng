@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD logs
 actnSetDefaultDevice_Caption=Iestatīt noklusējuma iekārtu
 actnDisableVolume2_Caption=Atspējot Volume²
 actnSetVolumePercent_Caption=Iestatīt skaļuma procentus
+actnSetAltVolumePercent_Caption=Iestatīt skaļuma procentus (alternatīvā iekārta)
+actnSetAppVolumePercent_Caption=Iestatīt skaļuma procentus (programma)
 SBCopyEmail_Hint=Kopēt
 btnCopySite_Hint=Kopēt
 LEMail_Caption=E-pasts:
@@ -492,6 +494,7 @@ Label_MainDisplay=Galvenais monitors
 Label_MixerOutputDevice=Izvades ierīce
 Label_MixerResetPosition=Atiestatīt pozīciju
 Label_MixerSnapToEdges=Piesaistīt malām
+Label_FromControl=No vadīklas
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Programmu saraksts

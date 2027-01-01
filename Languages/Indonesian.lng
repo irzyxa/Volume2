@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Jendela OSD
 actnSetDefaultDevice_Caption=Mengatur Default Device
 actnDisableVolume2_Caption=Nonaktifkan Volume²
 actnSetVolumePercent_Caption=Mengatur persentase volume
+actnSetAltVolumePercent_Caption=Mengatur persentase volume (Perangkat alternatif)
+actnSetAppVolumePercent_Caption=Mengatur persentase volume (aplikasi)
 SBCopyEmail_Hint=Salin
 btnCopySite_Hint=Salin
 LEMail_Caption=Email:
@@ -492,6 +494,7 @@ Label_MainDisplay=Display utama
 Label_MixerOutputDevice=Perangkat output
 Label_MixerResetPosition=Setel ulang posisi
 Label_MixerSnapToEdges=Tempel ke tepi
+Label_FromControl=Dari kontrol
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Daftar aplikasi

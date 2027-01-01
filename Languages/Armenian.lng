@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD պատուհան
 actnSetDefaultDevice_Caption=Սահմանել լռելյայն սարքը
 actnDisableVolume2_Caption=Անջատել Volume²-ը
 actnSetVolumePercent_Caption=Սահմանել ձայնի բարձրության տոկոսը
+actnSetAltVolumePercent_Caption=Սահմանել ձայնի բարձրության տոկոսը (այլընտրանքային սարք)
+actnSetAppVolumePercent_Caption=Սահմանել ձայնի բարձրության տոկոսը (ծրագիր)
 SBCopyEmail_Hint=Պատճենել
 btnCopySite_Hint=Պատճենել
 LEMail_Caption=Էլփոստ՝
@@ -492,6 +494,7 @@ Label_MainDisplay=Հիմնական էկրան
 Label_MixerOutputDevice=Ելքի սարք
 Label_MixerResetPosition=Վերականգնել դիրքը
 Label_MixerSnapToEdges=Կպչել եզրերին
+Label_FromControl=Կարգավորիչից
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Ծրագրերի ցուցակ

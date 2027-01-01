@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD ウィンドウ
 actnSetDefaultDevice_Caption=デフォルトデバイス
 actnDisableVolume2_Caption=Volume² を無効化
 actnSetVolumePercent_Caption=音量設定(パーセント)
+actnSetAltVolumePercent_Caption=音量設定(パーセント) (代替デバイス)
+actnSetAppVolumePercent_Caption=音量設定(パーセント) (アプリケーション)
 SBCopyEmail_Hint=コピー
 btnCopySite_Hint=コピー
 LEMail_Caption=E-メール:
@@ -492,6 +494,7 @@ Label_MainDisplay=メインディスプレイ
 Label_MixerOutputDevice=出力デバイス
 Label_MixerResetPosition=位置をリセット
 Label_MixerSnapToEdges=端に吸着
+Label_FromControl=コントローラーの値
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=アプリケーションの一覧

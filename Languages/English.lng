@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD Window
 actnSetDefaultDevice_Caption=Set Default Device
 actnDisableVolume2_Caption=Disable Volume²
 actnSetVolumePercent_Caption=Set volume percent
+actnSetAltVolumePercent_Caption=Set volume percent (alternate device)
+actnSetAppVolumePercent_Caption=Set volume percent (application)
 SBCopyEmail_Hint=Copy
 btnCopySite_Hint=Copy
 LEMail_Caption=EMail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Main display
 Label_MixerOutputDevice=Output device
 Label_MixerResetPosition=Reset position
 Label_MixerSnapToEdges=Snap to edges
+Label_FromControl=From the control
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=List of applications

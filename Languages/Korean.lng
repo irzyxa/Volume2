@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=OSD 창
 actnSetDefaultDevice_Caption=기본 장치 설정
 actnDisableVolume2_Caption=Volume² 사용 안 함
 actnSetVolumePercent_Caption=볼륨 비율 설정
+actnSetAltVolumePercent_Caption=볼륨 비율 설정 (대체 장치)
+actnSetAppVolumePercent_Caption=볼륨 비율 설정 (응용 프로그램)
 SBCopyEmail_Hint=복사
 btnCopySite_Hint=복사
 LEMail_Caption=이메일:
@@ -492,6 +494,7 @@ Label_MainDisplay=주 디스플레이
 Label_MixerOutputDevice=출력 장치
 Label_MixerResetPosition=위치 초기화
 Label_MixerSnapToEdges=가장자리에 맞춤
+Label_FromControl=컨트롤러 값
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=응용 프로그램 목록

@@ -306,6 +306,8 @@ CBScrollObject_Items[6]=Fereastra OSD
 actnSetDefaultDevice_Caption=Setează dispozitiv implicit
 actnDisableVolume2_Caption=Dezactivează Volume²
 actnSetVolumePercent_Caption=Setează procentul volumului
+actnSetAltVolumePercent_Caption=Setează procentul volumului (dispozitiv alternativ)
+actnSetAppVolumePercent_Caption=Setează procentul volumului (aplicație)
 SBCopyEmail_Hint=Copiază
 btnCopySite_Hint=Copiază
 LEMail_Caption=E-Mail:
@@ -492,6 +494,7 @@ Label_MainDisplay=Display principal
 Label_MixerOutputDevice=Dispozitiv de ieșire
 Label_MixerResetPosition=Resetează poziția
 Label_MixerSnapToEdges=Fixare la margini
+Label_FromControl=De la controler
 
 [FmFullScreenAppList]
 FmFullScreenAppList_Caption=Listă de aplicații
