@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Sound On (alternate device)
 actnAltVolumeOff_Caption=Sound Off (alternate device)
 lblProfileFolder_Caption=Open Profile folder
 chbShowTrayHintOnVolumeChange_Caption=Show on volume change
+LTrayMenu_Caption=Right-click menu:
+SBTrayMenu_Caption=Customize
 chbMuteOnZeroVolume_Caption=Mute when volume is zero
 btnLockDevicesVolume_Hint=Lock Devices Volume
 btnLockBalance_Hint=Lock the balance
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Tray color:
 aOkay_Caption=OK
 aCancel_Caption=Cancel
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Tray menu
+actnAdd_Caption=Add
+actnDel_Caption=Delete
+actnUp_Caption=Up
+actnDown_Caption=Down
+actnReset_Caption=Reset
+actnOk_Caption=OK
+actnClose_Caption=Cancel
+miSeparator_Caption=Separator
+miActions_Caption=Actions
+miTasks_Caption=Tasks
+AlwaysShown_Text=Always shown
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

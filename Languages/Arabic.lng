@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=تشغيل الصوت (الجهاز البديل)
 actnAltVolumeOff_Caption=إيقاف الصوت (الجهاز البديل)
 lblProfileFolder_Caption=فتح مجلد ملف التعريف
 chbShowTrayHintOnVolumeChange_Caption=إظهار عند تغيير مستوى الصوت
+LTrayMenu_Caption=قائمة النقر بالزر الأيمن:
+SBTrayMenu_Caption=تخصيص
 chbMuteOnZeroVolume_Caption=كتم الصوت عندما يكون المستوى صفرًا
 btnLockDevicesVolume_Hint=قفل مستوى صوت الأجهزة
 btnLockBalance_Hint=قفل التوازن
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=لون علبة النظام:
 aOkay_Caption=موافق
 aCancel_Caption=إلغاء الأمر
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=قائمة علبة النظام
+actnAdd_Caption=إضافة
+actnDel_Caption=حذف
+actnUp_Caption=أعلى
+actnDown_Caption=أسفل
+actnReset_Caption=إعادة تعيين
+actnOk_Caption=موافق
+actnClose_Caption=إلغاء الأمر
+miSeparator_Caption=فاصل
+miActions_Caption=إجراءات
+miTasks_Caption=المهام
+AlwaysShown_Text=يظهر دائمًا
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

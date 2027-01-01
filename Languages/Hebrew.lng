@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=קול פועל (התקן חלופי)
 actnAltVolumeOff_Caption=קול כבוי (התקן חלופי)
 lblProfileFolder_Caption=פתח את תיקיית הפרופיל
 chbShowTrayHintOnVolumeChange_Caption=הצג בעת שינוי עוצמת הקול
+LTrayMenu_Caption=תפריט לחיצה ימנית:
+SBTrayMenu_Caption=התאמה
 chbMuteOnZeroVolume_Caption=השתק כאשר עוצמת הקול אפס
 btnLockDevicesVolume_Hint=נעל את עוצמת הקול של ההתקנים
 btnLockBalance_Hint=נעילת האיזון
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=צבע מגש המערכת:
 aOkay_Caption=אישור
 aCancel_Caption=ביטול
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=תפריט אזור ההודעות
+actnAdd_Caption=הוסף
+actnDel_Caption=מחק
+actnUp_Caption=למעלה
+actnDown_Caption=למטה
+actnReset_Caption=איפוס
+actnOk_Caption=אישור
+actnClose_Caption=ביטול
+miSeparator_Caption=מפריד
+miActions_Caption=פעולות
+miTasks_Caption=משימות
+AlwaysShown_Text=מוצג תמיד
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

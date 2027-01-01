@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Geluid aan (alternatief apparaat)
 actnAltVolumeOff_Caption=Geluid uit (alternatief apparaat)
 lblProfileFolder_Caption=Profielmap openen
 chbShowTrayHintOnVolumeChange_Caption=Weergeven bij wijziging van het volume
+LTrayMenu_Caption=Rechtsklikmenu:
+SBTrayMenu_Caption=Aanpassen
 chbMuteOnZeroVolume_Caption=Dempen wanneer het volume nul is
 btnLockDevicesVolume_Hint=Volume van apparaten vergrendelen
 btnLockBalance_Hint=Balans vergrendelen
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Kleur systeemvak:
 aOkay_Caption=OK
 aCancel_Caption=Annuleren
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Menu in het systeemvak
+actnAdd_Caption=Toevoegen
+actnDel_Caption=Verwijder
+actnUp_Caption=Omhoog
+actnDown_Caption=Omlaag
+actnReset_Caption=Herstellen
+actnOk_Caption=OK
+actnClose_Caption=Annuleren
+miSeparator_Caption=Scheidingslijn
+miActions_Caption=Acties
+miTasks_Caption=Taken
+AlwaysShown_Text=Altijd weergegeven
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

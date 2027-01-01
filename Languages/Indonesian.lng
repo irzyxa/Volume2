@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Suara hidup (perangkat alternatif)
 actnAltVolumeOff_Caption=Suara mati (perangkat alternatif)
 lblProfileFolder_Caption=Buka folder profil
 chbShowTrayHintOnVolumeChange_Caption=Tampilkan saat volume berubah
+LTrayMenu_Caption=Menu klik kanan:
+SBTrayMenu_Caption=Sesuaikan
 chbMuteOnZeroVolume_Caption=Bisukan saat volume nol
 btnLockDevicesVolume_Hint=Kunci volume perangkat
 btnLockBalance_Hint=Kunci keseimbangan
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Warna tray:
 aOkay_Caption=OK
 aCancel_Caption=Batal
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Menu baki sistem
+actnAdd_Caption=Tambah
+actnDel_Caption=Hapus
+actnUp_Caption=Naik
+actnDown_Caption=Turun
+actnReset_Caption=Setel ulang
+actnOk_Caption=OK
+actnClose_Caption=Batal
+miSeparator_Caption=Pemisah
+miActions_Caption=Tindakan
+miTasks_Caption=Tugas
+AlwaysShown_Text=Selalu ditampilkan
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

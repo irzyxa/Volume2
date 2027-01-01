@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Lyd på (alternativ enhet)
 actnAltVolumeOff_Caption=Lyd av (alternativ enhet)
 lblProfileFolder_Caption=Åpne profilmappen
 chbShowTrayHintOnVolumeChange_Caption=Vis ved volumendring
+LTrayMenu_Caption=Høyreklikkmeny:
+SBTrayMenu_Caption=Tilpass
 chbMuteOnZeroVolume_Caption=Demp når volumet er null
 btnLockDevicesVolume_Hint=Lås enhetsvolum
 btnLockBalance_Hint=Lås balansen
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Farge i systemstatusfeltet:
 aOkay_Caption=OK
 aCancel_Caption=Avbryt
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Meny i systemstatusfeltet
+actnAdd_Caption=Legg til
+actnDel_Caption=Slett
+actnUp_Caption=Opp
+actnDown_Caption=Ned
+actnReset_Caption=Tilbakestill
+actnOk_Caption=OK
+actnClose_Caption=Avbryt
+miSeparator_Caption=Skillelinje
+miActions_Caption=Handlinger
+miTasks_Caption=Oppgaver
+AlwaysShown_Text=Vises alltid
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

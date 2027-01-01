@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=ხმა ჩართულია (ალტერნ�
 actnAltVolumeOff_Caption=ხმა გამორთულია (ალტერნატიული მოწყობილობა)
 lblProfileFolder_Caption=პროფილის საქაღალდის გახსნა
 chbShowTrayHintOnVolumeChange_Caption=ჩვენება ხმის შეცვლისას
+LTrayMenu_Caption=მარჯვენა ღილაკის მენიუ:
+SBTrayMenu_Caption=მორგება
 chbMuteOnZeroVolume_Caption=დადუმება, როცა ხმა ნულია
 btnLockDevicesVolume_Hint=მოწყობილობების ხმის ჩაკეტვა
 btnLockBalance_Hint=ბალანსის დაბლოკვა
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=სისტემური უჯრის ფერი:
 aOkay_Caption=კარგი
 aCancel_Caption=გაუქმება
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Segoe UI
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=სისტემური პანელის მენიუ
+actnAdd_Caption=დამატება
+actnDel_Caption=წაშლა
+actnUp_Caption=ზემოთ
+actnDown_Caption=ქვემოთ
+actnReset_Caption=აღდგენა
+actnOk_Caption=კარგი
+actnClose_Caption=გაუქმება
+miSeparator_Caption=გამყოფი
+miActions_Caption=მოქმედებები
+miTasks_Caption=ამოცანები
+AlwaysShown_Text=ყოველთვის ჩანს
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Segoe UI

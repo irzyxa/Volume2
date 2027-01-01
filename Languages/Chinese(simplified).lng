@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=声音开（备用设备）
 actnAltVolumeOff_Caption=声音关（备用设备）
 lblProfileFolder_Caption=打开配置文件文件夹
 chbShowTrayHintOnVolumeChange_Caption=显示音量更改
+LTrayMenu_Caption=右键菜单：
+SBTrayMenu_Caption=自定义
 chbMuteOnZeroVolume_Caption=音量为零时静音
 btnLockDevicesVolume_Hint=锁定设备音量
 btnLockBalance_Hint=锁定平衡
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=托盘颜色:
 aOkay_Caption=确认
 aCancel_Caption=取消
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=托盘菜单
+actnAdd_Caption=添加
+actnDel_Caption=删除
+actnUp_Caption=上移
+actnDown_Caption=下移
+actnReset_Caption=重置
+actnOk_Caption=确认
+actnClose_Caption=取消
+miSeparator_Caption=分隔线
+miActions_Caption=操作
+miTasks_Caption=任务
+AlwaysShown_Text=始终显示
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

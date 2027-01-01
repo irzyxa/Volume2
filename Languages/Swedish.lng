@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Ljud på (alternativ enhet)
 actnAltVolumeOff_Caption=Ljud av (alternativ enhet)
 lblProfileFolder_Caption=Öppna profilmappen
 chbShowTrayHintOnVolumeChange_Caption=Visa vid volymändring
+LTrayMenu_Caption=Högerklicksmeny:
+SBTrayMenu_Caption=Anpassa
 chbMuteOnZeroVolume_Caption=Tysta när volymen är noll
 btnLockDevicesVolume_Hint=Lås enheternas volym
 btnLockBalance_Hint=Lås balansen
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Färg i systemfältet:
 aOkay_Caption=OK
 aCancel_Caption=Avbryt
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Meddelandefältets meny
+actnAdd_Caption=Lägg till
+actnDel_Caption=Ta bort
+actnUp_Caption=Upp
+actnDown_Caption=Ned
+actnReset_Caption=Återställ
+actnOk_Caption=OK
+actnClose_Caption=Avbryt
+miSeparator_Caption=Avgränsare
+miActions_Caption=Åtgärder
+miTasks_Caption=Uppgifter
+AlwaysShown_Text=Visas alltid
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Включване на звука (алтернатив
 actnAltVolumeOff_Caption=Изключване на звука (алтернативно устройство)
 lblProfileFolder_Caption=Отваряне на папката с профила
 chbShowTrayHintOnVolumeChange_Caption=Показване при промяна на звука
+LTrayMenu_Caption=Меню с десен бутон:
+SBTrayMenu_Caption=Настройка
 chbMuteOnZeroVolume_Caption=Заглушаване при нулев звук
 btnLockDevicesVolume_Hint=Заключване на силата на звука за устройствата
 btnLockBalance_Hint=Заключване на баланса
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Цвят в трея:
 aOkay_Caption=ОК
 aCancel_Caption=Отказ
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Меню в областта за уведомяване
+actnAdd_Caption=Добавяне
+actnDel_Caption=Изтриване
+actnUp_Caption=Нагоре
+actnDown_Caption=Надолу
+actnReset_Caption=Нулиране
+actnOk_Caption=ОК
+actnClose_Caption=Отказ
+miSeparator_Caption=Разделител
+miActions_Caption=Действия
+miTasks_Caption=Задачи
+AlwaysShown_Text=Винаги се показва
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Hang be (alternatív eszköz)
 actnAltVolumeOff_Caption=Hang ki (alternatív eszköz)
 lblProfileFolder_Caption=Profilmappa megnyitása
 chbShowTrayHintOnVolumeChange_Caption=Megjelenítés hangerő változásakor
+LTrayMenu_Caption=Jobb kattintás menüje:
+SBTrayMenu_Caption=Módosítás
 chbMuteOnZeroVolume_Caption=Némítás nulla hangerőnél
 btnLockDevicesVolume_Hint=Eszközök hangerejének zárolása
 btnLockBalance_Hint=Egyensúly zárolása
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Értesítési terület színe:
 aOkay_Caption=OK
 aCancel_Caption=Mégsem
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Tálcamenü
+actnAdd_Caption=Hozzáad
+actnDel_Caption=Töröl
+actnUp_Caption=Fel
+actnDown_Caption=Le
+actnReset_Caption=Alaphelyzet
+actnOk_Caption=OK
+actnClose_Caption=Mégsem
+miSeparator_Caption=Elválasztó
+miActions_Caption=Műveletek
+miTasks_Caption=Feladatok
+AlwaysShown_Text=Mindig látható
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Sunet pornit (dispozitiv alternativ)
 actnAltVolumeOff_Caption=Sunet oprit (dispozitiv alternativ)
 lblProfileFolder_Caption=Deschide dosarul profilului
 chbShowTrayHintOnVolumeChange_Caption=Afișează la schimbarea volumului
+LTrayMenu_Caption=Meniul de clic dreapta:
+SBTrayMenu_Caption=Modificare
 chbMuteOnZeroVolume_Caption=Mute când volumul este zero
 btnLockDevicesVolume_Hint=Blochează volumul dispozitivelor
 btnLockBalance_Hint=Blochează echilibrul
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Culoare zonă notificare:
 aOkay_Caption=OK
 aCancel_Caption=Anulează
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Meniul din zona de notificare
+actnAdd_Caption=Adaugă
+actnDel_Caption=Șterge
+actnUp_Caption=Sus
+actnDown_Caption=Jos
+actnReset_Caption=Resetare
+actnOk_Caption=OK
+actnClose_Caption=Anulează
+miSeparator_Caption=Separator
+miActions_Caption=Acțiuni
+miTasks_Caption=Activități
+AlwaysShown_Text=Afișat întotdeauna
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=শব্দ চালু (বিকল্প ডিভ�
 actnAltVolumeOff_Caption=শব্দ বন্ধ (বিকল্প ডিভাইস)
 lblProfileFolder_Caption=প্রোফাইল ফোল্ডার খুলুন
 chbShowTrayHintOnVolumeChange_Caption=ভলিউম পরিবর্তন হলে দেখান
+LTrayMenu_Caption=ডান-ক্লিক মেনু:
+SBTrayMenu_Caption=কাস্টমাইজ
 chbMuteOnZeroVolume_Caption=ভলিউম শূন্য হলে মিউট করুন
 btnLockDevicesVolume_Hint=ডিভাইসের ভলিউম লক করুন
 btnLockBalance_Hint=ভারসাম্য লক করুন
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=ট্রে রঙ:
 aOkay_Caption=ঠিক আছে
 aCancel_Caption=বাতিল
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=ট্রে মেনু
+actnAdd_Caption=যোগ করুন
+actnDel_Caption=মুছুন
+actnUp_Caption=উপরে
+actnDown_Caption=নিচে
+actnReset_Caption=রিসেট
+actnOk_Caption=ঠিক আছে
+actnClose_Caption=বাতিল
+miSeparator_Caption=বিভাজক
+miActions_Caption=কাজ
+miTasks_Caption=টাস্ক
+AlwaysShown_Text=সবসময় দেখানো হয়
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

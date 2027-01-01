@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Ses açık (Alternatif aygıt)
 actnAltVolumeOff_Caption=Ses kapalı (Alternatif aygıt)
 lblProfileFolder_Caption=Profil klasörünü aç
 chbShowTrayHintOnVolumeChange_Caption=Ses değişiminde göster
+LTrayMenu_Caption=Sağ tıklama menüsü:
+SBTrayMenu_Caption=Özelleştir
 chbMuteOnZeroVolume_Caption=Ses sıfıra ayarlandığında sessize al
 btnLockDevicesVolume_Hint=Aygıt seslerini kilitle
 btnLockBalance_Hint=Dengeyi kilitle
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Görev çubuğu rengi:
 aOkay_Caption=Tamam
 aCancel_Caption=İptal
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Tepsi menüsü
+actnAdd_Caption=Ekle
+actnDel_Caption=Sil
+actnUp_Caption=Yukarı
+actnDown_Caption=Aşağı
+actnReset_Caption=Sıfırla
+actnOk_Caption=OK
+actnClose_Caption=İptal
+miSeparator_Caption=Ayırıcı
+miActions_Caption=İşlevler
+miTasks_Caption=Görevler
+AlwaysShown_Text=Her zaman gösterilir
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

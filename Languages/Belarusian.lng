@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Ул. Гук (альтэрнатыўная прылад�
 actnAltVolumeOff_Caption=Адл. Гук (альтэрнатыўная прылада)
 lblProfileFolder_Caption=Каталёґ профілю
 chbShowTrayHintOnVolumeChange_Caption=Бачыць пад час зьмены гуку
+LTrayMenu_Caption=Меню правай кнопкі:
+SBTrayMenu_Caption=Наладзіць
 chbMuteOnZeroVolume_Caption=Адлучыць, калі няма гуку
 btnLockDevicesVolume_Hint=Адзіны гук прыладаў
 btnLockBalance_Hint=Заблакаваць баланс
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Колер у сподачы:
 aOkay_Caption=OK
 aCancel_Caption=Скасаваць
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Меню ў трэі
+actnAdd_Caption=Дадаць
+actnDel_Caption=Выдаліць
+actnUp_Caption=Уверх
+actnDown_Caption=Уніз
+actnReset_Caption=Скінуць
+actnOk_Caption=OK
+actnClose_Caption=Скасаваць
+miSeparator_Caption=Падзяляльнік
+miActions_Caption=Дзеяньні
+miTasks_Caption=Заданьні
+AlwaysShown_Text=Паказваецца заўсёды
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

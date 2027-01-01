@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Zvok vklopljen (alternativna naprava)
 actnAltVolumeOff_Caption=Zvok izklopljen (alternativna naprava)
 lblProfileFolder_Caption=Odpri mapo profila
 chbShowTrayHintOnVolumeChange_Caption=Pokaži ob spremembi glasnosti
+LTrayMenu_Caption=Meni desnega klika:
+SBTrayMenu_Caption=Prilagodi
 chbMuteOnZeroVolume_Caption=Utišaj, ko je glasnost nič
 btnLockDevicesVolume_Hint=Zakleni glasnost naprav
 btnLockBalance_Hint=Zakleni balans
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Barva sistemske vrstice:
 aOkay_Caption=OK
 aCancel_Caption=Prekliči
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Meni v sistemski vrstici
+actnAdd_Caption=Dodaj
+actnDel_Caption=Izbriši
+actnUp_Caption=Gor
+actnDown_Caption=Dol
+actnReset_Caption=Ponastavi
+actnOk_Caption=OK
+actnClose_Caption=Prekliči
+miSeparator_Caption=Ločilna črta
+miActions_Caption=Dejanja
+miTasks_Caption=Opravila
+AlwaysShown_Text=Vedno prikazano
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

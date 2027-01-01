@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=با صدا (دستگاه جایگزین)
 actnAltVolumeOff_Caption=بی صدا (دستگاه جایگزین)
 lblProfileFolder_Caption=باز کردن پوشه پروفایل
 chbShowTrayHintOnVolumeChange_Caption=نمایش هنگام تغییر ولوم
+LTrayMenu_Caption=منوی کلیک راست:
+SBTrayMenu_Caption=تنظیم
 chbMuteOnZeroVolume_Caption=بی‌صدا کردن هنگامی که ولوم صفر است
 btnLockDevicesVolume_Hint=قفل کردن ولوم دستگاه‌ها
 btnLockBalance_Hint=قفل کردن بالانس
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=رنگ سینی سیستم:
 aOkay_Caption=OK
 aCancel_Caption=لغو کردن
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=منوی ناحیه اعلان
+actnAdd_Caption=افزودن
+actnDel_Caption=حذف کردن
+actnUp_Caption=بالا
+actnDown_Caption=پایین
+actnReset_Caption=بازنشانی
+actnOk_Caption=OK
+actnClose_Caption=لغو کردن
+miSeparator_Caption=جداکننده
+miActions_Caption=عملیات
+miTasks_Caption=وظایف
+AlwaysShown_Text=همیشه نمایش داده می‌شود
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

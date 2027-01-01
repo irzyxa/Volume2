@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=サウンド 有効 (代替デバイス)
 actnAltVolumeOff_Caption=サウンド 無効 (代替デバイス)
 lblProfileFolder_Caption=Open プロファイル保存先を開く
 chbShowTrayHintOnVolumeChange_Caption=音量変更を表示
+LTrayMenu_Caption=右クリックメニュー:
+SBTrayMenu_Caption=カスタマイズ
 chbMuteOnZeroVolume_Caption=音量 0 の時はミュート
 btnLockDevicesVolume_Hint=デバイス音量の固定
 btnLockBalance_Hint=バランスをロック
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=トレイの色:
 aOkay_Caption=OK
 aCancel_Caption=キャンセル
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=トレイメニュー
+actnAdd_Caption=追加
+actnDel_Caption=削除
+actnUp_Caption=上へ
+actnDown_Caption=下へ
+actnReset_Caption=リセット
+actnOk_Caption=OK
+actnClose_Caption=キャンセル
+miSeparator_Caption=区切り線
+miActions_Caption=動作
+miTasks_Caption=タスク
+AlwaysShown_Text=常に表示
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

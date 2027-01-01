@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Bật âm thanh (thiết bị thay thế)
 actnAltVolumeOff_Caption=Tắt âm thanh (thiết bị thay thế)
 lblProfileFolder_Caption=Mở thư mục Hồ sơ
 chbShowTrayHintOnVolumeChange_Caption=Hiển thị khi thay đổi âm lượng
+LTrayMenu_Caption=Menu chuột phải:
+SBTrayMenu_Caption=Tùy chỉnh
 chbMuteOnZeroVolume_Caption=Tắt tiếng khi âm lượng bằng không
 btnLockDevicesVolume_Hint=Khóa Âm lượng Thiết bị
 btnLockBalance_Hint=Khóa cân bằng
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Màu khay:
 aOkay_Caption=OK
 aCancel_Caption=Bỏ qua
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Menu khay hệ thống
+actnAdd_Caption=Thêm
+actnDel_Caption=Xóa
+actnUp_Caption=Lên
+actnDown_Caption=Xuống
+actnReset_Caption=Đặt lại
+actnOk_Caption=OK
+actnClose_Caption=Bỏ qua
+miSeparator_Caption=Đường phân cách
+miActions_Caption=Hành động
+miTasks_Caption=Tác vụ
+AlwaysShown_Text=Luôn hiển thị
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

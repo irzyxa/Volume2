@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=開啟聲音 (替代裝置)
 actnAltVolumeOff_Caption=關閉聲音 (替代裝置)
 lblProfileFolder_Caption=配置資料夾
 chbShowTrayHintOnVolumeChange_Caption=音量變更時顯示
+LTrayMenu_Caption=右鍵功能表：
+SBTrayMenu_Caption=自訂
 chbMuteOnZeroVolume_Caption=音量為零時靜音
 btnLockDevicesVolume_Hint=鎖定裝置音量
 btnLockBalance_Hint=鎖定平衡
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=通知區域顏色:
 aOkay_Caption=確認
 aCancel_Caption=取消
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=系統匣功能表
+actnAdd_Caption=增加
+actnDel_Caption=刪除
+actnUp_Caption=上移
+actnDown_Caption=下移
+actnReset_Caption=重設
+actnOk_Caption=確認
+actnClose_Caption=取消
+miSeparator_Caption=分隔線
+miActions_Caption=動作
+miTasks_Caption=排程
+AlwaysShown_Text=一律顯示
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

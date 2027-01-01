@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=소리 켜짐 (대체 장치)
 actnAltVolumeOff_Caption=소리 꺼짐 (대체 장치)
 lblProfileFolder_Caption=프로필 폴더 열기
 chbShowTrayHintOnVolumeChange_Caption=볼륨 변경 시 표시
+LTrayMenu_Caption=오른쪽 클릭 메뉴:
+SBTrayMenu_Caption=설정
 chbMuteOnZeroVolume_Caption=볼륨이 0일 때 음소거
 btnLockDevicesVolume_Hint=장치 볼륨 잠금
 btnLockBalance_Hint=균형 잠금
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=트레이 색상:
 aOkay_Caption=확인
 aCancel_Caption=취소
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=트레이 메뉴
+actnAdd_Caption=추가
+actnDel_Caption=삭제
+actnUp_Caption=위로
+actnDown_Caption=아래로
+actnReset_Caption=초기화
+actnOk_Caption=확인
+actnClose_Caption=취소
+miSeparator_Caption=구분선
+miActions_Caption=동작
+miTasks_Caption=작업
+AlwaysShown_Text=항상 표시
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Гирони садо (дастгоҳи алтернат
 actnAltVolumeOff_Caption=Хомӯши садо (дастгоҳи алтернативӣ)
 lblProfileFolder_Caption=Феҳристи маълумотҳо
 chbShowTrayHintOnVolumeChange_Caption=Нишон ҳангоми тағйир додани ҳаҷми садо
+LTrayMenu_Caption=Менюи тугмаи рости муш:
+SBTrayMenu_Caption=Танзим
 chbMuteOnZeroVolume_Caption= Хомӯши садо дар ҳаҷми сифр
 btnLockDevicesVolume_Hint=Қулф кардани баландии дастгоҳҳо
 btnLockBalance_Hint=Қуфл кардани тавозун
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Ранги трей:
 aOkay_Caption=Ок
 aCancel_Caption=Бекор кардан
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Менюи лаълӣ
+actnAdd_Caption=Илова
+actnDel_Caption=Тоза кардан
+actnUp_Caption=Боло
+actnDown_Caption=Поён
+actnReset_Caption=Барқарор
+actnOk_Caption=Ок
+actnClose_Caption=Бекор кардан
+miSeparator_Caption=Ҷудокунанда
+miActions_Caption=Амалиётҳо
+miTasks_Caption=Вазифаҳо
+AlwaysShown_Text=Ҳамеша нишон дода мешавад
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

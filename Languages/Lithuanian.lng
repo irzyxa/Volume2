@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Garsas įjungtas (alternatyvus įrenginys)
 actnAltVolumeOff_Caption=Garsas išjungtas (alternatyvus įrenginys)
 lblProfileFolder_Caption=Atidaryti profilio aplanką
 chbShowTrayHintOnVolumeChange_Caption=Rodyti keičiant garsumą
+LTrayMenu_Caption=Dešiniojo spustelėjimo meniu:
+SBTrayMenu_Caption=Tinkinti
 chbMuteOnZeroVolume_Caption=Nutildyti, kai garsumas nulinis
 btnLockDevicesVolume_Hint=Užrakinti įrenginių garsumą
 btnLockBalance_Hint=Užrakinti balansą
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Dėklo spalva:
 aOkay_Caption=Gerai
 aCancel_Caption=Atšaukti
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Pranešimų srities meniu
+actnAdd_Caption=Pridėti
+actnDel_Caption=Naikinti
+actnUp_Caption=Aukštyn
+actnDown_Caption=Žemyn
+actnReset_Caption=Atstatyti
+actnOk_Caption=Gerai
+actnClose_Caption=Atšaukti
+miSeparator_Caption=Skirtukas
+miActions_Caption=Veiksmai
+miTasks_Caption=Užduotys
+AlwaysShown_Text=Rodoma visada
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

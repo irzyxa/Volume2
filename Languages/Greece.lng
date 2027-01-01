@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Ήχος On (εναλλακτική συσκευή)
 actnAltVolumeOff_Caption=Sound Off (εναλλακτική συσκευή)
 lblProfileFolder_Caption=Άνοιγμα φακέλου προφίλ
 chbShowTrayHintOnVolumeChange_Caption=Εμφάνιση στην αλλαγή έντασης
+LTrayMenu_Caption=Μενού δεξιού κλικ:
+SBTrayMenu_Caption=Αλλαγή
 chbMuteOnZeroVolume_Caption=Σίγαση όταν η ένταση είναι μηδέν
 btnLockDevicesVolume_Hint=Κλείδωμα έντασης συσκευών
 btnLockBalance_Hint=Κλείδωμα του μπαλανς
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Χρώμα χώρου ειδοποιήσεων:
 aOkay_Caption=ΟΚ
 aCancel_Caption=Ακύρωση
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Μενού περιοχής ειδοποιήσεων
+actnAdd_Caption=Προσθήκη
+actnDel_Caption=Διαγραφή
+actnUp_Caption=Πάνω
+actnDown_Caption=Κάτω
+actnReset_Caption=Επαναφορά
+actnOk_Caption=ΟΚ
+actnClose_Caption=Ακύρωση
+miSeparator_Caption=Διαχωριστικό
+miActions_Caption=Ενέργειες
+miTasks_Caption=Εργασίες
+AlwaysShown_Text=Εμφανίζεται πάντα
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

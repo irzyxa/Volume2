@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Zvuk zapnut (alternativní zařízení)
 actnAltVolumeOff_Caption=Zvuk vypnut (alternativní zařízení)
 lblProfileFolder_Caption=Otevřít složku profilu
 chbShowTrayHintOnVolumeChange_Caption=Zobrazit při změně hlasitosti
+LTrayMenu_Caption=Nabídka pravého tlačítka:
+SBTrayMenu_Caption=Přizpůsobit
 chbMuteOnZeroVolume_Caption=Ztlumit při nulové hlasitosti
 btnLockDevicesVolume_Hint=Uzamknout hlasitost zařízení
 btnLockBalance_Hint=Zamknout vyvážení
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Barva systémové lišty:
 aOkay_Caption=OK
 aCancel_Caption=Zrušit
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Nabídka v oznamovací oblasti
+actnAdd_Caption=Přidat
+actnDel_Caption=Odstranit
+actnUp_Caption=Nahoru
+actnDown_Caption=Dolů
+actnReset_Caption=Obnovit
+actnOk_Caption=OK
+actnClose_Caption=Zrušit
+miSeparator_Caption=Oddělovač
+miActions_Caption=Akce
+miTasks_Caption=Úlohy
+AlwaysShown_Text=Vždy zobrazeno
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

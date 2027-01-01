@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Ääni päällä (vaihtoehtoinen laite)
 actnAltVolumeOff_Caption=Ääni pois (vaihtoehtoinen laite)
 lblProfileFolder_Caption=Avaa profiilikansio
 chbShowTrayHintOnVolumeChange_Caption=Näytä äänenvoimakkuuden muuttuessa
+LTrayMenu_Caption=Hiiren oikean painikkeen valikko:
+SBTrayMenu_Caption=Mukauta
 chbMuteOnZeroVolume_Caption=Mykistä, kun äänenvoimakkuus on nolla
 btnLockDevicesVolume_Hint=Lukitse laitteiden äänenvoimakkuus
 btnLockBalance_Hint=Lukitse tasapaino
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Ilmaisinalueen väri:
 aOkay_Caption=OK
 aCancel_Caption=Peruuta
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Ilmaisinalueen valikko
+actnAdd_Caption=Lisää
+actnDel_Caption=Poista
+actnUp_Caption=Ylös
+actnDown_Caption=Alas
+actnReset_Caption=Palauta
+actnOk_Caption=OK
+actnClose_Caption=Peruuta
+miSeparator_Caption=Erotin
+miActions_Caption=Toiminnot
+miTasks_Caption=Tehtävät
+AlwaysShown_Text=Näytetään aina
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=เปิดเสียง (อุปกรณ์สำ
 actnAltVolumeOff_Caption=ปิดเสียง (อุปกรณ์สำรอง)
 lblProfileFolder_Caption=เปิดโฟลเดอร์โปรไฟล์
 chbShowTrayHintOnVolumeChange_Caption=แสดงเมื่อระดับเสียงเปลี่ยน
+LTrayMenu_Caption=เมนูคลิกขวา:
+SBTrayMenu_Caption=กำหนดเอง
 chbMuteOnZeroVolume_Caption=ปิดเสียงเมื่อระดับเสียงเป็นศูนย์
 btnLockDevicesVolume_Hint=ล็อกระดับเสียงของอุปกรณ์
 btnLockBalance_Hint=ล็อกสมดุล
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=10
 chbTrayColor_Caption=สีถาดระบบ:
 aOkay_Caption=ตกลง
 aCancel_Caption=ยกเลิก
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=10
+FmTrayMenuEdit_Caption=เมนูถาดระบบ
+actnAdd_Caption=เพิ่ม
+actnDel_Caption=ลบ
+actnUp_Caption=ขึ้น
+actnDown_Caption=ลง
+actnReset_Caption=รีเซ็ต
+actnOk_Caption=ตกลง
+actnClose_Caption=ยกเลิก
+miSeparator_Caption=ตัวคั่น
+miActions_Caption=การทำงาน
+miTasks_Caption=งาน
+AlwaysShown_Text=แสดงเสมอ
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

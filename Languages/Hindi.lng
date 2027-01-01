@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=साउंड चालू (वैकल्पिक �
 actnAltVolumeOff_Caption=साउंड बंद (वैकल्पिक डिवाइस)
 lblProfileFolder_Caption=प्रोफ़ाइल फ़ोल्डर खोलें
 chbShowTrayHintOnVolumeChange_Caption=वॉल्यूम बदलने पर दिखाएँ
+LTrayMenu_Caption=राइट-क्लिक मेनू:
+SBTrayMenu_Caption=बदलें
 chbMuteOnZeroVolume_Caption=जब वॉल्यूम शून्य हो, तो म्यूट करें
 btnLockDevicesVolume_Hint=डिवाइस की वॉल्यूम लॉक करें
 btnLockBalance_Hint=बैलेंस लॉक करें
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=ट्रे का रंग:
 aOkay_Caption=ठीक है
 aCancel_Caption=कैंसिल करें
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=ट्रे मेनू
+actnAdd_Caption=जोड़ें
+actnDel_Caption=डिलीट करें
+actnUp_Caption=ऊपर
+actnDown_Caption=नीचे
+actnReset_Caption=रीसेट करें
+actnOk_Caption=ठीक है
+actnClose_Caption=कैंसिल करें
+miSeparator_Caption=विभाजक
+miActions_Caption=काम
+miTasks_Caption=कार्य
+AlwaysShown_Text=हमेशा दिखता है
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

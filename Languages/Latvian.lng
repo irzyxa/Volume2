@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Skaņa ieslēgta (alternatīvā iekārta)
 actnAltVolumeOff_Caption=Skaņa izslēgta (alternatīvā iekārta)
 lblProfileFolder_Caption=Atvērt profila mapi
 chbShowTrayHintOnVolumeChange_Caption=Rādīt, mainoties skaļumam
+LTrayMenu_Caption=Labā klikšķa izvēlne:
+SBTrayMenu_Caption=Pielāgot
 chbMuteOnZeroVolume_Caption=Izslēgt skaņu, ja skaļums ir nulle
 btnLockDevicesVolume_Hint=Bloķēt iekārtu skaļumu
 btnLockBalance_Hint=Fiksēt balansu
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Treja krāsa:
 aOkay_Caption=OK
 aCancel_Caption=Atcelt
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Paziņojumu apgabala izvēlne
+actnAdd_Caption=Pievienot
+actnDel_Caption=Aizvākt
+actnUp_Caption=Augšup
+actnDown_Caption=Lejup
+actnReset_Caption=Atiestatīt
+actnOk_Caption=OK
+actnClose_Caption=Atcelt
+miSeparator_Caption=Atdalītājs
+miActions_Caption=Darbības
+miTasks_Caption=Uzdevumi
+AlwaysShown_Text=Vienmēr redzams
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

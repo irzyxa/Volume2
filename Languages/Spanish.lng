@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Sonido activado (dispositivo alternativo)
 actnAltVolumeOff_Caption=Sonido desactivado (dispositivo alternativo)
 lblProfileFolder_Caption=Abrir la carpeta del perfil
 chbShowTrayHintOnVolumeChange_Caption=Mostrar al cambiar el volumen
+LTrayMenu_Caption=Menú del clic derecho:
+SBTrayMenu_Caption=Ajustar
 chbMuteOnZeroVolume_Caption=Silenciar cuando el volumen es cero
 btnLockDevicesVolume_Hint=Bloquear el volumen de los dispositivos
 btnLockBalance_Hint=Bloquear el equilibrio
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Color del área de notificación:
 aOkay_Caption=OK
 aCancel_Caption=Cancelar
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Menú de la bandeja
+actnAdd_Caption=Añadir
+actnDel_Caption=Borrar
+actnUp_Caption=Subir
+actnDown_Caption=Bajar
+actnReset_Caption=Restablecer
+actnOk_Caption=OK
+actnClose_Caption=Cancelar
+miSeparator_Caption=Separador
+miActions_Caption=Acciones
+miTasks_Caption=Tareas
+AlwaysShown_Text=Se muestra siempre
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma

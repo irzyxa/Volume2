@@ -368,6 +368,8 @@ actnAltVolumeOn_Caption=Alternatywna głośność wł.
 actnAltVolumeOff_Caption=Alternatywna głośność wył.
 lblProfileFolder_Caption=Otwórz folder profilu
 chbShowTrayHintOnVolumeChange_Caption=Pokaż przy zmianie głośności
+LTrayMenu_Caption=Menu prawego przycisku:
+SBTrayMenu_Caption=Dostosuj
 chbMuteOnZeroVolume_Caption=Wycisz kiedy głośność wynosi zero
 btnLockDevicesVolume_Hint=Zablokuj głośność urządzeń
 btnLockBalance_Hint=Zablokuj zbalansowanie
@@ -873,6 +875,22 @@ FmTrayColor_FontSize=8
 chbTrayColor_Caption=Kolor zasobnika:
 aOkay_Caption=OK
 aCancel_Caption=Anuluj
+
+[FmTrayMenuEdit]
+FmTrayMenuEdit_FontName=Tahoma
+FmTrayMenuEdit_FontSize=8
+FmTrayMenuEdit_Caption=Menu w zasobniku
+actnAdd_Caption=Dodaj
+actnDel_Caption=Usuń
+actnUp_Caption=W górę
+actnDown_Caption=W dół
+actnReset_Caption=Resetuj
+actnOk_Caption=OK
+actnClose_Caption=Anuluj
+miSeparator_Caption=Separator
+miActions_Caption=Akcje
+miTasks_Caption=Zadania
+AlwaysShown_Text=Zawsze widoczne
 
 [FmVoiceMeeterDeviceEdit]
 FmVoiceMeeterDeviceEdit_FontName=Tahoma
